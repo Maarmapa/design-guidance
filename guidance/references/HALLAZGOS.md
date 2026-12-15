@@ -153,3 +153,6 @@ Ninguna está activa: son candidatas con su evidencia arriba.
 Lo que **no** se propone: copiar paletas, familias ni curvas de los referentes
 (la regla es el presupuesto y el chequeo, no el valor literal de otra marca);
 ni subir la tabla de motion de v2 (<300ms rutina), que lo medido confirma.
+
+## Complemento (2026-12-15): referente guardado por Map
+El reel de @esnupy333 refuerza los hallazgos 2, 5 y 6 (restricción tipográfica, presupuesto de color, jerarquía sin tarjetas) y aporta 5 gestos de portafolio (collage con anotaciones, transición espacial de estado, acento solo en el foco, layout literal al tema, textura especular en un solo elemento). Detalle y límites en [`esnupy-frontends-sin-ia.md`](esnupy-frontends-sin-ia.md); es observación, no medición.

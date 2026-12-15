@@ -87,3 +87,6 @@ estado, un target, una duración). Ordenados por aporte al sistema, no por likes
 Descartados a propósito: posts de agentes/IA sin contenido de diseño aunque la
 categoría automática dijera UI/UX (p. ej. phishing a bandejas de IA, temas de
 modelos), y duplicados obvios del mismo anuncio (se dejó una entrada por anuncio).
+
+## Complemento: reel «Frontends que no parecen hechos con IA»
+Ver [`esnupy-frontends-sin-ia.md`](esnupy-frontends-sin-ia.md): referente guardado por Map (https://x.com/esnupy333/status/2132627174934880567), con 8 técnicas transferibles y su traducción a reglas propuestas. Es observación cualitativa, no medición.

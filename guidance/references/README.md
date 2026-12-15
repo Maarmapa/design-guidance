@@ -19,6 +19,7 @@ no con gustos. Fecha de consulta de todo: **2026-12-15**.
 | `mobile.md` | Patrones móviles desde Apple HIG, Material 3, WCAG, NN/g y Baymard | CITADO |
 | `guias-oficiales.md` | Tabla regla → valor → fuente (web.dev, WCAG 2.2, HIG, M3) | CITADO |
 | `guardadas-por-map.md` | textures.dev y Frontier Design medidos + 30 bookmarks de X de Map filtrados por diseño | MEDIDO + CITADO |
+| `esnupy-frontends-sin-ia.md` | Reel guardado por Map «Frontends que no parecen hechos con IA» (@esnupy333): 8 técnicas transferibles → reglas propuestas v2.1 | OBSERVADO (no medido) |
 | `HALLAZGOS.md` | Los 10 hallazgos con evidencia, regla propuesta (A/B/C) y pieza de galería; cierre con candidatas a v2.1 para GO de Map | síntesis |
 
 ## Método (cómo se midió)
