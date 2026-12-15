@@ -1,7 +1,9 @@
 ---
-description: Formularios, estados vacío/error/carga y accesibilidad
+description: Formularios, estados vacío/error/carga y accesibilidad (v2 activa)
 globs: **/*{form,Form,input,Input,modal,Modal}*.*
 alwaysApply: false
 ---
-Lee guidance/01-jerarquia.md, guidance/02-tipografia.md y guidance/99-antipatrones.md antes de tocar UI.
-Aplica tokens del lenguaje elegido; no inventes valores fuera de escala.
+# Formularios y estados (v2 aprobada)
+Lee `guidance/06-formularios.md`, `guidance/07-estados-vacios-y-error.md` y `guidance/09-accesibilidad.md`.
+- Etiqueta visible + ayuda + error junto al campo con causa; en móvil inputs ≥16px y targets ≥44px en la acción primaria.
+- Vacío con siguiente acción; carga con skeleton de alto exacto (cero salto); error con causa y reintento; score siempre con explicación.

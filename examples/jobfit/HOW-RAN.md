@@ -18,3 +18,8 @@
 
 ## Qué no funcionó tal cual
 - Nada del setup de Claude Code falló. Sí falló `score.mjs` en su primera corrida (variable `rubricaMax` mal nombrada): se corrigió en origen y se re-ejecutó. El INP medido por Lighthouse quedó fuera (sin la dependencia); el checker usa PerformanceObserver y lo declara.
+
+## Nota v2 (2026-12-15) — esta demo NO se re-corrió
+- Esta prueba se corrió cuando regía la **v1** (tokens v1, rúbrica v1). La v2 fue aprobada después, el 2026-12-14, y hoy es el sistema activo en `tokens/`; eso no cambia lo que midió esta corrida ni se re-ejecutó para disimularlo.
+- **La rúbrica quedó estructuralmente igual en v2** (11 ítems, 0–33, mezcla 70/30): solo se precisaron descriptores con los números aprobados. Por eso los puntajes de esta demo siguen siendo comparables.
+- Qué ítems **cambiarían de descriptor** (no necesariamente de puntaje en esta demo): el **5 (movimiento)** ahora exige duraciones dentro de la tabla v2 por elemento (botón 100–160 ms … drawer 200–300 ms, techo <300 ms), ficha de trama completa y reduced-motion como regla dura con efecto definido; el **7 (estados)** ahora nombra skeleton de alto exacto de fila (72 px / tabla densa 52 px), error por fila, sin dato con fecha y estados de agente con texto y modelo; el **2 (tipografía)** hace los numerales tabulares obligación por defecto. En las capturas de esta demo esos ítems quedaron en 2 (movimiento) y 1 (estados, no visibles en viewport), así que una re-puntuación con v2 no les subiría nota: la precisión nueva los deja igual o más exigentes, nunca más laxos. El resto de los ítems conserva el mismo criterio.

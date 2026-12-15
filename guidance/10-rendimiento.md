@@ -1,6 +1,6 @@
 # rendimiento
 
-**Presupuesto: LCP ≤2.5s, INP ≤200ms, CLS ≤0.1 — una textura o fuente que rompe CLS es problema de oficio.**
+**Presupuesto (v2, S10): LCP ≤2.5s, INP ≤200ms, CLS ≤0.1 al p75 — una textura o fuente que rompe CLS es problema de oficio.**
 
 Haz
 - Reserva espacio: `width/height` en imágenes, fuentes con `font-display:swap` y métricas estables.

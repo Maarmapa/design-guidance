@@ -4,10 +4,10 @@ globs:
 alwaysApply: true
 ---
 # Base de diseño (aplica siempre)
-- Veredicto primero: titular que afirma, dato clave, una sola acción primaria por bloque.
+- Veredicto primero: titular que afirma, dato clave, una sola acción primaria por bloque. Pregunta de control escrita por pieza: «¿elegido o por defecto?» (v2 activa; v1 en tokens/archivo-v1/).
 - Escala cerrada: cuerpo ≥16px móvil / ≥18px desktop recomendado, nada <12px salvo etiquetas mono.
 - Espaciado 8/16/24/32/48/64/96. Hairlines consistentes; un borde por estructura.
 - Acento solo en lo accionable. Contraste AA medido: normal ≥4.5:1, grande ≥3:1.
-- Movimiento <300ms y `prefers-reduced-motion` respetado. Foco visible ≥2px. Targets ≥24px (meta 44 móvil).
+- Movimiento con tabla (botón 100–160ms … modal/drawer 200–300ms de rutina, techo micro <300ms) y `prefers-reduced-motion` como regla dura. Trama solo con ficha obligatoria. Foco visible ≥2px. Targets ≥24px (meta 44 móvil). Numerales tabulares por defecto.
 - Elige lenguaje según tokens/README.md (A Boykot / B MAP SpA / C Producto). Producto = app/web por defecto.
 - Ver guidance/ para el detalle de cada principio.

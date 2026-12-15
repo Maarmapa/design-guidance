@@ -1,8 +1,9 @@
 {
   "name": "@maarmapa/design-guidance",
-  "version": "0.1.0",
+  "version": "0.2.0",
+  "status": "v2 aprobada 2026-12-14 (C-241)",
   "private": true,
-  "description": "Sistema de diseño de Map cargable: tokens v1, guía, reglas para agentes y skill ui-review con prueba en Job Fit.",
+  "description": "Sistema de diseño de Map cargable: tokens v2 aprobada, guía, reglas para agentes y skill ui-review con prueba en Job Fit (corrida bajo v1).",
   "type": "module",
   "scripts": {
     "shots": "node skills/ui-review/scripts/shots.mjs",

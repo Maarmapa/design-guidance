@@ -4,7 +4,8 @@
 
 Haz
 - Diseña a 390×844: 1 columna, fichas apiladas, titular con quiebre manual, textura quieta.
-- Targets ≥24px (meta 44px en la acción primaria); cuerpo ≥16px; sin overflow horizontal.
+- Targets ≥24px (meta 44px en la acción primaria móvil); cuerpo ≥16px; sin overflow horizontal medido (`scrollWidth ≤ innerWidth` a 1440/390, v2 S11).
+- En C: fila de 72px sin tarjeta o tabla densa 48–56px; URL como estado (`vista=`, filtros) para compartir y recargar la misma vista.
 - Reordenar, no ocultar: lo crítico de desktop sigue visible en móvil.
 - Imágenes responsivas (`srcset/sizes`, `width/height` para no romper CLS).
 No hagas

@@ -2,7 +2,7 @@
 
 Repo **privada** de Maarmapa. Tokens, principios cortos, reglas para agentes y una skill (`ui-review`) que mide una pantalla, la mejora y vuelve a medir. Sin relleno: lo más chico que funciona bien.
 
-**Estado:** v1 estable en `tokens/` · v2 propuesta pendiente de aprobación de Map en `proposals/v2/` (fila por fila) · prueba real en `examples/jobfit/`.
+**Estado:** **v2 aprobada el 2026-12-14 (C-241) — es el sistema activo** en `tokens/` (37 filas aprobadas; las 13 ideas R-A a R-M no se adoptaron — ver `docs/DECISIONES-v2.md`). La v1 completa quedó archivada en `tokens/archivo-v1/` solo como referencia. Prueba real (corrida bajo v1) en `examples/jobfit/`.
 
 ## Cómo se usa (una línea)
 Pídele a tu agente: **"corre la skill ui-review en /ruta1 y /ruta2"** — levanta la app local, captura 1440x900 y 390x844, corre el checker, puntúa con rúbrica, corrige lo de mayor retorno y entrega antes/después con puntaje.
@@ -32,13 +32,15 @@ Pídele a tu agente: **"corre la skill ui-review en /ruta1 y /ruta2"** — levan
 ## Qué hay adentro
 | Carpeta | Qué es |
 |---|---|
-| `tokens/` | v1 estable: `base.css`, `boykot.css`, `map-spa.css`, `producto.css`, `tokens.json`, fuentes OFL |
-| `proposals/v2/` | Propuesta v2 marcada pendiente + `PROMOTE.md` para subirla cuando se apruebe |
+| `tokens/` | **v2 activa**: `base.css`, `boykot.css`, `map-spa.css`, `producto.css` (v1 + adiciones v2), `tokens.json` regenerado, `lang/` v2, fuentes OFL; v1 completa en `tokens/archivo-v1/` |
+| `docs/` | `DECISIONES-v2.md` (qué entró, qué no: R-A..R-M, y las filas «con prueba» pendientes) + `CAMBIOS-v1-a-v2.md` aprobado, fila por fila |
 | `guidance/` | 11 principios cortos (Haz / No hagas + fuente) y `SOURCES.md` |
 | `rules/` | Reglas para Cursor (`.mdc`), Claude (snippet) y agentes (AGENTS reusable) |
 | `skills/ui-review/` | El corazón: `SKILL.md`, `rubric.md` (0–3 × 11 ítems) y scripts de captura/checker/score |
-| `examples/jobfit/` | Prueba real: capturas antes/después, puntajes, `REPORT.md`, `changes.patch`, `HOW-RAN.md` |
-| `scripts/` | `verify-install.sh` (chequea la instalación) y `promote-v2.sh` |
+| `examples/jobfit/` | Prueba real (corrida bajo v1, ver nota en su `HOW-RAN.md`): capturas antes/después, puntajes, `REPORT.md`, `changes.patch`, `HOW-RAN.md` |
+| `scripts/` | `verify-install.sh` (chequea la instalación; verifica `tokens/archivo-v1/` y `docs/`, y que ya no exista `proposals/v2/`) |
+
+> **Nota Job Fit:** la demo de `examples/jobfit/` se corrió cuando regía la v1 (tokens v1) y **no se re-ejecutó** al activar la v2. La rúbrica conservó su estructura (11 ítems, 33 pts, 70/30); solo cambiaron a más precisos los descriptores de movimiento/estados/tipografía. Detalle honesto en `examples/jobfit/HOW-RAN.md` § Nota v2.
 
 ## Dependencias para correr la skill (en tu proyecto)
 ```sh
@@ -48,7 +50,7 @@ npx playwright install chromium   # primera vez; descarga el navegador (~150 MB)
 En esta repo ya están como devDependencies: `npm install && npx playwright install chromium`.
 
 ## Qué falta
-- **Aprobación de v2** (Map, fila por fila en `proposals/v2/CAMBIOS-v1-a-v2.md`). Nada de v2 rige hoy.
+- **Huecos de la v2** (ver `docs/DECISIONES-v2.md`): logo real Boykot y fuente Agrandir (los entrega Map); versión fijada de Young Serif y Schibsted Grotesk; pasada de referencias chilenas/latinoamericanas; pruebas en uso real de las 11 filas «adoptar con prueba» (S6, A1–A3, B4, B6–B9, C9, C10).
 - Lighthouse como dependencia opcional: el checker usa PerformanceObserver si Lighthouse no está instalado (INP queda aproximado).
 - Publicar el paquete npm: hoy `private:true`, se instala solo vía GitHub con acceso a la repo.
 

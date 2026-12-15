@@ -1,7 +1,11 @@
 ---
-description: Lenguaje C Producto para apps/web de producto
+description: Lenguaje C Producto para apps/web de producto — fila 72px, URL-estado, estados completos (v2 activa)
 globs: **/*.{tsx,ts,jsx,js,css,vue,svelte}
 alwaysApply: false
 ---
-Lee guidance/01-jerarquia.md, guidance/02-tipografia.md y guidance/99-antipatrones.md antes de tocar UI.
-Aplica tokens del lenguaje elegido; no inventes valores fuera de escala.
+# Lenguaje C — Producto (v2 aprobada)
+Lee `tokens/lang/producto-LENGUAJE.md` y `guidance/05-movimiento.md`, `guidance/07-estados-vacios-y-error.md`, `guidance/08-mobile-first.md`.
+- Unidad de lista: fila de 72 px sin tarjeta (tabla densa 48–56 px como vista persistida); una acción primaria por fila, siempre visible.
+- URL como estado; filtros como texto con conteo; sueldo con moneda + base + fuente junto al título (nunca mezclar monedas).
+- Estados completos: vacío con siguiente acción, carga de alto exacto, error con causa y reintento (por fila si aplica), sin dato con fecha, score siempre con explicación. Estados de agente siempre con texto y modelo.
+- Numerales tabulares; ficha settle solo en puerta/header, con pausa obligatoria.

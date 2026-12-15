@@ -5,7 +5,7 @@
 Haz
 - Usa solo tokens de escala del lenguaje (`--t-*`); display lh 0.95–1.02, cuerpo lh 1.45–1.55.
 - `text-wrap: balance` en titulares y quiebres manuales con sentido; cero huérfanas (última línea = una palabra sola).
-- Números, scores y montos en `tnum` (tabulares). Moneda, base y fecha junto al dato.
+- Números, scores y montos en `tnum` (tabulares) por defecto. Moneda, base y fecha junto al dato.
 - Máximo 3 voces por pieza (display / texto / monoetiqueta).
 No hagas
 - Texto bajo 12px salvo etiquetas mono en mayúsculas con tracking 0.12–0.16em.
