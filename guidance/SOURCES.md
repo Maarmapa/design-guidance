@@ -10,6 +10,8 @@ Solo se cita una URL si figura como verificada ahí o si el chequeo local dio 20
 - Apple HIG Typography (contraste cruzado): https://developer.apple.com/design/human-interface-guidelines/typography
 - Nielsen Norman Group: https://www.nngroup.com — Baymard: https://baymard.com/blog
 - Emil Kowalski (motion): https://emilkowal.ski — https://github.com/emilkowalski/skills/blob/main/skills/emil-design-eng/SKILL.md
+- Impeccable (F4, 2026-12-15): https://impeccable.style — https://github.com/pbakaus/impeccable (Apache-2.0, LICENSE verificada)
+- UI Skills (F4, 2026-12-15): https://www.ui-skills.com — https://github.com/ibelick/ui-skills y https://github.com/ibelick/skills (MIT, LICENSE verificadas); la organización https://github.com/ui-skills no tiene repos públicos (verificado el 2026-12-15)
 - Frontier Design (Contra Labs, vara de gusto): https://contralabs.com/frontierdesign
 - textures.dev (texturas opcionales): https://textures.dev
 - AI slop tells: https://strictthemes.com/guides/ai-slop-ui-tells/

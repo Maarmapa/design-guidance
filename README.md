@@ -37,7 +37,7 @@ Para ver el sistema en acción sin marca real: abre `examples/agnostic/index.htm
 | `docs/` | `DECISIONES-v2.md` (qué entró, qué no: R-A..R-M, y las filas «con prueba» pendientes) + `CAMBIOS-v1-a-v2.md` aprobado, fila por fila |
 | `guidance/` | 11 principios cortos (Haz / No hagas + fuente) y `SOURCES.md` |
 | `rules/` | Reglas para Cursor (`.mdc`), Claude (snippet) y agentes (AGENTS reusable) |
-| `skills/ui-review/` | El corazón: `SKILL.md`, `rubric.md` (0–3 × 11 ítems) y scripts de captura/checker/score |
+| `skills/ui-review/` | El corazón: `SKILL.md`, `rubric.md` (0–3 × 11 ítems), `checks-extra.md` (capa suplementaria F4: tipografía, anti-IA, método de crítica, motion y accesibilidad adaptados desde Impeccable/UI Skills/Emil con atribución) y scripts de captura/checker/score |
 | `examples/jobfit/` | Prueba real (corrida bajo v1, ver nota en su `HOW-RAN.md`): capturas antes/después, puntajes, `REPORT.md`, `changes.patch`, `HOW-RAN.md` |
 | `examples/agnostic/` | Galería de ejemplos sin marca real (v2): 6 piezas ficticias en lenguajes A/B/C rehechas con referentes medibles y giro a lujo austero F3 (Affinity/Balenciaga medidos), capturas en `screens/`, checker propio y `REVIEW.md` — detalle en [examples/agnostic/README.md](examples/agnostic/README.md) |
 | `guidance/references/` | Corpus medible de referentes (2015–2025): `mediciones/*.json` (tipografía, escalas, medida, color, motion de Linear, Stripe, Vercel, Arc, Teenage Engineering, Apple, Locomotive, Lando Norris, textures.dev, ganadores) + `HALLAZGOS.md` con 10 hallazgos y reglas propuestas para v2.1 |

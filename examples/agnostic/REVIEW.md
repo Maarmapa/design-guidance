@@ -88,3 +88,66 @@ Lectura honesta, sin inflar: **ninguna pieza subió de 7 en la Fase 3 y los glob
 - **b-servicios:** el cierre a sangre deja márgenes laterales en desktop (el wrap centrado) y el −38 % se lee liviano aunque va en sans negra.
 - **c-dashboard:** las filas móviles siguen altas (~175 px c/u según el crítico: 14 órdenes ≈ 2.450 px de scroll) y hay dos CTA visibles (Nueva orden contorneado + Asignar conductores con acento). El wordmark no guía la identidad en C (correcto para un producto denso, pero limita el «lujo»).
 - **Candidatas v2.1 anotadas (no inventadas en tokens):** negro/blanco puros rgb(0,0,0)/#fff como base de lujo (hoy: noche #101820 en A, papel del lenguaje en B/C), y un solo gris de apoyo ≥4,5:1 en vez de la escala de grises por lenguaje.
+
+---
+
+## Fase 4: Prompt de crítica (v2)
+
+Texto exacto reutilizable para el bucle de crítica (actualizado el 2026-12-15 con lo adoptado
+desde Impeccable — método A/B, especificidad, hallazgos F1…Pn, carga cognitiva y personas —,
+UI Skills de ibelick — puerta de evidencia triple con falsación — y Emil Kowalski — tabla por
+frecuencia, easing/origen/interrumpibilidad, prueba de peor caso). Detalle y rechazos en
+`guidance/references/impeccable.md`, `ui-skills.md` y `emil-kowalski.md`; checks operativos en
+`skills/ui-review/checks-extra.md`. La rúbrica 0–3 × 11 y la mezcla 70/30 no cambian.
+
+```text
+Critica la pieza [ruta/archivo] del lenguaje [A/B/C] contra los tokens v2 de este repo.
+Trabaja en dos pasadas separadas y decláralo en la primera línea del reporte:
+  1) Pasada A (juicio, sin ver el checker): mira solo la captura 1440x900 y 390x844.
+  2) Pasada B (evidencia): recién después mira el JSON de scripts/check.mjs
+     (incluye los grupos advisory motionAdvisory/typeAdvisory/slopAdvisory, que no puntúan).
+Si ambas pasadas corren en un mismo contexto, abre con: Método: single-context (<razón>).
+Nunca omitas el método.
+
+Orden del reporte (sin saltarte pasos):
+1. Veredicto de especificidad (1 línea): ¿se siente hecha para este producto o sería
+   intercambiable con otro sin cambiar el nombre? Esto va antes que cualquier puntaje.
+2. Puntajes por eje 0–10 y global «se siente de diseñador humano / de marca», con la vara
+   declarada (Fase 2: plantilla bien ejecutada = 6; Fase 3: lujo austero medido).
+3. Carga cognitiva: marca falla/no falla en — foco único; grupos de ≤4 ítems; relacionados
+   agrupados; jerarquía inmediata; una decisión a la vez; ≤4 opciones visibles por decisión;
+   sin memorizar entre pantallas; complejidad solo cuando se necesita.
+   0–1 fallas = baja · 2–3 = atender · 4+ = crítica.
+4. Hallazgos atómicos F1, F2, … (uno por defecto, sin agrupar), cada uno con:
+   severidad P0–P3, ítem de rúbrica (1–11), ubicación, qué falla, evidencia y arreglo concreto.
+   Aplica la puerta de evidencia antes de declarar cada hallazgo: (a) contrato v2 citado o
+   contradicción visible, (b) evidencia que llega a esta pantalla, (c) un solo arreglo
+   determinado. Si falta alguna, anótalo como candidato descartado, no como hallazgo.
+   Cierra con máximo 3 fixes prioritarios ordenados por impacto/esfuerzo.
+5. Personas: elige 2–3 de {power user impaciente, primerizo confundido, dependiente de
+   accesibilidad (teclado/lector/zoom 200%), stress tester (datos extremos, ir atrás,
+   refrescar a mitad), móvil distraído (una mano, interrumpido, red lenta)} y recorre la
+   acción primaria con cada una, nombrando los elementos concretos que fallan.
+6. Motion (ítem 5): por frecuencia — teclado/100+ al día sin animación, decenas/día reducir,
+   ocasional estándar v2, raro puede llevar el gesto. Marca ease-in en UI, transition:all,
+   props de layout animadas, duración >300ms fuera de la tabla v2, scale(0), loop infinito
+   sin pausa, hover sin gate (hover:hover + pointer:fine) y reduced-motion ausente
+   (v2: regla dura — estado final o crossfade instantáneo).
+7. Anti-IA (ítem 11): marca tells con evidencia — side-tab, gradient-text, cards anidadas,
+   icon-tile sobre título, punto pulsante decorativo, marquee, glow/halo radial, gris sobre
+   color, hero-metric como estructura sin justificar, mono como disfraz técnico.
+   Eyebrow y serif itálica display son señal a justificar («¿elegido o por defecto?»), no veto.
+8. Prueba de peor caso antes de puntuar: nombre/email muy largos, cero ítems, conteo enorme,
+   texto sin espacios. Si algo se corta o se pisa, es hallazgo con su F.
+9. Cierre honesto: qué sigue débil y por qué (sin maquillar), qué escaneó el checker
+   (rutas/viewports) y qué falló o no se pudo verificar, con la razón.
+   Un escaneo vacío nunca se reporta como «limpio». Si no hay hallazgos sustentados,
+   escribe «Sin hallazgos sustentados» y di por qué.
+
+No inventes valores fuera de los tokens v2 ni datos de producto. Si un arreglo requiere un
+valor nuevo, déjalo como candidato v2.1 anotado, sin aplicarlo a la pieza.
+```
+
+Aplicación en fases anteriores: en F2/F3 la pasada A era el crítico
+externo y la B el checker propio; el prompt v2 solo formaliza ese orden, agrega método
+declarado, especificidad primero, carga cognitiva, personas, puerta de evidencia y peor caso.
