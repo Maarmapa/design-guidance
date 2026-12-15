@@ -1,0 +1,92 @@
+{
+  "slug": "active-theory",
+  "urlPedida": "https://www.active-theory.com",
+  "urlFinal": "https://crmrc.livejasmin.com/pu/lfclow?ms_rnd=1797308163.20423&pstool=300_841&psid=ed_dbpmp0ww&utm_source=tr&category=girl&site=jsm&utm_medium=network&sub_source=SSP+26&origin=SSP+26&mr=0",
+  "viewport": "390x844",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "Roboto",
+      "caracteres": 203
+    },
+    {
+      "familia": "sans-serif",
+      "caracteres": 138
+    }
+  ],
+  "fontSizesPx": [
+    11,
+    16
+  ],
+  "h1Px": null,
+  "bodyPxRaiz": 16,
+  "relacionH1Body": null,
+  "medianaRelacionEscala": 1.455,
+  "lineHeightCuerpo": "normal",
+  "lineHeightH1": null,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 317,
+    "chAprox": 23,
+    "muestra": "Welcome to HaleyHouston's Video Chat!Here You can watch the Performer's free, li"
+  },
+  "contenedorPrincipalPx": 390,
+  "grids": [],
+  "espaciadoFrecuente": [],
+  "multiplosDe8EnTop12": 0,
+  "multiplosDe4EnTop12": 0,
+  "coloresDistintosAgrupados": 4,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgb(255, 255, 255)",
+      "veces": 8,
+      "areaAprox": 65222
+    },
+    {
+      "ejemplo": "rgb(117, 117, 117)",
+      "veces": 2,
+      "areaAprox": 15752
+    },
+    {
+      "ejemplo": "rgb(255, 204, 204)",
+      "veces": 6,
+      "areaAprox": 14830
+    },
+    {
+      "ejemplo": "rgb(255, 204, 0)",
+      "veces": 6,
+      "areaAprox": 7844
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.3s | ease-in-out | anim:5s/ease",
+      "veces": 8
+    },
+    {
+      "valor": "0s | ease | anim:5s/ease",
+      "veces": 1
+    },
+    {
+      "valor": "0.5s | ease | anim:0s/ease",
+      "veces": 1
+    }
+  ],
+  "nav": null,
+  "radios": [
+    {
+      "px": 0,
+      "veces": 11
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 343,
+    "transferDocumento": 8260,
+    "domContentLoadedMs": 2265,
+    "lcpAproxMs": 3472,
+    "nRecursos": 18
+  },
+  "elementosDeTextoMedidos": 11,
+  "tituloPagina": "LiveJasmin.com - Hot Live Sex Shows!"
+}

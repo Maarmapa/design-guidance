@@ -1,0 +1,189 @@
+{
+  "slug": "balenciaga",
+  "urlPedida": "https://www.balenciaga.com/es-cl",
+  "urlFinal": "https://www.balenciaga.com/en-en",
+  "viewport": "390x844",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "BB-CondBold",
+      "caracteres": 404
+    },
+    {
+      "familia": "BB-Regular",
+      "caracteres": 376
+    }
+  ],
+  "fontSizesPx": [
+    12,
+    14,
+    22
+  ],
+  "h1Px": 28,
+  "bodyPxRaiz": 14,
+  "relacionH1Body": 2,
+  "medianaRelacionEscala": 1.571,
+  "lineHeightCuerpo": 1.3,
+  "lineHeightH1": 0.7,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 64,
+    "chAprox": 5,
+    "muestra": "Le City"
+  },
+  "contenedorPrincipalPx": 390,
+  "grids": [],
+  "espaciadoFrecuente": [
+    {
+      "px": 8,
+      "veces": 20
+    },
+    {
+      "px": 12,
+      "veces": 6
+    },
+    {
+      "px": 20,
+      "veces": 4
+    },
+    {
+      "px": 16,
+      "veces": 4
+    },
+    {
+      "px": 36,
+      "veces": 2
+    },
+    {
+      "px": 24,
+      "veces": 2
+    }
+  ],
+  "multiplosDe8EnTop12": 3,
+  "multiplosDe4EnTop12": 6,
+  "coloresDistintosAgrupados": 2,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgb(0, 0, 0)",
+      "veces": 73,
+      "areaAprox": 543785
+    },
+    {
+      "ejemplo": "rgb(255, 255, 255)",
+      "veces": 11,
+      "areaAprox": 41074
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.15s, 0.15s | ease-out, ease-out | anim:0s/ease",
+      "veces": 46
+    },
+    {
+      "valor": "0.15s, 0.15s, 0.15s | ease-out, ease-out, ease-out | anim:0s/ease",
+      "veces": 6
+    },
+    {
+      "valor": "0.15s, 0.15s, 0.15s, 0.15s, 0.15s | ease, ease, ease, ease-out, ease-out | anim:0s/ease",
+      "veces": 6
+    },
+    {
+      "valor": "0.35s, 0.35s | cubic-bezier(0.32, 0, 0.67, 0), cubic-bezier(0.32, 0, 0.67, 0) | anim:0s/ease",
+      "veces": 6
+    },
+    {
+      "valor": "0s | ease | anim:0.4s/cubic-bezier(0.19, 1, 0.22, 1)",
+      "veces": 2
+    },
+    {
+      "valor": "0.3s | cubic-bezier(0.39, 0.575, 0.565, 1) | anim:0s/ease",
+      "veces": 1
+    },
+    {
+      "valor": "0s, 0.25s, 0.25s | linear, cubic-bezier(0.32, 0, 0.67, 0), cubic-bezier(0.32, 0, 0.67, 0) | anim:0s/ease",
+      "veces": 1
+    },
+    {
+      "valor": "1s | ease | anim:0s/ease",
+      "veces": 1
+    }
+  ],
+  "nav": {
+    "altoPx": 45,
+    "anchoPx": 390,
+    "fijado": "static"
+  },
+  "radios": [
+    {
+      "px": 0,
+      "veces": 34
+    },
+    {
+      "px": 4,
+      "veces": 7
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 957671,
+    "transferDocumento": 46646,
+    "domContentLoadedMs": 1662,
+    "lcpAproxMs": 1944,
+    "nRecursos": 204
+  },
+  "elementosDeTextoMedidos": 41,
+  "tituloPagina": "Balenciaga Official Online Boutique ZW",
+  "f3_h1Detalle": {
+    "texto": "",
+    "familia": "BB-Regular",
+    "px": 28,
+    "peso": "700",
+    "letterSpacing": "normal",
+    "textTransform": "none",
+    "lineHeight": "19.6px",
+    "anchoPx": 161,
+    "altoPx": 45,
+    "anchoPctViewport": 41
+  },
+  "f3_wordmarkCandidatos": [
+    {
+      "texto": "",
+      "familia": "BB-Regular",
+      "px": 28,
+      "peso": "700",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "lineHeight": "19.6px",
+      "anchoPx": 161,
+      "altoPx": 45,
+      "anchoPctViewport": 41
+    },
+    {
+      "texto": "",
+      "familia": "BB-Regular",
+      "px": 28,
+      "peso": "700",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "lineHeight": "19.6px",
+      "anchoPx": 137,
+      "altoPx": 45,
+      "anchoPctViewport": 35
+    },
+    {
+      "texto": "View All",
+      "familia": "BB-Regular",
+      "px": 12,
+      "peso": "400",
+      "letterSpacing": "0.36px",
+      "textTransform": "uppercase",
+      "lineHeight": "15.6px",
+      "anchoPx": 390,
+      "altoPx": 48,
+      "anchoPctViewport": 100
+    }
+  ],
+  "f3_svgEnHeader": [],
+  "f3_espacioNegativoHeroPctAprox": 64,
+  "f3_fondoBody": "rgb(255, 255, 255)"
+}

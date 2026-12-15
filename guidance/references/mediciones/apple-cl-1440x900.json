@@ -1,0 +1,197 @@
+{
+  "slug": "apple-cl",
+  "urlPedida": "https://www.apple.com/cl/",
+  "urlFinal": "https://www.apple.com/cl/",
+  "viewport": "1440x900",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "SF Pro Text",
+      "caracteres": 2448
+    },
+    {
+      "familia": "SF Pro Display",
+      "caracteres": 1008
+    }
+  ],
+  "fontSizesPx": [
+    12,
+    14,
+    17,
+    21,
+    28,
+    40,
+    56
+  ],
+  "h1Px": 34,
+  "bodyPxRaiz": 17,
+  "relacionH1Body": 2,
+  "medianaRelacionEscala": 1.333,
+  "lineHeightCuerpo": 1.333,
+  "lineHeightH1": 1.471,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 980,
+    "chAprox": 95,
+    "muestra": "Dirección comercial (no tienda): Cerro el Plomo 5630, Piso 20, Torre 8, Edificio"
+  },
+  "contenedorPrincipalPx": 1440,
+  "grids": [
+    {
+      "anchoPx": 1440,
+      "columnas": 2
+    },
+    {
+      "anchoPx": 373,
+      "columnas": 2
+    },
+    {
+      "anchoPx": 299,
+      "columnas": 2
+    },
+    {
+      "anchoPx": 239,
+      "columnas": 2
+    },
+    {
+      "anchoPx": 239,
+      "columnas": 2
+    }
+  ],
+  "espaciadoFrecuente": [
+    {
+      "px": 4,
+      "veces": 98
+    },
+    {
+      "px": 20,
+      "veces": 43
+    },
+    {
+      "px": 11,
+      "veces": 26
+    },
+    {
+      "px": 21,
+      "veces": 26
+    },
+    {
+      "px": 8,
+      "veces": 24
+    },
+    {
+      "px": 15,
+      "veces": 24
+    },
+    {
+      "px": 9.6,
+      "veces": 13
+    },
+    {
+      "px": 9,
+      "veces": 10
+    },
+    {
+      "px": 18,
+      "veces": 9
+    },
+    {
+      "px": 3,
+      "veces": 4
+    },
+    {
+      "px": 6,
+      "veces": 2
+    },
+    {
+      "px": 5,
+      "veces": 1
+    }
+  ],
+  "multiplosDe8EnTop12": 1,
+  "multiplosDe4EnTop12": 3,
+  "coloresDistintosAgrupados": 6,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgb(0, 0, 0)",
+      "veces": 147,
+      "areaAprox": 722625
+    },
+    {
+      "ejemplo": "rgb(245, 245, 247)",
+      "veces": 62,
+      "areaAprox": 581104
+    },
+    {
+      "ejemplo": "rgb(29, 29, 31)",
+      "veces": 20,
+      "areaAprox": 301507
+    },
+    {
+      "ejemplo": "rgb(0, 113, 227)",
+      "veces": 9,
+      "areaAprox": 52316
+    },
+    {
+      "ejemplo": "rgb(0, 102, 204)",
+      "veces": 16,
+      "areaAprox": 49659
+    },
+    {
+      "ejemplo": "rgb(41, 151, 255)",
+      "veces": 4,
+      "areaAprox": 12650
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.32s | cubic-bezier(0.4, 0, 0.6, 1) | anim:0s/ease",
+      "veces": 13
+    },
+    {
+      "valor": "0.4s | ease | anim:0s/ease",
+      "veces": 9
+    },
+    {
+      "valor": "0.25s | linear | anim:0s/ease",
+      "veces": 7
+    },
+    {
+      "valor": "0.24s, 0.24s | cubic-bezier(0.4, 0, 0.6, 1), steps(1, start) | anim:0s/ease",
+      "veces": 1
+    },
+    {
+      "valor": "0.1s, 0.2s | linear, ease | anim:0s/ease",
+      "veces": 1
+    },
+    {
+      "valor": "0.1s | linear | anim:0s/ease",
+      "veces": 1
+    }
+  ],
+  "nav": {
+    "altoPx": 44,
+    "anchoPx": 1440,
+    "fijado": "fixed"
+  },
+  "radios": [
+    {
+      "px": 0,
+      "veces": 104
+    },
+    {
+      "px": 980,
+      "veces": 25
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 2528273,
+    "transferDocumento": 36742,
+    "domContentLoadedMs": 465,
+    "lcpAproxMs": 1080,
+    "nRecursos": 45
+  },
+  "elementosDeTextoMedidos": 129,
+  "tituloPagina": "Apple (Chile)"
+}

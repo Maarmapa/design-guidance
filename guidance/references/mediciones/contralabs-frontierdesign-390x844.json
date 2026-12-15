@@ -1,0 +1,203 @@
+{
+  "slug": "contralabs-frontierdesign",
+  "urlPedida": "https://contralabs.com/frontierdesign",
+  "urlFinal": "https://contralabs.com/frontierdesign",
+  "viewport": "390x844",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "GT Standard L",
+      "caracteres": 1806
+    },
+    {
+      "familia": "Geist Mono",
+      "caracteres": 219
+    },
+    {
+      "familia": "GT Era Display Trial Rg",
+      "caracteres": 191
+    },
+    {
+      "familia": "GT Era Display Trial Lt",
+      "caracteres": 148
+    }
+  ],
+  "fontSizesPx": [
+    10,
+    12,
+    12.7962,
+    14,
+    15,
+    16,
+    24.0282,
+    36.1127,
+    42.9
+  ],
+  "h1Px": 32.3944,
+  "bodyPxRaiz": 16,
+  "relacionH1Body": 2.02,
+  "medianaRelacionEscala": 1.188,
+  "lineHeightCuerpo": 1.4,
+  "lineHeightH1": 1.1,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 357,
+    "chAprox": 27,
+    "muestra": "In the benchmark, we also built a design critique rubric and a list of AI slop p"
+  },
+  "contenedorPrincipalPx": 390,
+  "grids": [
+    {
+      "anchoPx": 390,
+      "columnas": 4
+    },
+    {
+      "anchoPx": 390,
+      "columnas": 4
+    },
+    {
+      "anchoPx": 390,
+      "columnas": 4
+    },
+    {
+      "anchoPx": 390,
+      "columnas": 4
+    },
+    {
+      "anchoPx": 390,
+      "columnas": 4
+    }
+  ],
+  "espaciadoFrecuente": [
+    {
+      "px": 8,
+      "veces": 39
+    },
+    {
+      "px": 4,
+      "veces": 30
+    },
+    {
+      "px": 12,
+      "veces": 17
+    },
+    {
+      "px": 6,
+      "veces": 12
+    },
+    {
+      "px": 16,
+      "veces": 11
+    },
+    {
+      "px": 2,
+      "veces": 6
+    },
+    {
+      "px": 5.6,
+      "veces": 3
+    },
+    {
+      "px": 24,
+      "veces": 3
+    },
+    {
+      "px": 48,
+      "veces": 1
+    }
+  ],
+  "multiplosDe8EnTop12": 4,
+  "multiplosDe4EnTop12": 6,
+  "coloresDistintosAgrupados": 6,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgb(10, 10, 10)",
+      "veces": 69,
+      "areaAprox": 409026
+    },
+    {
+      "ejemplo": "rgb(69, 69, 69)",
+      "veces": 16,
+      "areaAprox": 326663
+    },
+    {
+      "ejemplo": "rgb(255, 255, 255)",
+      "veces": 68,
+      "areaAprox": 203837
+    },
+    {
+      "ejemplo": "rgb(102, 102, 95)",
+      "veces": 58,
+      "areaAprox": 112302
+    },
+    {
+      "ejemplo": "rgb(138, 138, 134)",
+      "veces": 12,
+      "areaAprox": 32657
+    },
+    {
+      "ejemplo": "rgb(46, 92, 255)",
+      "veces": 9,
+      "areaAprox": 22932
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.2s | ease | anim:0s/ease",
+      "veces": 79
+    },
+    {
+      "valor": "0s | ease | anim:0.9s/cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "veces": 23
+    },
+    {
+      "valor": "0.3s, 0s | ease, ease | anim:0s/ease",
+      "veces": 11
+    },
+    {
+      "valor": "0.4s | cubic-bezier(0.2, 0.7, 0.2, 1) | anim:0s/ease",
+      "veces": 11
+    },
+    {
+      "valor": "0.6s | cubic-bezier(0.2, 0.7, 0.2, 1) | anim:0s/ease",
+      "veces": 5
+    },
+    {
+      "valor": "0.15s | ease | anim:0s/ease",
+      "veces": 3
+    },
+    {
+      "valor": "0.2s, 0.5s | ease, cubic-bezier(0.2, 0.7, 0.2, 1) | anim:0s/ease",
+      "veces": 3
+    },
+    {
+      "valor": "0.6s | cubic-bezier(0.2, 0.7, 0.2, 1) | anim:0.3s/cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "veces": 2
+    }
+  ],
+  "nav": {
+    "altoPx": 52,
+    "anchoPx": 390,
+    "fijado": "fixed"
+  },
+  "radios": [
+    {
+      "px": 0,
+      "veces": 102
+    },
+    {
+      "px": 999,
+      "veces": 8
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 38201,
+    "transferDocumento": 59253,
+    "domContentLoadedMs": 1767,
+    "lcpAproxMs": 2576,
+    "nRecursos": 92
+  },
+  "elementosDeTextoMedidos": 110,
+  "tituloPagina": "Frontier Design Benchmark · Contra Labs × BenchFlow"
+}

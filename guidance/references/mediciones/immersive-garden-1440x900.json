@@ -1,0 +1,98 @@
+{
+  "slug": "immersive-garden",
+  "urlPedida": "https://immersive.garden",
+  "urlFinal": "https://immersive.garden/",
+  "viewport": "1440x900",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "Spaceship Sans",
+      "caracteres": 436
+    }
+  ],
+  "fontSizesPx": [
+    12,
+    14,
+    16,
+    18,
+    20,
+    32,
+    38,
+    72
+  ],
+  "h1Px": 72,
+  "bodyPxRaiz": 16,
+  "relacionH1Body": 4.5,
+  "medianaRelacionEscala": 1.167,
+  "lineHeightCuerpo": 1.5,
+  "lineHeightH1": 1.028,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 744,
+    "chAprox": 52,
+    "muestra": "Listed with spaceship.com"
+  },
+  "contenedorPrincipalPx": 1440,
+  "grids": [],
+  "espaciadoFrecuente": [
+    {
+      "px": 24,
+      "veces": 3
+    },
+    {
+      "px": 2,
+      "veces": 2
+    },
+    {
+      "px": 8,
+      "veces": 1
+    }
+  ],
+  "multiplosDe8EnTop12": 2,
+  "multiplosDe4EnTop12": 2,
+  "coloresDistintosAgrupados": 3,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgba(255, 255, 255, 0.8)",
+      "veces": 30,
+      "areaAprox": 186806
+    },
+    {
+      "ejemplo": "rgb(43, 43, 45)",
+      "veces": 8,
+      "areaAprox": 142759
+    },
+    {
+      "ejemplo": "rgb(87, 87, 88)",
+      "veces": 6,
+      "areaAprox": 41194
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.15s | linear | anim:0s/ease",
+      "veces": 6
+    }
+  ],
+  "nav": {
+    "altoPx": 80,
+    "anchoPx": 1440,
+    "fijado": "static"
+  },
+  "radios": [
+    {
+      "px": 0,
+      "veces": 22
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 0,
+    "transferDocumento": 4552,
+    "domContentLoadedMs": 2018,
+    "lcpAproxMs": 1540,
+    "nRecursos": 33
+  },
+  "elementosDeTextoMedidos": 22,
+  "tituloPagina": "Immersive.Garden for sale | Spaceship.com"
+}

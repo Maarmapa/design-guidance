@@ -1,0 +1,27 @@
+@import url("../../../tokens/base.css");@import url("../../../tokens/map-spa.css");@import url("../../../tokens/fonts.css");@import url("../../../tokens/fonts-propuesta.css");
+/* F3: blanco/negro, UN dominante gigante, titular-conclusión en mayúsculas condensadas, sin segunda historia numérica. */
+*{box-sizing:border-box}body{margin:0;background:var(--papel-blanco);font-family:var(--fp-b-texto)}
+.slide{width:1920px;height:1080px;overflow:hidden;margin:0 auto;background:var(--papel-blanco);color:var(--tinta);padding:72px 96px 80px;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;align-items:baseline;margin:0}
+.folio{font-size:var(--t-deck-label);margin:0;color:var(--tinta-2);white-space:nowrap}
+.wordmark{font-family:var(--fp-b-wordmark);font-size:42px;letter-spacing:.08em;text-transform:uppercase;margin:0}
+.folio{color:var(--mute-2)}
+h1{font-size:46px;line-height:1.18;letter-spacing:-.015em;font-weight:600;margin:40px 0 0;max-width:1250px}
+.dominante{margin-top:auto;padding-bottom:96px}
+.x{font-size:.32em;letter-spacing:-.02em}
+.big{font-family:var(--fp-b-wordmark);font-size:560px;line-height:.78;margin:0;font-variant-numeric:tabular-nums}
+
+.big-sub{display:block;font-family:var(--fp-b-texto);font-size:34px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;margin-top:28px}
+.bars{display:flex;flex-direction:column;gap:20px;margin:0 0 24px;width:760px}
+.bar{display:flex;align-items:center;padding:0 24px;font-size:30px;font-weight:600;font-variant-numeric:tabular-nums}
+.bar.before{width:49%;height:72px;background:var(--linea);color:var(--tinta-2)}
+.bar.after{width:98%;height:72px;background:var(--tinta);color:var(--papel-blanco)}
+.conclusion{font-size:30px;line-height:1.35;margin:20px 0 0;color:var(--tinta)}
+.conclusion span{color:var(--mute-2)}
+.foot{border-top:1px solid var(--linea);padding-top:20px;margin-top:32px;display:flex;justify-content:space-between;font-size:var(--t-deck-min);color:var(--mute-2)}
+@media(max-width:700px){
+ body{background:var(--papel-blanco)}.slide{width:100%;height:auto;min-height:100vh;padding:32px 24px 40px}
+ h1{font-size:27px}.folio{font-size:14px}.wordmark{font-size:21px;white-space:nowrap}
+ .dominante{margin-top:64px;padding-bottom:56px}.big{font-size:250px}
+ .conclusion{font-size:19px;margin-top:16px}.foot{font-size:14px;flex-wrap:wrap;gap:8px}
+}

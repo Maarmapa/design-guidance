@@ -1,0 +1,207 @@
+{
+  "slug": "linear-app",
+  "urlPedida": "https://linear.app",
+  "urlFinal": "https://linear.app/",
+  "viewport": "390x844",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "Inter Variable",
+      "caracteres": 3598
+    },
+    {
+      "familia": "Berkeley Mono",
+      "caracteres": 35
+    }
+  ],
+  "fontSizesPx": [
+    8.064,
+    8.736,
+    10,
+    10.08,
+    12,
+    12.768,
+    13,
+    14,
+    15,
+    16.128,
+    20,
+    24,
+    38
+  ],
+  "h1Px": 24,
+  "bodyPxRaiz": 16,
+  "relacionH1Body": 1.5,
+  "medianaRelacionEscala": 1.083,
+  "lineHeightCuerpo": 1.6,
+  "lineHeightH1": 1.33,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 490,
+    "chAprox": 57,
+    "muestra": "The trip summary is the last thing a rider sees, and right now it’s the screen t"
+  },
+  "contenedorPrincipalPx": 382,
+  "grids": [
+    {
+      "anchoPx": 972,
+      "columnas": 5
+    },
+    {
+      "anchoPx": 869,
+      "columnas": 2
+    },
+    {
+      "anchoPx": 650,
+      "columnas": 4
+    },
+    {
+      "anchoPx": 382,
+      "columnas": 2
+    }
+  ],
+  "espaciadoFrecuente": [
+    {
+      "px": 8,
+      "veces": 46
+    },
+    {
+      "px": 4.032,
+      "veces": 38
+    },
+    {
+      "px": 30,
+      "veces": 32
+    },
+    {
+      "px": 12,
+      "veces": 14
+    },
+    {
+      "px": 6.72,
+      "veces": 10
+    },
+    {
+      "px": 2.016,
+      "veces": 10
+    },
+    {
+      "px": 5.376,
+      "veces": 8
+    },
+    {
+      "px": 6,
+      "veces": 6
+    },
+    {
+      "px": 16,
+      "veces": 4
+    },
+    {
+      "px": 8.064,
+      "veces": 1
+    },
+    {
+      "px": 21.504,
+      "veces": 1
+    }
+  ],
+  "multiplosDe8EnTop12": 2,
+  "multiplosDe4EnTop12": 3,
+  "coloresDistintosAgrupados": 6,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgb(138, 143, 152)",
+      "veces": 124,
+      "areaAprox": 679380
+    },
+    {
+      "ejemplo": "rgb(247, 248, 248)",
+      "veces": 73,
+      "areaAprox": 603621
+    },
+    {
+      "ejemplo": "rgb(8, 9, 10)",
+      "veces": 33,
+      "areaAprox": 373900
+    },
+    {
+      "ejemplo": "rgb(229, 229, 230)",
+      "veces": 52,
+      "areaAprox": 124588
+    },
+    {
+      "ejemplo": "rgb(40, 42, 48)",
+      "veces": 4,
+      "areaAprox": 8062
+    },
+    {
+      "ejemplo": "rgb(130, 143, 255)",
+      "veces": 6,
+      "areaAprox": 5412
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.1s | ease | anim:0s/ease",
+      "veces": 37
+    },
+    {
+      "valor": "0.15s, 0.15s, 0.15s | ease, ease, ease | anim:0s/ease",
+      "veces": 18
+    },
+    {
+      "valor": "0.16s | cubic-bezier(0.25, 0.46, 0.45, 0.94) | anim:0s/ease",
+      "veces": 13
+    },
+    {
+      "valor": "0.15s | cubic-bezier(0.25, 0.46, 0.45, 0.94) | anim:0s/ease",
+      "veces": 7
+    },
+    {
+      "valor": "0.2s | cubic-bezier(0.165, 0.84, 0.44, 1) | anim:0s/ease",
+      "veces": 3
+    },
+    {
+      "valor": "0s | ease | anim:auto/linear",
+      "veces": 2
+    },
+    {
+      "valor": "0.1s | cubic-bezier(0.25, 0.46, 0.45, 0.94) | anim:0s/ease",
+      "veces": 2
+    },
+    {
+      "valor": "0.35s | ease | anim:0s/ease",
+      "veces": 2
+    }
+  ],
+  "nav": {
+    "altoPx": 64,
+    "anchoPx": 382,
+    "fijado": "relative"
+  },
+  "radios": [
+    {
+      "px": 0,
+      "veces": 129
+    },
+    {
+      "px": 9999,
+      "veces": 18
+    },
+    {
+      "px": 4,
+      "veces": 4
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 336047,
+    "transferDocumento": 151005,
+    "domContentLoadedMs": 625,
+    "lcpAproxMs": 1848,
+    "nRecursos": 250
+  },
+  "elementosDeTextoMedidos": 151,
+  "tituloPagina": "Linear – Plan, build, and review software"
+}

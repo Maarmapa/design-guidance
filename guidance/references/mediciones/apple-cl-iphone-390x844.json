@@ -1,0 +1,196 @@
+{
+  "slug": "apple-cl-iphone",
+  "urlPedida": "https://www.apple.com/cl/iphone/",
+  "urlFinal": "https://www.apple.com/cl/iphone/",
+  "viewport": "390x844",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "SF Pro Text",
+      "caracteres": 12511
+    },
+    {
+      "familia": "SF Pro Display",
+      "caracteres": 769
+    }
+  ],
+  "fontSizesPx": [
+    12,
+    14,
+    19,
+    21,
+    32,
+    48
+  ],
+  "h1Px": 48,
+  "bodyPxRaiz": 17,
+  "relacionH1Body": 2.82,
+  "medianaRelacionEscala": 1.357,
+  "lineHeightCuerpo": 1.429,
+  "lineHeightH1": 1.083,
+  "medida": {
+    "maxWidthComputado": "83.3333%",
+    "anchoPx": 244,
+    "chAprox": 20,
+    "muestra": "¿No recuerdas dónde dejaste tu iPhone? Tranqui, los modelos más recientes del Ap"
+  },
+  "contenedorPrincipalPx": 390,
+  "grids": [
+    {
+      "anchoPx": 1940,
+      "columnas": 7
+    },
+    {
+      "anchoPx": 1660,
+      "columnas": 6
+    },
+    {
+      "anchoPx": 1660,
+      "columnas": 6
+    },
+    {
+      "anchoPx": 711,
+      "columnas": 2
+    },
+    {
+      "anchoPx": 540,
+      "columnas": 2
+    }
+  ],
+  "espaciadoFrecuente": [
+    {
+      "px": 4,
+      "veces": 22
+    },
+    {
+      "px": 9.6,
+      "veces": 18
+    },
+    {
+      "px": 9,
+      "veces": 10
+    },
+    {
+      "px": 28,
+      "veces": 6
+    },
+    {
+      "px": 12,
+      "veces": 6
+    },
+    {
+      "px": 11.2,
+      "veces": 5
+    },
+    {
+      "px": 11,
+      "veces": 4
+    },
+    {
+      "px": 21,
+      "veces": 4
+    },
+    {
+      "px": 8,
+      "veces": 2
+    },
+    {
+      "px": 5,
+      "veces": 1
+    }
+  ],
+  "multiplosDe8EnTop12": 1,
+  "multiplosDe4EnTop12": 4,
+  "coloresDistintosAgrupados": 8,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgba(0, 0, 0, 0.88)",
+      "veces": 112,
+      "areaAprox": 2039798
+    },
+    {
+      "ejemplo": "rgb(29, 29, 31)",
+      "veces": 130,
+      "areaAprox": 1348401
+    },
+    {
+      "ejemplo": "rgb(255, 255, 255)",
+      "veces": 38,
+      "areaAprox": 205739
+    },
+    {
+      "ejemplo": "rgb(51, 51, 54)",
+      "veces": 50,
+      "areaAprox": 113030
+    },
+    {
+      "ejemplo": "rgb(0, 102, 204)",
+      "veces": 30,
+      "areaAprox": 56087
+    },
+    {
+      "ejemplo": "rgb(182, 68, 0)",
+      "veces": 8,
+      "areaAprox": 21184
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.1s | linear | anim:0s/ease",
+      "veces": 24
+    },
+    {
+      "valor": "0.3s | cubic-bezier(0, 0, 0.5, 1) | anim:0s/ease",
+      "veces": 21
+    },
+    {
+      "valor": "0.3s | ease | anim:0s/ease",
+      "veces": 9
+    },
+    {
+      "valor": "0.1s, 0.1s, 0.1s | linear, linear, linear | anim:0s/ease",
+      "veces": 8
+    },
+    {
+      "valor": "0.4s | ease-in-out | anim:0s/ease",
+      "veces": 5
+    },
+    {
+      "valor": "0.24s, 0.24s | cubic-bezier(0.4, 0, 0.6, 1), steps(1, start) | anim:0s/ease",
+      "veces": 4
+    },
+    {
+      "valor": "0.32s | cubic-bezier(0.4, 0, 0.6, 1) | anim:0s/ease",
+      "veces": 3
+    },
+    {
+      "valor": "0.25s | linear | anim:0s/ease",
+      "veces": 3
+    }
+  ],
+  "nav": {
+    "altoPx": 48,
+    "anchoPx": 390,
+    "fijado": "absolute"
+  },
+  "radios": [
+    {
+      "px": 0,
+      "veces": 184
+    },
+    {
+      "px": 980,
+      "veces": 2
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 1582235,
+    "transferDocumento": 75216,
+    "domContentLoadedMs": 221,
+    "lcpAproxMs": 872,
+    "nRecursos": 50
+  },
+  "elementosDeTextoMedidos": 186,
+  "tituloPagina": "iPhone - Apple (CL)"
+}

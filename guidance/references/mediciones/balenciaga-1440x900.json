@@ -1,0 +1,194 @@
+{
+  "slug": "balenciaga",
+  "urlPedida": "https://www.balenciaga.com/es-cl",
+  "urlFinal": "https://www.balenciaga.com/en-en",
+  "viewport": "1440x900",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "BB-Regular",
+      "caracteres": 2125
+    },
+    {
+      "familia": "BB-CondBold",
+      "caracteres": 404
+    }
+  ],
+  "fontSizesPx": [
+    10,
+    12,
+    14,
+    22
+  ],
+  "h1Px": 28,
+  "bodyPxRaiz": 14,
+  "relacionH1Body": 2,
+  "medianaRelacionEscala": 1.2,
+  "lineHeightCuerpo": 1.3,
+  "lineHeightH1": 0.7,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 457,
+    "chAprox": 46,
+    "muestra": "EXCEPTIONAL GIFTS"
+  },
+  "contenedorPrincipalPx": 1440,
+  "grids": [],
+  "espaciadoFrecuente": [
+    {
+      "px": 8,
+      "veces": 21
+    },
+    {
+      "px": 12,
+      "veces": 6
+    },
+    {
+      "px": 20,
+      "veces": 4
+    },
+    {
+      "px": 16,
+      "veces": 4
+    },
+    {
+      "px": 60,
+      "veces": 2
+    },
+    {
+      "px": 24,
+      "veces": 2
+    }
+  ],
+  "multiplosDe8EnTop12": 3,
+  "multiplosDe4EnTop12": 6,
+  "coloresDistintosAgrupados": 2,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgb(0, 0, 0)",
+      "veces": 306,
+      "areaAprox": 928689
+    },
+    {
+      "ejemplo": "rgb(255, 255, 255)",
+      "veces": 12,
+      "areaAprox": 40292
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.15s, 0.15s | ease-out, ease-out | anim:0s/ease",
+      "veces": 145
+    },
+    {
+      "valor": "0.15s, 0.15s, 0.15s | ease-out, ease-out, ease-out | anim:0s/ease",
+      "veces": 20
+    },
+    {
+      "valor": "0.2s | ease | anim:0s/ease",
+      "veces": 8
+    },
+    {
+      "valor": "1s | ease | anim:0s/ease",
+      "veces": 8
+    },
+    {
+      "valor": "0.1s, 0.1s | linear, linear | anim:0s/ease",
+      "veces": 7
+    },
+    {
+      "valor": "0.15s, 0.15s, 0.15s, 0.15s, 0.15s | ease, ease, ease, ease-out, ease-out | anim:0s/ease",
+      "veces": 6
+    },
+    {
+      "valor": "0s | ease | anim:0.4s/cubic-bezier(0.19, 1, 0.22, 1)",
+      "veces": 2
+    },
+    {
+      "valor": "0.3s | cubic-bezier(0.39, 0.575, 0.565, 1) | anim:0s/ease",
+      "veces": 1
+    }
+  ],
+  "nav": {
+    "altoPx": 45,
+    "anchoPx": 1440,
+    "fijado": "static"
+  },
+  "radios": [
+    {
+      "px": 0,
+      "veces": 114
+    },
+    {
+      "px": 2,
+      "veces": 24
+    },
+    {
+      "px": 4,
+      "veces": 20
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 955903,
+    "transferDocumento": 46648,
+    "domContentLoadedMs": 2473,
+    "lcpAproxMs": 2900,
+    "nRecursos": 202
+  },
+  "elementosDeTextoMedidos": 158,
+  "tituloPagina": "Balenciaga Official Online Boutique ZW",
+  "f3_h1Detalle": {
+    "texto": "",
+    "familia": "BB-Regular",
+    "px": 28,
+    "peso": "700",
+    "letterSpacing": "normal",
+    "textTransform": "none",
+    "lineHeight": "19.6px",
+    "anchoPx": 161,
+    "altoPx": 45,
+    "anchoPctViewport": 11
+  },
+  "f3_wordmarkCandidatos": [
+    {
+      "texto": "",
+      "familia": "BB-Regular",
+      "px": 28,
+      "peso": "700",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "lineHeight": "19.6px",
+      "anchoPx": 161,
+      "altoPx": 45,
+      "anchoPctViewport": 11
+    },
+    {
+      "texto": "",
+      "familia": "BB-Regular",
+      "px": 28,
+      "peso": "700",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "lineHeight": "19.6px",
+      "anchoPx": 137,
+      "altoPx": 45,
+      "anchoPctViewport": 10
+    },
+    {
+      "texto": "View All",
+      "familia": "BB-Regular",
+      "px": 14,
+      "peso": "400",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "lineHeight": "19.6px",
+      "anchoPx": 52,
+      "altoPx": 20,
+      "anchoPctViewport": 4
+    }
+  ],
+  "f3_svgEnHeader": [],
+  "f3_espacioNegativoHeroPctAprox": 96,
+  "f3_fondoBody": "rgb(255, 255, 255)"
+}

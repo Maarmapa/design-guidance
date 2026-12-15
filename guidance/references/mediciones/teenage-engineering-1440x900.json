@@ -1,0 +1,86 @@
+{
+  "slug": "teenage-engineering",
+  "urlPedida": "https://teenage.engineering",
+  "urlFinal": "https://teenage.engineering/",
+  "viewport": "1440x900",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "te-20",
+      "caracteres": 471
+    }
+  ],
+  "fontSizesPx": [
+    9,
+    19.102,
+    19.5,
+    26.449
+  ],
+  "h1Px": null,
+  "bodyPxRaiz": 16,
+  "relacionH1Body": null,
+  "medianaRelacionEscala": 1.356,
+  "lineHeightCuerpo": 1.154,
+  "lineHeightH1": null,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 226,
+    "chAprox": 14,
+    "muestra": "©2026 teenage engineering"
+  },
+  "contenedorPrincipalPx": 1440,
+  "grids": [
+    {
+      "anchoPx": 1437,
+      "columnas": 4
+    },
+    {
+      "anchoPx": 1308,
+      "columnas": 12
+    }
+  ],
+  "espaciadoFrecuente": [],
+  "multiplosDe8EnTop12": 0,
+  "multiplosDe4EnTop12": 0,
+  "coloresDistintosAgrupados": 3,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgb(215, 216, 219)",
+      "veces": 20,
+      "areaAprox": 261262
+    },
+    {
+      "ejemplo": "rgb(39, 39, 39)",
+      "veces": 2,
+      "areaAprox": 172991
+    },
+    {
+      "ejemplo": "rgb(241, 242, 242)",
+      "veces": 36,
+      "areaAprox": 57352
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.2s | ease-in | anim:0s/ease",
+      "veces": 1
+    }
+  ],
+  "nav": null,
+  "radios": [
+    {
+      "px": 0,
+      "veces": 29
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 1322868,
+    "transferDocumento": 40207,
+    "domContentLoadedMs": 268,
+    "lcpAproxMs": 340,
+    "nRecursos": 121
+  },
+  "elementosDeTextoMedidos": 29,
+  "tituloPagina": "teenage engineering"
+}

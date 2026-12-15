@@ -1,0 +1,32 @@
+/* PROPUESTA v2.1 (F1B, 2026-12-15) — NO ACTIVA. Espera GO de Map.
+   No reemplaza tokens/fonts.css: solo declara las familias nuevas descargadas
+   en esta fase. Las familias v2 existentes (Bricolage Grotesque, IBM Plex
+   Sans/Mono, Newsreader, Schibsted Grotesk, Young Serif) siguen viniendo de
+   fonts.css. Sin size-adjust: no se calculó en esta fase; los fallbacks son
+   pilas de sistema/familias existentes. Evidencia: guidance/references/fuentes.md */
+@font-face{font-family:"Archivo";src:url("./fonts/archivo-latin-wdth-normal.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-style:normal;font-display:swap}
+@font-face{font-family:"Syne";src:url("./fonts/syne-latin-wght-normal.woff2") format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces";src:url("./fonts/fraunces-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Anton";src:url("./fonts/anton-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap} /* F3 lujo austero: wordmark/titular condensado, solo mayúsculas cortas */
+@font-face{font-family:"Geist Sans";src:url("./fonts/geist-sans-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Geist Sans";src:url("./fonts/geist-sans-latin-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Geist Sans";src:url("./fonts/geist-sans-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+
+:root{
+  /* Lenguaje A — editorial/street/ropa/cultura */
+  --fp-a-display:"Archivo","Bricolage Grotesque",system-ui,sans-serif;
+  --fp-a-display-poster:"Syne","Archivo",system-ui,sans-serif;
+  --fp-a-wordmark:"Anton","Archivo",system-ui,sans-serif; /* F3: wordmark condensado (ver Archivo wdth 72/800 como respaldo) */
+  --fp-b-wordmark:"Anton","Archivo",system-ui,sans-serif; /* F3 */
+  --fp-wordmayus:"Archivo",system-ui,sans-serif; /* F3: usar con font-stretch:72%; font-weight:800 */
+  --fp-a-texto:"Schibsted Grotesk","IBM Plex Sans",system-ui,sans-serif;
+  --fp-a-etiqueta:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  /* Lenguaje B — consultora/estudio, decks */
+  --fp-b-display:"Fraunces",Georgia,"Times New Roman",serif;
+  --fp-b-texto:"Schibsted Grotesk","IBM Plex Sans",system-ui,sans-serif;
+  --fp-b-etiqueta:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  /* Lenguaje C — UI de producto */
+  --fp-c-display:"Geist Sans","Schibsted Grotesk",system-ui,sans-serif;
+  --fp-c-texto:"Geist Sans","Schibsted Grotesk",system-ui,"Segoe UI",sans-serif;
+  --fp-c-etiqueta:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}

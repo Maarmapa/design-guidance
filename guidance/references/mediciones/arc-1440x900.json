@@ -1,0 +1,238 @@
+{
+  "slug": "arc",
+  "urlPedida": "https://arc.net",
+  "urlFinal": "https://arc.net/",
+  "viewport": "1440x900",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "ABC Oracle",
+      "caracteres": 7390
+    },
+    {
+      "familia": "-apple-system",
+      "caracteres": 2554
+    },
+    {
+      "familia": "Exposure VAR",
+      "caracteres": 302
+    },
+    {
+      "familia": "ABC Favorit Mono",
+      "caracteres": 98
+    }
+  ],
+  "fontSizesPx": [
+    11,
+    11.5,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    22,
+    24,
+    28,
+    34,
+    48,
+    64,
+    76
+  ],
+  "h1Px": 76,
+  "bodyPxRaiz": 16,
+  "relacionH1Body": 4.75,
+  "medianaRelacionEscala": 1.1,
+  "lineHeightCuerpo": 1.41,
+  "lineHeightH1": 1.14,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 590,
+    "chAprox": 42,
+    "muestra": "Dia is replacing Arc. It’s the new browser from the team that built Arc, and it "
+  },
+  "contenedorPrincipalPx": 1440,
+  "grids": [
+    {
+      "anchoPx": 1440,
+      "columnas": 2
+    },
+    {
+      "anchoPx": 1069,
+      "columnas": 2
+    },
+    {
+      "anchoPx": 1069,
+      "columnas": 2
+    },
+    {
+      "anchoPx": 1069,
+      "columnas": 2
+    },
+    {
+      "anchoPx": 1069,
+      "columnas": 2
+    }
+  ],
+  "espaciadoFrecuente": [
+    {
+      "px": 4,
+      "veces": 78
+    },
+    {
+      "px": 24,
+      "veces": 46
+    },
+    {
+      "px": 5,
+      "veces": 42
+    },
+    {
+      "px": 9,
+      "veces": 35
+    },
+    {
+      "px": 7,
+      "veces": 31
+    },
+    {
+      "px": 6,
+      "veces": 25
+    },
+    {
+      "px": 10,
+      "veces": 23
+    },
+    {
+      "px": 16,
+      "veces": 19
+    },
+    {
+      "px": 23.9688,
+      "veces": 8
+    },
+    {
+      "px": 31,
+      "veces": 7
+    },
+    {
+      "px": 18.5781,
+      "veces": 6
+    },
+    {
+      "px": 9.5875,
+      "veces": 5
+    }
+  ],
+  "multiplosDe8EnTop12": 2,
+  "multiplosDe4EnTop12": 3,
+  "coloresDistintosAgrupados": 9,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgba(0, 0, 0, 0.85)",
+      "veces": 393,
+      "areaAprox": 5286624
+    },
+    {
+      "ejemplo": "rgb(127, 127, 127)",
+      "veces": 38,
+      "areaAprox": 1069975
+    },
+    {
+      "ejemplo": "rgb(255, 255, 255)",
+      "veces": 21,
+      "areaAprox": 305870
+    },
+    {
+      "ejemplo": "rgb(26, 26, 26)",
+      "veces": 125,
+      "areaAprox": 135088
+    },
+    {
+      "ejemplo": "rgb(159, 159, 159)",
+      "veces": 12,
+      "areaAprox": 131533
+    },
+    {
+      "ejemplo": "rgb(200, 107, 0)",
+      "veces": 12,
+      "areaAprox": 7550
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.7s | ease | anim:0s/ease",
+      "veces": 38
+    },
+    {
+      "valor": "0.2s | ease | anim:0s/ease",
+      "veces": 36
+    },
+    {
+      "valor": "0.25s | cubic-bezier(0.16, 1, 0.3, 1) | anim:0s/ease",
+      "veces": 17
+    },
+    {
+      "valor": "0.28s | cubic-bezier(0.16, 1, 0.3, 1) | anim:0s/ease",
+      "veces": 16
+    },
+    {
+      "valor": "0.15s | cubic-bezier(0.16, 1, 0.3, 1) | anim:0s/ease",
+      "veces": 8
+    },
+    {
+      "valor": "0.3s, 0.15s | cubic-bezier(0.16, 1, 0.3, 1), ease | anim:0s/ease",
+      "veces": 8
+    },
+    {
+      "valor": "0.24s, 0.34s, 0s | ease, cubic-bezier(0.16, 1, 0.3, 1), ease | anim:0s/ease",
+      "veces": 7
+    },
+    {
+      "valor": "0.36s | cubic-bezier(0.16, 1, 0.3, 1) | anim:0s/ease",
+      "veces": 6
+    }
+  ],
+  "nav": {
+    "altoPx": 198,
+    "anchoPx": 1069,
+    "fijado": "static"
+  },
+  "radios": [
+    {
+      "px": 0,
+      "veces": 272
+    },
+    {
+      "px": 5,
+      "veces": 11
+    },
+    {
+      "px": 999,
+      "veces": 9
+    },
+    {
+      "px": 6,
+      "veces": 9
+    },
+    {
+      "px": 12,
+      "veces": 2
+    },
+    {
+      "px": 60,
+      "veces": 1
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 1749589,
+    "transferDocumento": 24939,
+    "domContentLoadedMs": 253,
+    "lcpAproxMs": 372,
+    "nRecursos": 88
+  },
+  "elementosDeTextoMedidos": 304,
+  "tituloPagina": "A farewell to Arc"
+}
