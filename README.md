@@ -6,6 +6,7 @@ Repo **pública** de Maarmapa (MIT; fuentes bajo OFL). Tokens, principios cortos
 
 ## Cómo se usa (una línea)
 Pídele a tu agente: **"corre la skill ui-review en /ruta1 y /ruta2"** — levanta la app local, captura 1440x900 y 390x844, corre el checker, puntúa con rúbrica, corrige lo de mayor retorno y entrega antes/después con puntaje.
+Para ver el sistema en acción sin marca real: abre `examples/agnostic/index.html` (galería de ejemplos ficticios de los lenguajes A, B y C).
 
 ## Instalación (3 pasos por herramienta)
 
@@ -38,6 +39,7 @@ Pídele a tu agente: **"corre la skill ui-review en /ruta1 y /ruta2"** — levan
 | `rules/` | Reglas para Cursor (`.mdc`), Claude (snippet) y agentes (AGENTS reusable) |
 | `skills/ui-review/` | El corazón: `SKILL.md`, `rubric.md` (0–3 × 11 ítems) y scripts de captura/checker/score |
 | `examples/jobfit/` | Prueba real (corrida bajo v1, ver nota en su `HOW-RAN.md`): capturas antes/después, puntajes, `REPORT.md`, `changes.patch`, `HOW-RAN.md` |
+| `examples/agnostic/` | Galería de ejemplos sin marca real (v2): 18 piezas ficticias en lenguajes A/B/C con capturas en `screens/`, checker propio y `REVIEW.md` |
 | `scripts/` | `verify-install.sh` (chequea la instalación; verifica `tokens/archivo-v1/` y `docs/`, y que ya no exista `proposals/v2/`) |
 
 > **Nota Job Fit:** la demo de `examples/jobfit/` se corrió cuando regía la v1 (tokens v1) y **no se re-ejecutó** al activar la v2. La rúbrica conservó su estructura (11 ítems, 33 pts, 70/30); solo cambiaron a más precisos los descriptores de movimiento/estados/tipografía. Detalle honesto en `examples/jobfit/HOW-RAN.md` § Nota v2.
