@@ -1,0 +1,29 @@
+/* PRODUCTO (Job Fit / Licitación Fit) — de in/jobfit y in/licitacion-fit.
+   Baku (in/refs/jobfit-baku-redesign.md): campo a sangre, centro quieto, una acción,
+   textura que reacciona y se pausa; herramienta en fichas planas y legibles. */
+:root{
+  --papel:#F3EDE6;
+  --papel-claro:#FBF8F3;
+  --papel-hondo:#E9DDD2;
+  --tinta:#1C1714;
+  --tinta-2:#4A423C;
+  --mute:#6B5E52;
+  --linea:#D8CBBB;
+  --acento:#B4552D;         /* arcilla/rust: acción y score. Contraste ≥4.5 sobre --papel */
+  --acento-suave:#C26A45;
+  --marino:#1E2B4D;         /* solo campo difuso / dato secundario, nunca botón principal */
+  --oro:#C9A227;
+  --ok:#2E6B3E;
+  --aviso:#9A6B00;
+  --f-display:"Young Serif",Georgia,serif;
+  --f-texto:"Schibsted Grotesk",system-ui,sans-serif;
+  --f-mono:ui-monospace,"SF Mono",Menlo,monospace;
+  --t-display:72px; --t-h1:44px; --t-h2:28px; --t-lede:19px; --t-cuerpo:16px;
+  --t-eyebrow:12px; --t-small:14px; --t-micro:11px;
+  --lh-display:1.02; --lh-cuerpo:1.5;
+  --esp:8px; --margen:24px; --maxw:1180px;
+  --radio:14px; --radio-pill:999px;
+}
+/* Textura "settle": rayado fino diagonal, muy baja contraste. Con prefers-reduced-motion queda quieta. */
+.textura-settle{background-image:repeating-linear-gradient(45deg,rgba(28,23,20,.035) 0 1px,transparent 1px 7px)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

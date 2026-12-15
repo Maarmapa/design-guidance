@@ -1,15 +1,60 @@
-/* Base compartida v1 — escala cerrada, foco, movimiento quieto.
-   Importa este archivo + el CSS de tu lenguaje (producto.css, etc.). */
+/* Base v2 ACTIVA (aprobada 2026-12-14) — variables v1 conservadas (--s*) + adiciones v2 de la base.
+   Importa este archivo + el CSS de tu lenguaje. Motion/trama/foco/targets/tnum vienen de aquí. */
 :root{
-  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px;
-  --target-min:24px;      /* WCAG 2.2 AA 2.5.8: mínimo 24x24 CSS px */
-  --target-movil:44px;    /* meta para la acción primaria en móvil */
-  --focus-w:2px; --focus-offset:2px;
-  --m-fast:180ms; --m-base:250ms; --m-ceiling:300ms;
-  --ease-out:cubic-bezier(0.22,1,0.36,1);
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px; /* v1 conservado */
 }
-:focus-visible{outline:var(--focus-w) solid var(--foco,currentColor); outline-offset:var(--focus-offset)}
-.tnum{font-variant-numeric:tabular-nums; font-feature-settings:"tnum" 1}
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; scroll-behavior:auto!important}
+
+/* BASE v2 — SOLO tokens nuevos/compartidos. No reemplaza los tokens.css de v1:
+   cada lenguaje conserva su archivo + estas adiciones marcadas "v2:".
+   Estado: ACTIVO (v2 aprobada 2026-12-14). */
+
+/* v2: MOTION — tabla de Emil Kowalski (verificado en referencias.csv). Techo: microinteracción <300 ms. */
+:root{
+  --m-instant:120ms;   /* v2: presión/toque, chevron que rota */
+  --m-fast:180ms;      /* v2: hover de color/fondo, aparición de tooltip chico */
+  --m-base:250ms;      /* v2: dropdown, popover, expand de fila, crossfade entre láminas */
+  --m-panel:300ms;     /* v2: drawer/modal corto (tope micro); paneles mayores se declaran excepción por escrito */
+  --m-ceiling:300ms;   /* v2: nada de UI rutinaria sobre esto sin razón escrita */
+  --ease-out:cubic-bezier(0.22,1,0.36,1);       /* v2: entrar/salir (transitions.dev / easings.net) */
+  --ease-inout:cubic-bezier(0.65,0,0.35,1);     /* v2: moverse en pantalla */
+  --ease-hover:cubic-bezier(0.4,0,0.2,1);       /* v2: hover/color */
+  --ease-signature:cubic-bezier(0.34,1.36,0.64,1); /* v2: SOLO el gesto de firma de la pieza (overshoot una vez) */
+
+  /* v2: FICHA DE TRAMA — si no tiene ficha, no entra. Valores medidos en specimen-sistema. */
+  --trama-paso:7px;        /* v2: settle (Producto): repeating-linear-gradient 45deg */
+  --trama-linea:1px;       /* v2: trazo del rayado */
+  --trama-opacidad:0.035;  /* v2: settle sobre papel */
+  --trama-angulo:45deg;    /* v2: settle */
+  --trama-cursor-max:6px;  /* v2: amplitud máxima de reacción al cursor (el fondo se mueve, el texto no) */
+  --trama-pausa:obligatoria; /* v2: control visible que detiene la reacción; estado quieto por defecto en móvil */
+
+  --target-min:24px;       /* v2: WCAG 2.2 §2.5.8 mínimo AA (24x24 CSS px) */
+  --target-movil:44px;     /* v2: objetivo preferido en móvil para la acción primaria */
+  --focus-w:2px;           /* v2: perímetro mínimo del indicador de foco (2.4.13 AAA como meta, 2.4.7 AA como piso) */
+  --focus-offset:2px;      /* v2: separación foco/borde */
 }
+
+/* v2: reduced-motion — regla de base, no decorativa.
+   Efecto: loops y scroll-driven se apagan; lo que se movía queda en su estado final o en crossfade instantáneo. */
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{
+    animation-duration:0.01ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:0.01ms !important;
+    scroll-behavior:auto !important;
+  }
+}
+
+/* v2: foco visible — en cada lenguaje con su color de acción medido contra su fondo.
+   Nunca outline:none sin reemplazo. El color se declara en el tokens.css de cada lenguaje (--foco). */
+:focus-visible{
+  outline:var(--focus-w) solid var(--foco, currentColor);
+  outline-offset:var(--focus-offset);
+}
+
+/* v2: NUMERALES TABULARES — scores, montos, conteos, folios. Una clase, sin excepciones por elemento. */
+.tnum{font-variant-numeric:tabular-nums; font-feature-settings:"tnum" 1;}
+
+/* v2: Derivación de color — se deriva de la base del lenguaje con color-mix y se RE-MIDE.
+   El porcentaje no garantiza el ratio: todo derivado que lleve texto se publica con su contraste medido
+   en el LENGUAJE.md correspondiente. Ver CSS Color 5 (W3C) en referencias.csv. */

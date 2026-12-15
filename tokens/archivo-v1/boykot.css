@@ -28,20 +28,3 @@
   repeating-linear-gradient(0deg,transparent 0 31px,rgba(255,255,255,.045) 31px 32px),
   repeating-linear-gradient(90deg,transparent 0 31px,rgba(255,255,255,.045) 31px 32px)}
 .semitono{height:22px;background-image:radial-gradient(#101820 1.6px,transparent 1.7px);background-size:9px 9px;background-position:0 0}
-
-/* === v2 (PROPUESTA; v1 arriba intacto) — Boykot.
-   Motion/textura/foco/targets vienen de ../base-v2/tokens-base-v2.css.
-   En mail NO hay motion confiable: estos tokens rigen web/post, no el correo. */
-:root{
-  --foco:#D4F000;              /* v2: foco sobre noche (13,9:1); sobre papel-hueso usar --noche */
-  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; /* v2: escala de espaciado cerrada (base) */
-  /* v2: ficha de trama (A1) — paso 9px, punto Ø3,2px (1,6px de radio), SIN lima en el fondo */
-  --semitono-paso:9px; --semitono-radio:1.6px; --semitono-alto:22px;
-  /* v2: cruces "+" — paso 32px (1px cada 32 en v1), blanco 4,5% */
-  --cruces-paso:32px; --cruces-trazo:1px; --cruces-opacidad:.045;
-  /* v2: derivados de card sobre noche (re-medir si llevan texto; texto va en blanco/--mute-sobre-noche) */
-  --noche-card:color-mix(in oklch,#FFFFFF 4%,var(--noche));
-  --noche-linea-suave:color-mix(in oklch,#FFFFFF 14%,var(--noche));
-}
-/* v2: en mail la trama se entrega como still (PNG del banner o CSS estático). Nunca WebGL/MP4. */
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

@@ -42,25 +42,3 @@
   --radius-card:16px; --radius-chip:6px;
 }
 
-/* === v2 (PROPUESTA; v1 arriba intacto) — MAP SpA.
-   B3: el margen de lámina de 96px (ya en --deck-margin) es regla de lenguaje.
-   Motion/textura/foco/targets vienen de ../base-v2/tokens-base-v2.css. */
-:root{
-  --foco:#2347D9;              /* v2: foco sobre papel (6,3:1); sobre noche usar --acento-ink (7,5:1) */
-  --deck-band-gap:32px;        /* v2: separación mínima entre bandas de la grilla de 5 (B3) */
-  --deck-col:12;               /* v2: grilla de 12 columnas dentro de márgenes de 96px */
-  --deck-gutter:32px;          /* v2: gutter entre columnas de lámina (ya declarado en v1 como --deck-gutter) */
-  --spray-punto:min(40px,2.1vw); /* v2: Ø del punto spray en lámina 1920 (~40px); forma cerrada B5 */
-  --spray-regla-w:120px; --spray-regla-h:6px; /* v2: regla corta spray (B5) */
-  /* v2: derivados con color-mix — re-medir antes de llevar texto (base v2 § Color) */
-  --acento-tinte-10:color-mix(in oklch,var(--acento) 10%,var(--papel));
-  --acento-tinte-sobre-noche:color-mix(in oklch,var(--acento) 55%,#FFFFFF); /* ≈#869AEA srgb; sobre noche ≈7,2:1 */
-}
-/* v2 (B2): versión send del mismo deck — baja un escalón declarado, nunca improvisado.
-   Uso: <body class="send"> o @media print. Present (defecto en pantalla) no se toca. */
-body.send{
-  --t-deck-lede:30px; --t-deck-body:24px; --t-deck-label:18px; --t-deck-min:18px;
-}
-/* v2 (B7): gesto scroll-driven único en B-web ENTRARÍA aquí con animation-timeline y
-   @media (prefers-reduced-motion:reduce){animation:none}. En deck: solo crossfade (base). */
-

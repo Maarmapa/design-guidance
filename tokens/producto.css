@@ -27,3 +27,25 @@
 /* Textura "settle": rayado fino diagonal, muy baja contraste. Con prefers-reduced-motion queda quieta. */
 .textura-settle{background-image:repeating-linear-gradient(45deg,rgba(28,23,20,.035) 0 1px,transparent 1px 7px)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* === v2 ACTIVA — aprobada 2026-12-14 (v1 arriba intacto) — Producto.
+   Sube al lenguaje las reglas de in/jobfit-audit.md + in/jobfit-ember-critique.md.
+   Motion/ficha de trama/foco/targets/numerales vienen de ../base/tokens-base.css. */
+:root{
+  --foco:#B4552D;              /* v2: foco (>=3:1 contra fondo adyacente; medir por superficie) */
+  --fila-h:72px;               /* v2 (C1): alto de fila-lista editorial */
+  --tabla-h:52px;              /* v2 (C2): alto de fila en tabla densa (rango 48-56px) */
+  --score-col:64px;            /* v2 (C1): columna de score en la fila */
+  --accion-fila-h:28px;        /* v2 (C5): alto mínimo de la acción en fila densa desktop */
+  /* v2: derivados de color (re-medir en oklch antes de producción; texto chico por defecto en --tinta) */
+  --fila-hover:color-mix(in oklch,var(--tinta) 5%,var(--papel-claro));
+  --fila-activa:color-mix(in oklch,var(--tinta) 6%,var(--papel-claro));
+  --acento-texto-chico:color-mix(in oklch,var(--acento) 72%,var(--tinta)); /* ≈#864226 srgb, ≈6,4:1 sobre papel */
+  --chip-sueldo-bg:var(--papel-hondo); /* v2 (C4): texto --tinta-2 mono tabular */
+  /* v2 (C8): ficha settle — nombre/paso/trazo/ángulo/opacidad ya en la clase v1 de arriba.
+     Amplitud al cursor declarada en la base (--trama-cursor-max:6px); pausa obligatoria en UI. */
+}
+/* v2 (C9): view transition lista->ficha con fallback instantaneo donde no haya soporte */
+@supports (view-transition-name:root){
+  .vista-ficha{view-transition-name:ficha-cuerpo}
+}
