@@ -48,3 +48,43 @@ Lectura honesta: el crítico sube ejes puntuales (color, copy) pero el global se
 - **c-landing:** el mockup HTML es una tabla de 4 filas; Funciones sigue en filas 01/02/03 (el crítico sugiere mostrar tres estados reales de la misma tabla: candidato a una eventual ronda 4, fuera de este encargo).
 - **Referente lando-norris.com:** la captura lado a lado salió con el hero WebGL vacío; la crítica se hizo contra las medidas JSON, no contra la imagen. Declarado en ronda-1.md de a-hero.
 - **Candidates v2.1 anotados** (no inventados en tokens): gesto de motion único de ~600 ms en A (el referente usa 0,75–0,9 s; v2 lo admite solo como excepción escrita), hairline de póster con contraste ≥3:1 sobre noche en A (hoy se usó `--linea` existente), y token de acento sobre oscuro ya existe en B (`--acento-ink`), no hizo falta crearlo.
+
+---
+
+## Fase 3: giro lujo austero (Affinity + Balenciaga medidos)
+
+Dirección nueva de Map (2026-12-15), no otra ronda de tokens: blanco y negro rotundo, wordmark líder, enorme espacio negativo, un gesto por pantalla, foto/objeto como único color. Medición y límites en `guidance/references/lujo-austero-affinity-balenciaga.md` (Affinity: h1 serif 148 px = 50 % del ancho, 9 grupos UI con lima solo en CTA, hero negro con ~84 % de espacio negativo aprox.; Balenciaga: 2 grupos puros negro/blanco, header 45 px estable, wordmark 161 px = 41 % en móvil; cargó solo con Chrome de sistema vía /en-en, captura tapada por overlays de región/cookies). Tokens v2 no se tocaron: donde el crítico pidió negro/blanco puros o lima fuera de su lenguaje, quedó como candidato v2.1 anotado, no como color inventado en la pieza.
+
+### Puntajes del crítico por ronda (global «se siente de diseñador humano / de marca de lujo», 0–10)
+
+| Pieza | Fase 2 (ronda 3) | F3 ronda 1 | F3 ronda 2 | F3 ronda 3 |
+|---|---:|---:|---:|---:|
+| a-hero | 7 | 5 | 5,5 | 5,5 |
+| a-post | 6 | 5 | 5,5 | 5 |
+| b-servicios | 6 | 4,5 | 5,5 | 5 |
+| b-slide | 6 | 4,5 | 5,5 | 5,5 |
+| c-landing | 6 | 5,5 | 5 | 5,5 |
+| c-dashboard | 6 | 3 | 5 | 4,5 |
+
+Lectura honesta, sin inflar: **ninguna pieza subió de 7 en la Fase 3 y los globales quedaron incluso por debajo de la Fase 2.** El crítico cambió la vara al medir contra Affinity/Balenciaga: el esqueleto de plantilla (hero partido, filas, tarjetas de precios, cajas del dashboard) se reemplazó por wordmark/dominante, pero el registro «producto/SaaS/consultora bien hecho» sigue pesando más en C y en B-servicios que el gesto de lujo. Salida literal en `review/<pieza>/fase3-ronda-<N>.md`.
+
+### Qué cambió por la nueva dirección
+
+- **a-hero / a-post (rediseño completo):** fondo noche puro del lenguaje A, wordmark CALLE NORTE en Anton enorme (desktop ~41 % del ancho en 2 líneas; móvil ~82–90 % a ancho completo; post a ~75 % del lienzo 1080), foto a sangre como único color, una sola anotación fina con datos sobre la foto (técnica esnupy 1), compra en una columna (tallas + Agregar adyacentes), sección de «datos» eliminada y detalle de costura 4:5. En móvil el orden es wordmark → línea + CTA subrayado → foto (CTA antes del pliegue). Lima solo como foco/tick.
+- **b-slide:** un solo dominante, el «2×» en Anton (~560 px, la × al 32 % pegada), sin barras ni segunda historia numérica (el 190 → 380 va una sola vez en la conclusión), titular-conclusión en sans caja baja debajo, wordmark arriba. Fraunces no entró: competía con el gesto.
+- **b-servicios:** pasada de austeridad — wordmark líder (45 % desktop / 53 % móvil aprox. según crítico), h1 en sans caja baja, base papel-blanco monocroma, cobalto solo en CTA/foco, caso con −38 % en sans negra como segundo gesto contenido, proceso en un solo párrafo (se fue la grilla de 4 verbos) y cierre negro a sangre con el pie dentro del bloque.
+- **c-landing / c-dashboard (pasada ligera, producto denso no es lujo):** base monocroma con micro-acento solo en el foco (arcilla en CTA de hero y en «Asignar conductores»/punto de retraso), KPI único gigante (94 % en landing; «2 retrasadas» a 140 px en dashboard, el resto en una línea), jerarquía por tipografía y filetes, precios sin caja (solo Equipo con botón), mockup de landing con tres estados reales (En ruta / Retrasado / Por asignar). En dashboard se corrigieron errores de copy reales detectados en la crítica (primera sin conductor, hora de datos 08:12 coherente con el plazo 08:30, «la mitad abre antes de las 09:00»).
+
+### Checkers (Fase 3)
+
+- **Checker propio** (`examples/agnostic/check.mjs`): **0 hallazgos en 14/14 combinaciones** (overflow, consola/404, axe WCAG 2.2 AA, targets <24 px, foco visible). Detalle en `check-results.json`.
+- **Scripts de la skill** (`skills/ui-review/scripts/check.mjs`): **corrieron** esta vez contra hero/slide/dashboard vía servidor local (Chromium de Playwright reinstalado, ~300 MB, disco quedó en ~8,9 GB libres): axe=0, contraste=0, targets=0 en las 3 piezas × 2 vistas. Único aviso: overflow en b-slide desktop, esperado porque la lámina es fija 1920×1080 y el viewport de chequeo es 1440.
+
+### Lo que sigue débil (declarado)
+
+- **Los globales no pasaron 5,5.** El crítico repite: wordmark y dominante funcionan, pero alrededor quedan voces tipográficas de más (mono de etiquetas, versalitas), filetes y el registro SaaS/consultora de fondo. Para subir de ahí hace falta otra decisión de identidad (tipografía propia por pieza o foto editorial nueva), no más ajustes de px: las fotos actuales (bicicleta lima en A, escritorio de stock en B) compiten con el producto según el crítico.
+- **a-hero:** el espacio negativo desktop sigue lejos del 84 % medido en Affinity (la foto ocupa el 44 % del ancho y todo el alto); el nombre del producto aparece como «Bordes 02» y «Bordes, negra».
+- **a-post:** en feed la bajada escala a ~11 px (inevitable en un fijo 1080); el corte foto/texto 50/50 se lee «de plantilla» para el crítico.
+- **b-servicios:** el cierre a sangre deja márgenes laterales en desktop (el wrap centrado) y el −38 % se lee liviano aunque va en sans negra.
+- **c-dashboard:** las filas móviles siguen altas (~175 px c/u según el crítico: 14 órdenes ≈ 2.450 px de scroll) y hay dos CTA visibles (Nueva orden contorneado + Asignar conductores con acento). El wordmark no guía la identidad en C (correcto para un producto denso, pero limita el «lujo»).
+- **Candidatas v2.1 anotadas (no inventadas en tokens):** negro/blanco puros rgb(0,0,0)/#fff como base de lujo (hoy: noche #101820 en A, papel del lenguaje en B/C), y un solo gris de apoyo ≥4,5:1 en vez de la escala de grises por lenguaje.
