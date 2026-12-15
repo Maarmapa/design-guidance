@@ -1,0 +1,164 @@
+{
+  "slug": "textures-dev",
+  "urlPedida": "https://textures.dev",
+  "urlFinal": "https://textures.dev/",
+  "viewport": "390x844",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "suisse",
+      "caracteres": 720
+    }
+  ],
+  "fontSizesPx": [
+    11.25,
+    12,
+    14,
+    16,
+    18,
+    30,
+    32
+  ],
+  "h1Px": 30,
+  "bodyPxRaiz": 16,
+  "relacionH1Body": 1.88,
+  "medianaRelacionEscala": 1.143,
+  "lineHeightCuerpo": 1.5,
+  "lineHeightH1": 1.1,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 347,
+    "chAprox": 24,
+    "muestra": "Unlock the full textures library. Weekly Updates included."
+  },
+  "contenedorPrincipalPx": 379,
+  "grids": [
+    {
+      "anchoPx": 331,
+      "columnas": 2
+    }
+  ],
+  "espaciadoFrecuente": [
+    {
+      "px": 4,
+      "veces": 27
+    },
+    {
+      "px": 6,
+      "veces": 6
+    },
+    {
+      "px": 10,
+      "veces": 6
+    },
+    {
+      "px": 12,
+      "veces": 5
+    },
+    {
+      "px": 20,
+      "veces": 4
+    },
+    {
+      "px": 7.5,
+      "veces": 2
+    },
+    {
+      "px": 24,
+      "veces": 1
+    }
+  ],
+  "multiplosDe8EnTop12": 1,
+  "multiplosDe4EnTop12": 4,
+  "coloresDistintosAgrupados": 5,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgb(255, 255, 255)",
+      "veces": 16,
+      "areaAprox": 65834
+    },
+    {
+      "ejemplo": "rgb(107, 107, 107)",
+      "veces": 21,
+      "areaAprox": 61971
+    },
+    {
+      "ejemplo": "rgb(0, 0, 0)",
+      "veces": 9,
+      "areaAprox": 55394
+    },
+    {
+      "ejemplo": "rgb(255, 204, 0)",
+      "veces": 2,
+      "areaAprox": 11502
+    },
+    {
+      "ejemplo": "rgba(255, 0, 0, 0.24)",
+      "veces": 1,
+      "areaAprox": 2796
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.15s | cubic-bezier(0.4, 0, 0.2, 1) | anim:0s/ease",
+      "veces": 18
+    },
+    {
+      "valor": "0.2s | cubic-bezier(0.4, 0, 0.2, 1) | anim:0s/ease",
+      "veces": 9
+    },
+    {
+      "valor": "0.15s, 0.2s, 0.2s | ease-out, ease-out, ease-out | anim:0s/ease",
+      "veces": 9
+    },
+    {
+      "valor": "0.2s, 0.3s, 0.3s, 0.2s | ease-out, cubic-bezier(0.23, 1, 0.32, 1), ease-out, ease-out | anim:0s/ease",
+      "veces": 9
+    },
+    {
+      "valor": "0.2s, 0.3s, 0.3s, 0.2s | ease-out, cubic-bezier(0.34, 1.56, 0.64, 1), cubic-bezier(0.34, 1.56, 0.64, 1), ease-out | anim:0s/ease",
+      "veces": 9
+    },
+    {
+      "valor": "0.1s | ease-in | anim:0s/ease",
+      "veces": 9
+    },
+    {
+      "valor": "0.12s | cubic-bezier(0, 0, 0.2, 1) | anim:0s/ease",
+      "veces": 3
+    },
+    {
+      "valor": "0.2s | cubic-bezier(0, 0, 0.2, 1) | anim:0s/ease",
+      "veces": 3
+    }
+  ],
+  "nav": {
+    "altoPx": 60,
+    "anchoPx": 379,
+    "fijado": "sticky"
+  },
+  "radios": [
+    {
+      "px": 0,
+      "veces": 26
+    },
+    {
+      "px": 2,
+      "veces": 18
+    },
+    {
+      "px": 33554400,
+      "veces": 3
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 555562,
+    "transferDocumento": 37584,
+    "domContentLoadedMs": 1941,
+    "lcpAproxMs": 2268,
+    "nRecursos": 49
+  },
+  "elementosDeTextoMedidos": 47,
+  "tituloPagina": "Textures | Brand Textures for AI Agents"
+}

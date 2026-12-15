@@ -1,0 +1,217 @@
+{
+  "slug": "arc",
+  "urlPedida": "https://arc.net",
+  "urlFinal": "https://arc.net/",
+  "viewport": "390x844",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "ABC Oracle",
+      "caracteres": 7302
+    },
+    {
+      "familia": "-apple-system",
+      "caracteres": 2554
+    },
+    {
+      "familia": "Exposure VAR",
+      "caracteres": 302
+    },
+    {
+      "familia": "ABC Favorit Mono",
+      "caracteres": 98
+    }
+  ],
+  "fontSizesPx": [
+    11,
+    11.5,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    22,
+    24,
+    34,
+    36,
+    48,
+    52
+  ],
+  "h1Px": 52,
+  "bodyPxRaiz": 16,
+  "relacionH1Body": 3.25,
+  "medianaRelacionEscala": 1.071,
+  "lineHeightCuerpo": 1.41,
+  "lineHeightH1": 1.01,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 342,
+    "chAprox": 23,
+    "muestra": "Dia is replacing Arc. It’s the new browser from the team that built Arc, and it "
+  },
+  "contenedorPrincipalPx": 390,
+  "grids": [],
+  "espaciadoFrecuente": [
+    {
+      "px": 4,
+      "veces": 78
+    },
+    {
+      "px": 24,
+      "veces": 45
+    },
+    {
+      "px": 5,
+      "veces": 42
+    },
+    {
+      "px": 7,
+      "veces": 31
+    },
+    {
+      "px": 6,
+      "veces": 25
+    },
+    {
+      "px": 9,
+      "veces": 21
+    },
+    {
+      "px": 10,
+      "veces": 20
+    },
+    {
+      "px": 8,
+      "veces": 17
+    },
+    {
+      "px": 14,
+      "veces": 16
+    },
+    {
+      "px": 16,
+      "veces": 8
+    },
+    {
+      "px": 25.375,
+      "veces": 8
+    },
+    {
+      "px": 20,
+      "veces": 7
+    }
+  ],
+  "multiplosDe8EnTop12": 3,
+  "multiplosDe4EnTop12": 5,
+  "coloresDistintosAgrupados": 9,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgba(0, 0, 0, 0.85)",
+      "veces": 389,
+      "areaAprox": 3708957
+    },
+    {
+      "ejemplo": "rgb(127, 127, 127)",
+      "veces": 38,
+      "areaAprox": 794628
+    },
+    {
+      "ejemplo": "rgb(255, 255, 255)",
+      "veces": 21,
+      "areaAprox": 223922
+    },
+    {
+      "ejemplo": "rgb(159, 159, 159)",
+      "veces": 12,
+      "areaAprox": 76245
+    },
+    {
+      "ejemplo": "rgb(26, 26, 26)",
+      "veces": 125,
+      "areaAprox": 63760
+    },
+    {
+      "ejemplo": "rgb(200, 107, 0)",
+      "veces": 12,
+      "areaAprox": 3564
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.2s | ease | anim:0s/ease",
+      "veces": 35
+    },
+    {
+      "valor": "0.7s | ease | anim:0s/ease",
+      "veces": 26
+    },
+    {
+      "valor": "0.25s | cubic-bezier(0.16, 1, 0.3, 1) | anim:0s/ease",
+      "veces": 17
+    },
+    {
+      "valor": "0.28s | cubic-bezier(0.16, 1, 0.3, 1) | anim:0s/ease",
+      "veces": 16
+    },
+    {
+      "valor": "0.15s | cubic-bezier(0.16, 1, 0.3, 1) | anim:0s/ease",
+      "veces": 8
+    },
+    {
+      "valor": "0.3s, 0.15s | cubic-bezier(0.16, 1, 0.3, 1), ease | anim:0s/ease",
+      "veces": 8
+    },
+    {
+      "valor": "0.24s, 0.34s, 0s | ease, cubic-bezier(0.16, 1, 0.3, 1), ease | anim:0s/ease",
+      "veces": 7
+    },
+    {
+      "valor": "0.36s | cubic-bezier(0.16, 1, 0.3, 1) | anim:0s/ease",
+      "veces": 6
+    }
+  ],
+  "nav": {
+    "altoPx": 255,
+    "anchoPx": 342,
+    "fijado": "static"
+  },
+  "radios": [
+    {
+      "px": 0,
+      "veces": 270
+    },
+    {
+      "px": 5,
+      "veces": 11
+    },
+    {
+      "px": 999,
+      "veces": 9
+    },
+    {
+      "px": 6,
+      "veces": 9
+    },
+    {
+      "px": 60,
+      "veces": 1
+    },
+    {
+      "px": 12,
+      "veces": 1
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 1749589,
+    "transferDocumento": 24939,
+    "domContentLoadedMs": 330,
+    "lcpAproxMs": 432,
+    "nRecursos": 88
+  },
+  "elementosDeTextoMedidos": 301,
+  "tituloPagina": "A farewell to Arc"
+}

@@ -1,0 +1,194 @@
+{
+  "slug": "vercel",
+  "urlPedida": "https://vercel.com",
+  "urlFinal": "https://vercel.com/",
+  "viewport": "1440x900",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "GeistSans",
+      "caracteres": 2269
+    },
+    {
+      "familia": "Geist Mono",
+      "caracteres": 35
+    }
+  ],
+  "fontSizesPx": [
+    11,
+    12,
+    13,
+    14,
+    16,
+    24,
+    56,
+    64
+  ],
+  "h1Px": 64,
+  "bodyPxRaiz": 16,
+  "relacionH1Body": 4,
+  "medianaRelacionEscala": 1.143,
+  "lineHeightCuerpo": 1.429,
+  "lineHeightH1": 1,
+  "medida": {
+    "maxWidthComputado": "288px",
+    "anchoPx": 288,
+    "chAprox": 24,
+    "muestra": "Run Python backends, queues, and daemons on Vercel, alongside your frontend."
+  },
+  "contenedorPrincipalPx": 1440,
+  "grids": [
+    {
+      "anchoPx": 1392,
+      "columnas": 12
+    },
+    {
+      "anchoPx": 1392,
+      "columnas": 12
+    },
+    {
+      "anchoPx": 1392,
+      "columnas": 12
+    },
+    {
+      "anchoPx": 1392,
+      "columnas": 12
+    },
+    {
+      "anchoPx": 1392,
+      "columnas": 12
+    }
+  ],
+  "espaciadoFrecuente": [
+    {
+      "px": 2,
+      "veces": 326
+    },
+    {
+      "px": 6,
+      "veces": 259
+    },
+    {
+      "px": 12,
+      "veces": 30
+    },
+    {
+      "px": 4,
+      "veces": 15
+    },
+    {
+      "px": 16,
+      "veces": 14
+    },
+    {
+      "px": 8,
+      "veces": 12
+    },
+    {
+      "px": 3,
+      "veces": 6
+    },
+    {
+      "px": 5,
+      "veces": 3
+    }
+  ],
+  "multiplosDe8EnTop12": 2,
+  "multiplosDe4EnTop12": 4,
+  "coloresDistintosAgrupados": 6,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgb(235, 235, 235)",
+      "veces": 155,
+      "areaAprox": 1027073
+    },
+    {
+      "ejemplo": "rgb(23, 23, 23)",
+      "veces": 55,
+      "areaAprox": 736268
+    },
+    {
+      "ejemplo": "rgb(77, 77, 77)",
+      "veces": 92,
+      "areaAprox": 278465
+    },
+    {
+      "ejemplo": "rgb(255, 255, 255)",
+      "veces": 6,
+      "areaAprox": 56828
+    },
+    {
+      "ejemplo": "rgb(102, 102, 102)",
+      "veces": 1,
+      "areaAprox": 2160
+    },
+    {
+      "ejemplo": "rgb(0, 104, 214)",
+      "veces": 1,
+      "areaAprox": 609
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.1s | cubic-bezier(0.4, 0, 0.2, 1) | anim:0s/ease",
+      "veces": 80
+    },
+    {
+      "valor": "0.15s | cubic-bezier(0.4, 0, 0.2, 1) | anim:0s/ease",
+      "veces": 8
+    },
+    {
+      "valor": "0.2s | cubic-bezier(0, 0, 0.2, 1) | anim:0s/ease",
+      "veces": 7
+    },
+    {
+      "valor": "0.3s | cubic-bezier(0.4, 0, 0.2, 1) | anim:0s/ease",
+      "veces": 5
+    },
+    {
+      "valor": "0.5s | cubic-bezier(0, 0, 0.2, 1) | anim:0s/ease",
+      "veces": 4
+    },
+    {
+      "valor": "0s | ease | anim:2s/ease",
+      "veces": 3
+    },
+    {
+      "valor": "0s | ease | anim:0.95s/ease",
+      "veces": 3
+    },
+    {
+      "valor": "0s | ease | anim:1s/ease",
+      "veces": 3
+    }
+  ],
+  "nav": {
+    "altoPx": 64,
+    "anchoPx": 1440,
+    "fijado": "sticky"
+  },
+  "radios": [
+    {
+      "px": 0,
+      "veces": 147
+    },
+    {
+      "px": 33554400,
+      "veces": 5
+    },
+    {
+      "px": 20,
+      "veces": 3
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 2146373,
+    "transferDocumento": 56091,
+    "domContentLoadedMs": 566,
+    "lcpAproxMs": 568,
+    "nRecursos": 129
+  },
+  "elementosDeTextoMedidos": 155,
+  "tituloPagina": "Agentic Infrastructure - Vercel"
+}

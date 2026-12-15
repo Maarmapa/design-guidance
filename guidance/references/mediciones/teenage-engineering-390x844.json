@@ -1,0 +1,110 @@
+{
+  "slug": "teenage-engineering",
+  "urlPedida": "https://teenage.engineering",
+  "urlFinal": "https://teenage.engineering/",
+  "viewport": "390x844",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "te-20",
+      "caracteres": 529
+    }
+  ],
+  "fontSizesPx": [
+    10.3469,
+    10.7449,
+    13.2807,
+    14.3265,
+    21.4898
+  ],
+  "h1Px": null,
+  "bodyPxRaiz": 16,
+  "relacionH1Body": null,
+  "medianaRelacionEscala": 1.236,
+  "lineHeightCuerpo": 1.154,
+  "lineHeightH1": null,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 93,
+    "chAprox": 10,
+    "muestra": "teenage engineering"
+  },
+  "contenedorPrincipalPx": 390,
+  "grids": [
+    {
+      "anchoPx": 389,
+      "columnas": 2
+    },
+    {
+      "anchoPx": 354,
+      "columnas": 12
+    }
+  ],
+  "espaciadoFrecuente": [
+    {
+      "px": 7.9592,
+      "veces": 2
+    },
+    {
+      "px": 21.4898,
+      "veces": 2
+    }
+  ],
+  "multiplosDe8EnTop12": 0,
+  "multiplosDe4EnTop12": 0,
+  "coloresDistintosAgrupados": 5,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgb(245, 245, 245)",
+      "veces": 38,
+      "areaAprox": 79630
+    },
+    {
+      "ejemplo": "rgb(15, 14, 18)",
+      "veces": 2,
+      "areaAprox": 36647
+    },
+    {
+      "ejemplo": "rgb(215, 216, 219)",
+      "veces": 2,
+      "areaAprox": 33834
+    },
+    {
+      "ejemplo": "rgb(0, 0, 0)",
+      "veces": 2,
+      "areaAprox": 25368
+    },
+    {
+      "ejemplo": "rgb(178, 178, 178)",
+      "veces": 1,
+      "areaAprox": 18324
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.15s | ease | anim:0s/ease",
+      "veces": 1
+    }
+  ],
+  "nav": null,
+  "radios": [
+    {
+      "px": 0,
+      "veces": 21
+    },
+    {
+      "px": 7.9592,
+      "veces": 1
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 559873,
+    "transferDocumento": 40207,
+    "domContentLoadedMs": 217,
+    "lcpAproxMs": 220,
+    "nRecursos": 127
+  },
+  "elementosDeTextoMedidos": 22,
+  "tituloPagina": "teenage engineering"
+}

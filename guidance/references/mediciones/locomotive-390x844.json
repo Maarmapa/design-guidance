@@ -1,0 +1,138 @@
+{
+  "slug": "locomotive",
+  "urlPedida": "https://locomotive.ca/en",
+  "urlFinal": "https://locomotive.ca/en",
+  "viewport": "390x844",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "HelveticaNowDisplay",
+      "caracteres": 1250
+    },
+    {
+      "familia": "LocomotiveNew",
+      "caracteres": 546
+    }
+  ],
+  "fontSizesPx": [
+    18,
+    35.685,
+    36,
+    40
+  ],
+  "h1Px": 36,
+  "bodyPxRaiz": 15,
+  "relacionH1Body": 2.4,
+  "medianaRelacionEscala": 1.111,
+  "lineHeightCuerpo": 1.2,
+  "lineHeightH1": 1.1,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 350,
+    "chAprox": 23,
+    "muestra": "From strategy to deployment and maintenance, we're the ultimate digital one-stop"
+  },
+  "contenedorPrincipalPx": 390,
+  "grids": [
+    {
+      "anchoPx": 390,
+      "columnas": 4
+    },
+    {
+      "anchoPx": 390,
+      "columnas": 4
+    },
+    {
+      "anchoPx": 390,
+      "columnas": 4
+    },
+    {
+      "anchoPx": 350,
+      "columnas": 4
+    },
+    {
+      "anchoPx": 350,
+      "columnas": 4
+    }
+  ],
+  "espaciadoFrecuente": [
+    {
+      "px": 50,
+      "veces": 13
+    },
+    {
+      "px": 4,
+      "veces": 8
+    },
+    {
+      "px": 20,
+      "veces": 4
+    },
+    {
+      "px": 40,
+      "veces": 2
+    },
+    {
+      "px": 5.4,
+      "veces": 2
+    },
+    {
+      "px": 2.7,
+      "veces": 2
+    },
+    {
+      "px": 30,
+      "veces": 1
+    },
+    {
+      "px": 10,
+      "veces": 1
+    }
+  ],
+  "multiplosDe8EnTop12": 1,
+  "multiplosDe4EnTop12": 3,
+  "coloresDistintosAgrupados": 2,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgb(0, 0, 0)",
+      "veces": 156,
+      "areaAprox": 1763805
+    },
+    {
+      "ejemplo": "rgb(255, 255, 255)",
+      "veces": 10,
+      "areaAprox": 102743
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.9s | cubic-bezier(0.215, 0.61, 0.355, 1) | anim:0s/ease",
+      "veces": 1
+    },
+    {
+      "valor": "0s | ease | anim:0.9s/cubic-bezier(0.215, 0.61, 0.355, 1)",
+      "veces": 1
+    },
+    {
+      "valor": "0.2s | cubic-bezier(0.215, 0.61, 0.355, 1) | anim:0s/ease",
+      "veces": 1
+    }
+  ],
+  "nav": null,
+  "radios": [
+    {
+      "px": 0,
+      "veces": 83
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 2095664,
+    "transferDocumento": 16268,
+    "domContentLoadedMs": 931,
+    "lcpAproxMs": 708,
+    "nRecursos": 23
+  },
+  "elementosDeTextoMedidos": 83,
+  "tituloPagina": "Locomotive | Montreal web agency"
+}

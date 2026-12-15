@@ -1,0 +1,173 @@
+{
+  "slug": "lusion",
+  "urlPedida": "https://lusion.co",
+  "urlFinal": "https://lusion.co/",
+  "viewport": "1440x900",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "Aeonik",
+      "caracteres": 1888
+    }
+  ],
+  "fontSizesPx": [
+    11.88,
+    12.96,
+    14,
+    14.4,
+    18,
+    21.6,
+    26,
+    36,
+    38,
+    48.6,
+    50.4,
+    86.4,
+    108,
+    115.2,
+    144
+  ],
+  "h1Px": 36,
+  "bodyPxRaiz": 16,
+  "relacionH1Body": 2.25,
+  "medianaRelacionEscala": 1.204,
+  "lineHeightCuerpo": 1.15,
+  "lineHeightH1": 1.1,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 71,
+    "chAprox": 6,
+    "muestra": "Let's talk"
+  },
+  "contenedorPrincipalPx": 1440,
+  "grids": [
+    {
+      "anchoPx": 1440,
+      "columnas": 12
+    },
+    {
+      "anchoPx": 1440,
+      "columnas": 12
+    },
+    {
+      "anchoPx": 1440,
+      "columnas": 12
+    },
+    {
+      "anchoPx": 1440,
+      "columnas": 12
+    },
+    {
+      "anchoPx": 1440,
+      "columnas": 12
+    }
+  ],
+  "espaciadoFrecuente": [
+    {
+      "px": 19.44,
+      "veces": 12
+    },
+    {
+      "px": 12.96,
+      "veces": 12
+    },
+    {
+      "px": 216,
+      "veces": 3
+    },
+    {
+      "px": 57.6,
+      "veces": 2
+    },
+    {
+      "px": 50.4,
+      "veces": 2
+    },
+    {
+      "px": 153.375,
+      "veces": 1
+    },
+    {
+      "px": 253.44,
+      "veces": 1
+    },
+    {
+      "px": 21.6,
+      "veces": 1
+    },
+    {
+      "px": 14.4,
+      "veces": 1
+    }
+  ],
+  "multiplosDe8EnTop12": 1,
+  "multiplosDe4EnTop12": 1,
+  "coloresDistintosAgrupados": 2,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgb(0, 0, 0)",
+      "veces": 140,
+      "areaAprox": 2677132
+    },
+    {
+      "ejemplo": "rgb(255, 255, 255)",
+      "veces": 50,
+      "areaAprox": 1119176
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.3s | cubic-bezier(0.4, 0, 0.1, 1) | anim:0s/ease",
+      "veces": 8
+    },
+    {
+      "valor": "0.4s, 0.4s | ease, cubic-bezier(0.4, 0, 0.1, 1) | anim:0s/ease",
+      "veces": 8
+    },
+    {
+      "valor": "0.4s | cubic-bezier(0.35, 0, 0, 1) | anim:0s/ease",
+      "veces": 8
+    },
+    {
+      "valor": "0s | ease | anim:3s/cubic-bezier(0.1, 0, 0.1, 1)",
+      "veces": 6
+    },
+    {
+      "valor": "0.5s, 0.4s | cubic-bezier(0.35, 0, 0, 1), cubic-bezier(0.35, 0, 0, 1) | anim:0s/ease",
+      "veces": 4
+    },
+    {
+      "valor": "0.6s | cubic-bezier(0.35, 0, 0, 1) | anim:0s/ease",
+      "veces": 4
+    },
+    {
+      "valor": "0.5s | ease | anim:0s/ease",
+      "veces": 3
+    },
+    {
+      "valor": "0.4s | cubic-bezier(0.4, 0, 0.1, 1) | anim:0s/ease",
+      "veces": 3
+    }
+  ],
+  "nav": {
+    "altoPx": 146,
+    "anchoPx": 1440,
+    "fijado": "fixed"
+  },
+  "radios": [
+    {
+      "px": 0,
+      "veces": 95
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 510479,
+    "transferDocumento": 7416,
+    "domContentLoadedMs": 717,
+    "lcpAproxMs": 1044,
+    "nRecursos": 102
+  },
+  "elementosDeTextoMedidos": 95,
+  "tituloPagina": "Lusion - Award Winning 3D and Interactive Web Studio"
+}

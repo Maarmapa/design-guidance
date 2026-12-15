@@ -1,0 +1,128 @@
+{
+  "slug": "lando-norris",
+  "urlPedida": "https://landonorris.com",
+  "urlFinal": "https://landonorris.com/",
+  "viewport": "390x844",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "Mona Sans Variable",
+      "caracteres": 1227
+    },
+    {
+      "familia": "Brier",
+      "caracteres": 404
+    }
+  ],
+  "fontSizesPx": [
+    7.04167,
+    8.66667,
+    9.75,
+    10.8333,
+    13.5417,
+    14,
+    14.0833,
+    16.25,
+    18.4167,
+    26,
+    28.1667,
+    32,
+    37.9167,
+    39,
+    43.3333
+  ],
+  "h1Px": 38,
+  "bodyPxRaiz": 14,
+  "relacionH1Body": 2.71,
+  "medianaRelacionEscala": 1.133,
+  "lineHeightCuerpo": 1,
+  "lineHeightH1": 1.158,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 58,
+    "chAprox": 7,
+    "muestra": "tap to lock"
+  },
+  "contenedorPrincipalPx": 390,
+  "grids": [
+    {
+      "anchoPx": 363,
+      "columnas": 2
+    },
+    {
+      "anchoPx": 363,
+      "columnas": 2
+    },
+    {
+      "anchoPx": 363,
+      "columnas": 2
+    },
+    {
+      "anchoPx": 363,
+      "columnas": 2
+    }
+  ],
+  "espaciadoFrecuente": [],
+  "multiplosDe8EnTop12": 0,
+  "multiplosDe4EnTop12": 0,
+  "coloresDistintosAgrupados": 7,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgb(40, 44, 32)",
+      "veces": 88,
+      "areaAprox": 264173
+    },
+    {
+      "ejemplo": "rgb(221, 225, 210)",
+      "veces": 30,
+      "areaAprox": 158770
+    },
+    {
+      "ejemplo": "rgb(178, 199, 58)",
+      "veces": 18,
+      "areaAprox": 108029
+    },
+    {
+      "ejemplo": "rgb(244, 244, 237)",
+      "veces": 46,
+      "areaAprox": 73760
+    },
+    {
+      "ejemplo": "rgb(180, 184, 165)",
+      "veces": 34,
+      "areaAprox": 61116
+    },
+    {
+      "ejemplo": "rgb(83, 84, 80)",
+      "veces": 22,
+      "areaAprox": 45622
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.75s, 0.75s | cubic-bezier(0.65, 0.05, 0, 1), cubic-bezier(0.65, 0.05, 0, 1) | anim:0s/ease",
+      "veces": 17
+    },
+    {
+      "valor": "0.75s | cubic-bezier(0.65, 0.05, 0, 1) | anim:0s/ease",
+      "veces": 1
+    }
+  ],
+  "nav": null,
+  "radios": [
+    {
+      "px": 0,
+      "veces": 135
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 181977,
+    "transferDocumento": 44481,
+    "domContentLoadedMs": 1075,
+    "lcpAproxMs": 268,
+    "nRecursos": 71
+  },
+  "elementosDeTextoMedidos": 135,
+  "tituloPagina": "McLaren Formula 1 Driver — Lando Norris"
+}

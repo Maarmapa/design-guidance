@@ -1,0 +1,220 @@
+{
+  "slug": "stripe",
+  "urlPedida": "https://stripe.com",
+  "urlFinal": "https://stripe.com/",
+  "viewport": "390x844",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "sohne-var",
+      "caracteres": 14202
+    },
+    {
+      "familia": "SourceCodePro",
+      "caracteres": 2
+    }
+  ],
+  "fontSizesPx": [
+    7.2,
+    8,
+    9,
+    9.42,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    34,
+    110
+  ],
+  "h1Px": 34,
+  "bodyPxRaiz": 16,
+  "relacionH1Body": 2.13,
+  "medianaRelacionEscala": 1.1,
+  "lineHeightCuerpo": 1.35,
+  "lineHeightH1": 1.03,
+  "medida": {
+    "maxWidthComputado": "608px",
+    "anchoPx": 358,
+    "chAprox": 26,
+    "muestra": "From the Fortune 100 to the Forbes Cloud 100, vertical SaaS platforms use Stripe"
+  },
+  "contenedorPrincipalPx": 390,
+  "grids": [
+    {
+      "anchoPx": 438,
+      "columnas": 3
+    },
+    {
+      "anchoPx": 429,
+      "columnas": 2
+    },
+    {
+      "anchoPx": 428,
+      "columnas": 5
+    },
+    {
+      "anchoPx": 390,
+      "columnas": 4
+    },
+    {
+      "anchoPx": 390,
+      "columnas": 4
+    }
+  ],
+  "espaciadoFrecuente": [
+    {
+      "px": 8,
+      "veces": 77
+    },
+    {
+      "px": 24,
+      "veces": 39
+    },
+    {
+      "px": 16,
+      "veces": 30
+    },
+    {
+      "px": 4,
+      "veces": 20
+    },
+    {
+      "px": 13.5,
+      "veces": 19
+    },
+    {
+      "px": 10,
+      "veces": 19
+    },
+    {
+      "px": 7,
+      "veces": 16
+    },
+    {
+      "px": 2,
+      "veces": 13
+    },
+    {
+      "px": 12,
+      "veces": 11
+    },
+    {
+      "px": 12.5,
+      "veces": 10
+    },
+    {
+      "px": 6,
+      "veces": 10
+    },
+    {
+      "px": 14.5,
+      "veces": 9
+    }
+  ],
+  "multiplosDe8EnTop12": 3,
+  "multiplosDe4EnTop12": 5,
+  "coloresDistintosAgrupados": 20,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgb(80, 97, 122)",
+      "veces": 352,
+      "areaAprox": 1702182
+    },
+    {
+      "ejemplo": "rgb(100, 116, 141)",
+      "veces": 174,
+      "areaAprox": 1541739
+    },
+    {
+      "ejemplo": "rgb(6, 27, 49)",
+      "veces": 236,
+      "areaAprox": 1394239
+    },
+    {
+      "ejemplo": "rgb(255, 255, 255)",
+      "veces": 101,
+      "areaAprox": 605158
+    },
+    {
+      "ejemplo": "rgb(83, 58, 253)",
+      "veces": 65,
+      "areaAprox": 306047
+    },
+    {
+      "ejemplo": "rgb(131, 155, 200)",
+      "veces": 8,
+      "areaAprox": 263056
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.3s | cubic-bezier(0.25, 1, 0.5, 1) | anim:0s/ease",
+      "veces": 351
+    },
+    {
+      "valor": "0.15s | linear | anim:0s/ease",
+      "veces": 36
+    },
+    {
+      "valor": "0.3s, 0.3s, 0.3s, 0.3s | cubic-bezier(0.25, 1, 0.5, 1), cubic-bezier(0.25, 1, 0.5, 1), cubic-bezier(0.25, 1, 0.5, 1), cubic-bezier(0.25, 1, 0.5, 1) | anim:0s/ease",
+      "veces": 22
+    },
+    {
+      "valor": "0.8s | cubic-bezier(0.165, 0.84, 0.44, 1) | anim:0s/ease",
+      "veces": 22
+    },
+    {
+      "valor": "0.6s | cubic-bezier(0.16, 1, 0.3, 1) | anim:0s/ease",
+      "veces": 12
+    },
+    {
+      "valor": "0.1s | steps(1) | anim:0s/ease",
+      "veces": 6
+    },
+    {
+      "valor": "0.25s, 0.25s, 0.1s | ease-in-out, ease-in-out, ease-in-out | anim:0s/ease",
+      "veces": 5
+    },
+    {
+      "valor": "0.5s, 0s | cubic-bezier(0.65, 0, 0.35, 1), steps(1) | anim:0s/ease",
+      "veces": 4
+    }
+  ],
+  "nav": {
+    "altoPx": 66,
+    "anchoPx": 390,
+    "fijado": "relative"
+  },
+  "radios": [
+    {
+      "px": 0,
+      "veces": 532
+    },
+    {
+      "px": 4,
+      "veces": 26
+    },
+    {
+      "px": 6,
+      "veces": 3
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 1626239,
+    "transferDocumento": 131837,
+    "domContentLoadedMs": 1253,
+    "lcpAproxMs": 1448,
+    "nRecursos": 210
+  },
+  "elementosDeTextoMedidos": 561,
+  "tituloPagina": "Stripe | Financial Infrastructure to Grow Your Revenue"
+}

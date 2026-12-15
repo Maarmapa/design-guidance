@@ -1,0 +1,149 @@
+{
+  "slug": "textures-dev",
+  "urlPedida": "https://textures.dev",
+  "urlFinal": "https://textures.dev/",
+  "viewport": "1440x900",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "suisse",
+      "caracteres": 419
+    }
+  ],
+  "fontSizesPx": [
+    12,
+    14,
+    16,
+    18,
+    50
+  ],
+  "h1Px": 50,
+  "bodyPxRaiz": 16,
+  "relacionH1Body": 3.13,
+  "medianaRelacionEscala": 1.167,
+  "lineHeightCuerpo": 1.5,
+  "lineHeightH1": 1,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 47,
+    "chAprox": 3,
+    "muestra": "Log In"
+  },
+  "contenedorPrincipalPx": 1429,
+  "grids": [
+    {
+      "anchoPx": 1189,
+      "columnas": 2
+    }
+  ],
+  "espaciadoFrecuente": [
+    {
+      "px": 4,
+      "veces": 18
+    },
+    {
+      "px": 6,
+      "veces": 3
+    },
+    {
+      "px": 12,
+      "veces": 2
+    },
+    {
+      "px": 20,
+      "veces": 2
+    },
+    {
+      "px": 28,
+      "veces": 1
+    }
+  ],
+  "multiplosDe8EnTop12": 0,
+  "multiplosDe4EnTop12": 4,
+  "coloresDistintosAgrupados": 4,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgb(107, 107, 107)",
+      "veces": 15,
+      "areaAprox": 54414
+    },
+    {
+      "ejemplo": "rgb(1, 1, 1)",
+      "veces": 7,
+      "areaAprox": 40445
+    },
+    {
+      "ejemplo": "rgb(255, 255, 255)",
+      "veces": 6,
+      "areaAprox": 15606
+    },
+    {
+      "ejemplo": "rgb(255, 204, 0)",
+      "veces": 1,
+      "areaAprox": 5751
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.15s | cubic-bezier(0.4, 0, 0.2, 1) | anim:0s/ease",
+      "veces": 10
+    },
+    {
+      "valor": "0.2s | cubic-bezier(0.4, 0, 0.2, 1) | anim:0s/ease",
+      "veces": 6
+    },
+    {
+      "valor": "0.15s, 0.2s, 0.2s | ease-out, ease-out, ease-out | anim:0s/ease",
+      "veces": 5
+    },
+    {
+      "valor": "0.2s, 0.3s, 0.3s, 0.2s | ease-out, cubic-bezier(0.23, 1, 0.32, 1), ease-out, ease-out | anim:0s/ease",
+      "veces": 5
+    },
+    {
+      "valor": "0.2s, 0.3s, 0.3s, 0.2s | ease-out, cubic-bezier(0.34, 1.56, 0.64, 1), cubic-bezier(0.34, 1.56, 0.64, 1), ease-out | anim:0s/ease",
+      "veces": 5
+    },
+    {
+      "valor": "0.1s | ease-in | anim:0s/ease",
+      "veces": 5
+    },
+    {
+      "valor": "0s | ease | anim:1.15s/linear(0 0%, 0.11 7%, 0.3617 15.8%, 0.5037 21%, 0.6413 27.2%, 0.747 33.3%, 0.8426 41.2%, 0.9095 50%, 0.9546 60.5%, 0.9763 70.2%, 0.9885 80.7%, 0.9945 91.2%, 1 100%)",
+      "veces": 4
+    },
+    {
+      "valor": "0.12s | cubic-bezier(0, 0, 0.2, 1) | anim:0s/ease",
+      "veces": 3
+    }
+  ],
+  "nav": {
+    "altoPx": 64,
+    "anchoPx": 1429,
+    "fijado": "sticky"
+  },
+  "radios": [
+    {
+      "px": 0,
+      "veces": 15
+    },
+    {
+      "px": 2,
+      "veces": 12
+    },
+    {
+      "px": 33554400,
+      "veces": 1
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 545518,
+    "transferDocumento": 37528,
+    "domContentLoadedMs": 1197,
+    "lcpAproxMs": 1420,
+    "nRecursos": 57
+  },
+  "elementosDeTextoMedidos": 28,
+  "tituloPagina": "Textures | Brand Textures for AI Agents"
+}
