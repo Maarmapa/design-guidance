@@ -1,0 +1,15 @@
+/* Base compartida v1 — escala cerrada, foco, movimiento quieto.
+   Importa este archivo + el CSS de tu lenguaje (producto.css, etc.). */
+:root{
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px;
+  --target-min:24px;      /* WCAG 2.2 AA 2.5.8: mínimo 24x24 CSS px */
+  --target-movil:44px;    /* meta para la acción primaria en móvil */
+  --focus-w:2px; --focus-offset:2px;
+  --m-fast:180ms; --m-base:250ms; --m-ceiling:300ms;
+  --ease-out:cubic-bezier(0.22,1,0.36,1);
+}
+:focus-visible{outline:var(--focus-w) solid var(--foco,currentColor); outline-offset:var(--focus-offset)}
+.tnum{font-variant-numeric:tabular-nums; font-feature-settings:"tnum" 1}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; scroll-behavior:auto!important}
+}

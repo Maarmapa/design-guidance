@@ -1,0 +1,26 @@
+[
+  {
+    "route": "/",
+    "viewport": "1440x900",
+    "file": "home-desktop.png",
+    "bytes": 983625
+  },
+  {
+    "route": "/full-circle",
+    "viewport": "1440x900",
+    "file": "full-circle-desktop.png",
+    "bytes": 111500
+  },
+  {
+    "route": "/",
+    "viewport": "390x844",
+    "file": "home-mobile.png",
+    "bytes": 290002
+  },
+  {
+    "route": "/full-circle",
+    "viewport": "390x844",
+    "file": "full-circle-mobile.png",
+    "bytes": 80171
+  }
+]

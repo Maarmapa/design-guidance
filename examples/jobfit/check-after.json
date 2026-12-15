@@ -1,0 +1,423 @@
+{
+  "generatedAt": "2026-12-15T02:49:22.915Z",
+  "url": "http://localhost:3100",
+  "results": [
+    {
+      "route": "/",
+      "viewport": "1440x900",
+      "url": "http://localhost:3100/",
+      "axeViolations": [
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "nodes": 17
+        }
+      ],
+      "checks": {
+        "minFontPx": 12,
+        "bodyFontMedianPx": 12,
+        "smallText": [],
+        "smallTextCount": 0,
+        "contrastFailures": [],
+        "contrastFailCount": 0,
+        "smallTargets": [
+          {
+            "text": "Saltar a los avisos",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "text": "Privacidad",
+            "w": 68,
+            "h": 18
+          },
+          {
+            "text": "¿Sin PDF? Pega el texto de tu CV",
+            "w": 210,
+            "h": 20
+          },
+          {
+            "text": "Sube tu CV en el Paso 1 para ordenar est",
+            "w": 415,
+            "h": 20
+          },
+          {
+            "text": "o prueba con un perfil de ejemplo",
+            "w": 218,
+            "h": 20
+          },
+          {
+            "text": "¿Por qué PDF y no “Sign in with LinkedIn",
+            "w": 480,
+            "h": 17
+          },
+          {
+            "text": "Política de privacidad completa",
+            "w": 173,
+            "h": 16
+          },
+          {
+            "text": "BUTTON",
+            "w": 37,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 25,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 24,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 17,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 11,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 11,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 9,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 8,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 6,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 6,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 5,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 5,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 5,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 4,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 4,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 4,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 4,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 3,
+            "h": 6
+          },
+          {
+            "text": "BUTTON",
+            "w": 2,
+            "h": 6
+          },
+          {
+            "text": "Ashby",
+            "w": 55,
+            "h": 22
+          },
+          {
+            "text": "Senior Security Operations Engineer",
+            "w": 364,
+            "h": 23
+          },
+          {
+            "text": "BNE",
+            "w": 43,
+            "h": 22
+          },
+          {
+            "text": "MERCADERISTAS",
+            "w": 364,
+            "h": 23
+          }
+        ],
+        "smallTargetCount": 138,
+        "overflowX": false,
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      "vitals": {
+        "lcpMs": 132,
+        "cls": 0,
+        "inpApproxMs": null,
+        "tbtApproxMs": 42,
+        "note": "INP requiere interacción real; se reporta TBT aprox. desde duration. Usa Lighthouse para INP medido."
+      },
+      "error": null
+    },
+    {
+      "route": "/full-circle",
+      "viewport": "1440x900",
+      "url": "http://localhost:3100/full-circle",
+      "axeViolations": [],
+      "checks": {
+        "minFontPx": 14,
+        "bodyFontMedianPx": 14,
+        "smallText": [],
+        "smallTextCount": 0,
+        "contrastFailures": [],
+        "contrastFailCount": 0,
+        "smallTargets": [],
+        "smallTargetCount": 0,
+        "overflowX": false,
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      "vitals": {
+        "lcpMs": 40,
+        "cls": 0,
+        "inpApproxMs": null,
+        "tbtApproxMs": 10,
+        "note": "INP requiere interacción real; se reporta TBT aprox. desde duration. Usa Lighthouse para INP medido."
+      },
+      "error": null
+    },
+    {
+      "route": "/",
+      "viewport": "390x844",
+      "url": "http://localhost:3100/",
+      "axeViolations": [],
+      "checks": {
+        "minFontPx": 12,
+        "bodyFontMedianPx": 12,
+        "smallText": [],
+        "smallTextCount": 0,
+        "contrastFailures": [],
+        "contrastFailCount": 0,
+        "smallTargets": [
+          {
+            "text": "Saltar a los avisos",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "text": "Privacidad",
+            "w": 68,
+            "h": 18
+          },
+          {
+            "text": "¿Sin PDF? Pega el texto de tu CV",
+            "w": 210,
+            "h": 20
+          },
+          {
+            "text": "o prueba con un perfil de ejemplo",
+            "w": 218,
+            "h": 20
+          },
+          {
+            "text": "¿Por qué PDF y no “Sign in with LinkedIn",
+            "w": 294,
+            "h": 17
+          },
+          {
+            "text": "Política de privacidad completa",
+            "w": 173,
+            "h": 16
+          },
+          {
+            "text": "Ashby",
+            "w": 55,
+            "h": 22
+          },
+          {
+            "text": "Senior Security Operations Engineer",
+            "w": 324,
+            "h": 23
+          },
+          {
+            "text": "BNE",
+            "w": 43,
+            "h": 22
+          },
+          {
+            "text": "MERCADERISTAS",
+            "w": 324,
+            "h": 23
+          },
+          {
+            "text": "Empleos Públicos",
+            "w": 123,
+            "h": 22
+          },
+          {
+            "text": "Greenhouse",
+            "w": 90,
+            "h": 22
+          },
+          {
+            "text": "Lever",
+            "w": 51,
+            "h": 22
+          },
+          {
+            "text": "SmartRecruiters",
+            "w": 115,
+            "h": 22
+          },
+          {
+            "text": "Senior Manager, Infrastructure Finance",
+            "w": 324,
+            "h": 23
+          },
+          {
+            "text": "Ashby",
+            "w": 55,
+            "h": 22
+          },
+          {
+            "text": "BNE",
+            "w": 43,
+            "h": 22
+          },
+          {
+            "text": "CONSULTORA DE BELLEZA",
+            "w": 324,
+            "h": 23
+          },
+          {
+            "text": "Empleos Públicos",
+            "w": 123,
+            "h": 22
+          },
+          {
+            "text": "Analista de Infraestructura TI",
+            "w": 324,
+            "h": 23
+          },
+          {
+            "text": "Greenhouse",
+            "w": 90,
+            "h": 22
+          },
+          {
+            "text": "Lever",
+            "w": 51,
+            "h": 22
+          },
+          {
+            "text": "SmartRecruiters",
+            "w": 115,
+            "h": 22
+          },
+          {
+            "text": "Ashby",
+            "w": 55,
+            "h": 22
+          },
+          {
+            "text": "Public Sector Partnerships - US",
+            "w": 324,
+            "h": 23
+          },
+          {
+            "text": "BNE",
+            "w": 43,
+            "h": 22
+          },
+          {
+            "text": "Asistente contable",
+            "w": 324,
+            "h": 23
+          },
+          {
+            "text": "Empleos Públicos",
+            "w": 123,
+            "h": 22
+          },
+          {
+            "text": "Greenhouse",
+            "w": 90,
+            "h": 22
+          },
+          {
+            "text": "Director, Accounts Management",
+            "w": 324,
+            "h": 23
+          }
+        ],
+        "smallTargetCount": 113,
+        "overflowX": false,
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "vitals": {
+        "lcpMs": 128,
+        "cls": 0,
+        "inpApproxMs": null,
+        "tbtApproxMs": 43,
+        "note": "INP requiere interacción real; se reporta TBT aprox. desde duration. Usa Lighthouse para INP medido."
+      },
+      "error": null
+    },
+    {
+      "route": "/full-circle",
+      "viewport": "390x844",
+      "url": "http://localhost:3100/full-circle",
+      "axeViolations": [],
+      "checks": {
+        "minFontPx": 14,
+        "bodyFontMedianPx": 14,
+        "smallText": [],
+        "smallTextCount": 0,
+        "contrastFailures": [],
+        "contrastFailCount": 0,
+        "smallTargets": [],
+        "smallTargetCount": 0,
+        "overflowX": false,
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "vitals": {
+        "lcpMs": 44,
+        "cls": 0,
+        "inpApproxMs": null,
+        "tbtApproxMs": 12,
+        "note": "INP requiere interacción real; se reporta TBT aprox. desde duration. Usa Lighthouse para INP medido."
+      },
+      "error": null
+    }
+  ]
+}

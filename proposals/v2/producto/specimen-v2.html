@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Producto — Specimen v2 (PROPUESTA)</title>
+<style>
+@font-face{font-family:"Young Serif";font-weight:400;font-display:swap;src:url(../fonts/young-serif-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Schibsted Grotesk";font-weight:400;font-display:swap;src:url(../fonts/schibsted-grotesk-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Schibsted Grotesk";font-weight:500;font-display:swap;src:url(../fonts/schibsted-grotesk-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Schibsted Grotesk";font-weight:600;font-display:swap;src:url(../fonts/schibsted-grotesk-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Schibsted Grotesk";font-weight:700;font-display:swap;src:url(../fonts/schibsted-grotesk-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:400;font-display:swap;src:url(../fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:500;font-display:swap;src:url(../fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2")}
+:root{
+  --papel:#F3EDE6; --papel-claro:#FBF8F3; --papel-hondo:#E9DDD2; --tinta:#1C1714; --tinta-2:#4A423C;
+  --mute:#6B5E52; --linea:#D8CBBB; --acento:#B4552D; --marino:#1E2B4D; --ok:#2E6B3E; --mal:#9C3324;
+  --fd:"Young Serif",Georgia,serif; --ft:"Schibsted Grotesk",system-ui,sans-serif; --fm:"IBM Plex Mono",ui-monospace,monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--papel);color:var(--tinta);font-family:var(--ft);font-size:16px}
+.tnum{font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
+.settle{background-image:repeating-linear-gradient(45deg,rgba(28,23,20,.09) 0 1px,transparent 1px 7px)}
+/* R4: zona de trama reforzada junto a los círculos de fondo, nunca bajo el texto (queda detrás de .in) */
+.settle-zona{position:absolute;width:460px;height:460px;pointer-events:none;background-image:repeating-linear-gradient(45deg,rgba(28,23,20,.20) 0 1.5px,transparent 1.5px 7px)}
+.settle-zona.izq{top:-40px;left:-80px;-webkit-mask-image:radial-gradient(circle at 22% 22%,#000 30%,transparent 72%);mask-image:radial-gradient(circle at 22% 22%,#000 30%,transparent 72%)}
+.settle-zona.der{bottom:-40px;right:-80px;-webkit-mask-image:radial-gradient(circle at 78% 78%,#000 30%,transparent 72%);mask-image:radial-gradient(circle at 78% 78%,#000 30%,transparent 72%)}
+/* R4: transición puerta → Explorer con carácter: regla gruesa + conteo monumental */
+.transicion{border-top:6px solid var(--tinta);background:var(--papel-claro);padding:28px 40px 8px;display:flex;align-items:baseline;gap:28px;flex-wrap:wrap}
+.transicion .conteo{font-family:var(--fm);font-weight:500;font-size:72px;line-height:1;letter-spacing:-.02em}
+.transicion .rot{font-family:var(--fm);font-size:13px;letter-spacing:.14em;color:var(--tinta-2)}
+/* R4: notas de specimen separadas de la pieza, en franja inferior rotulada */
+.nota-specimen{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:16px 40px;border-top:1px dashed var(--mute);background:var(--papel-hondo);font-family:var(--fm);font-size:12.5px;letter-spacing:.06em;color:var(--tinta-2)}
+:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+.bar{display:flex;justify-content:space-between;align-items:center;height:64px;padding:0 40px;border-bottom:1px solid var(--linea);background:var(--papel-claro)}
+.marca{display:flex;gap:12px;align-items:center;font-family:var(--fd);font-size:24px}
+.oval{width:30px;height:22px;border:2px solid var(--tinta);border-radius:50%}
+.bar .der{display:flex;gap:24px;font-size:15px}
+.btn-pausa{min-height:44px;padding:0 18px;border:1.5px solid var(--tinta);border-radius:999px;background:transparent;font-family:var(--ft);font-size:15px;font-weight:600;cursor:pointer}
+/* PUERTA */
+.puerta{text-align:center;padding:72px 24px 80px;position:relative;overflow:hidden}
+.puerta .blob1{position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(180,85,45,.14);top:-260px;left:-160px}
+.puerta .blob2{position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(30,43,77,.10);bottom:-300px;right:-140px}
+.puerta .in{position:relative;max-width:760px;margin:0 auto}
+.puerta h1{font-family:var(--fd);font-weight:400;font-size:76px;line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
+.puerta .bajada{font-size:19px;line-height:1.55;color:var(--tinta-2);max-width:620px;margin:28px auto 0}
+.cta-puerta{display:inline-block;margin-top:36px;min-height:44px;font-size:19px;font-weight:700;color:var(--acento);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}
+.micro{font-size:14px;color:var(--mute);margin-top:16px}
+.ficha-settle{font-family:var(--fm);font-size:13px;color:var(--tinta-2);margin-top:28px;letter-spacing:.04em}
+/* EXPLORER */
+.explorer{background:var(--papel-claro);padding:24px 40px 56px}
+.exp-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:12px}
+.exp-head h2{font-family:var(--fd);font-weight:400;font-size:40px}
+.exp-head .mono{font-family:var(--fm);font-size:13px;letter-spacing:.12em;color:var(--tinta-2)}
+.urlbar{font-family:var(--fm);font-size:13px;background:var(--papel-hondo);border-radius:8px;padding:12px 16px;margin:20px 0 0;overflow-x:auto;white-space:nowrap;color:var(--tinta-2)}
+.filtros{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 8px}
+.filtro{min-height:44px;display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--tinta);border-radius:999px;padding:0 18px;font-size:15px;font-weight:500;background:transparent}
+.filtro.act{background:var(--tinta);color:var(--papel-claro)}
+.filtro .n{font-family:var(--fm);font-size:13px;opacity:.75}
+.fila{display:grid;grid-template-columns:150px 1fr auto auto;gap:24px;align-items:center;min-height:72px;padding:10px 4px;border-bottom:1px solid var(--linea)}
+.score{text-align:left}
+.score .v{font-family:var(--fm);font-size:26px;font-weight:500}
+.score .verd{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-top:4px;white-space:nowrap}
+.verd.go{color:var(--ok)} .verd.aj{color:#7A5A00} .verd.no{color:var(--mal)}
+.score .inc{font-size:12px;color:var(--mute)}
+.cargo-t{font-size:17px;font-weight:600;line-height:1.3}
+.meta{font-size:14px;color:var(--tinta-2);margin-top:4px}
+.tag-sueldo{display:inline-block;font-family:var(--fm);font-size:13.5px;font-weight:500;background:var(--papel-hondo);border-radius:6px;padding:7px 10px;margin-top:6px;color:var(--tinta-2)}
+.sin-dato{font-size:13px;color:var(--mute);margin-top:6px;font-family:var(--fm)}
+.acciones{display:flex;gap:10px;align-items:center}
+.audit{min-height:44px;display:inline-flex;align-items:center;border:1.5px solid var(--linea);border-radius:999px;padding:0 14px;font-size:13px;color:var(--ok);font-family:var(--fm)}
+.ver-aviso{min-height:44px;padding:0 20px;background:var(--tinta);color:var(--papel-claro);border:0;border-radius:8px;font-size:15px;font-weight:700;font-family:var(--ft);cursor:pointer}
+.chev{font-size:18px;color:var(--mute);min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.detalle{border-bottom:1px solid var(--linea);background:rgba(28,23,20,.03);padding:20px 4px 24px 174px;display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.detalle h4{font-family:var(--fm);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.detalle li{font-size:15px;line-height:1.5;margin-left:18px}
+.barra{height:8px;background:var(--papel-hondo);border-radius:99px;margin:6px 0 12px}
+.barra i{display:block;height:8px;border-radius:99px;background:var(--ok)}
+/* tabla densa */
+table.densa{width:100%;border-collapse:collapse;margin-top:32px;background:#fff;border:1px solid var(--linea)}
+table.densa th{font-family:var(--fm);font-size:12px;letter-spacing:.1em;text-transform:uppercase;text-align:left;padding:12px 14px;border-bottom:2px solid var(--tinta);color:var(--tinta-2)}
+table.densa td{font-size:14px;padding:0 14px;height:52px;border-bottom:1px solid var(--linea);vertical-align:middle}
+table.densa td.sc{font-family:var(--fm);font-size:16px;font-weight:500}
+/* estados */
+.estados{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.estado{border:1px solid var(--linea);border-radius:14px;padding:24px;background:#fff;min-height:150px}
+.estado h3{font-size:17px;margin-bottom:8px}
+.estado p{font-size:14px;line-height:1.5;color:var(--tinta-2)}
+.estado .acc{display:inline-block;margin-top:12px;min-height:44px;line-height:44px;font-weight:700;color:var(--acento);text-decoration:underline;text-underline-offset:4px}
+.estado .mono{font-family:var(--fm);font-size:12px;color:var(--mute);margin-top:8px}
+.sk{height:52px;border-bottom:1px solid var(--linea);background:linear-gradient(90deg,var(--papel-hondo),var(--papel-claro),var(--papel-hondo));background-size:200% 100%;margin-top:16px;border-radius:6px}
+.footbar{display:flex;justify-content:space-between;padding:18px 40px;border-top:1px solid var(--linea);font-family:var(--fm);font-size:12px;color:var(--mute)}
+/* MÓVIL: reordenar filas a 3 líneas, nada crítico oculto */
+@media (max-width:640px){
+  .bar{padding:0 20px}.bar .der .lnk{display:none}
+  .puerta h1{font-size:44px}
+  .explorer{padding:28px 20px 40px}
+  .exp-head h2{font-size:32px}
+  .urlbar{white-space:normal;word-break:break-all;line-height:1.5}
+  .fila{grid-template-columns:84px 1fr;grid-template-areas:"sc cargo" "sc tag" "acc acc";row-gap:8px;padding:14px 4px}
+  .score{grid-area:sc}.mid{grid-area:cargo}.tagwrap{grid-area:tag}.acciones{grid-area:acc;justify-content:flex-end}
+  .ver-aviso{min-height:48px;flex:1}
+  .detalle{padding-left:4px;grid-template-columns:1fr}
+  .estados{grid-template-columns:1fr}
+  .tbl-wrap{overflow-x:auto}
+  table.densa{min-width:640px}
+  .footbar{padding:16px 20px}
+  .transicion{padding:22px 20px 4px}.transicion .conteo{font-size:52px}
+  .nota-specimen{padding:14px 20px}
+  .settle-zona{width:260px;height:260px}
+}
+</style></head>
+<body>
+
+<div class="bar">
+  <div class="marca"><span class="oval"></span> Job Fit</div>
+  <div class="der"><span class="lnk">Explorer</span><span class="lnk">Licitación Fit</span><button class="btn-pausa">Pausar fondo</button></div>
+</div>
+
+<!-- PUERTA QUIETA -->
+<section class="puerta settle">
+  <div class="blob1"></div><div class="blob2"></div>
+  <div class="settle-zona izq"></div><div class="settle-zona der"></div>
+  <div class="in">
+    <h1>Mide cuánto calzas con el cargo.</h1>
+    <p class="bajada">Sube tu CV en PDF y rankea los empleos abiertos. ¿Viste una oferta afuera? Pega su texto y mide tu calce contra ese aviso.</p>
+    <a class="cta-puerta" href="#">Medir mi calce</a>
+    <p class="micro">Sin cuenta. Tu CV se lee en memoria y no se guarda.</p>
+  </div>
+</section>
+
+<!-- R4: nota de specimen fuera de la pieza, en franja inferior rotulada -->
+<div class="nota-specimen"><span>NOTA DE SPECIMEN — FUERA DE LA PIEZA · EJEMPLO</span><span>TEXTURA SETTLE · PASO 7 PX · 45° · 9% BASE · 20% SOLO EN ESQUINAS JUNTO A LOS CÍRCULOS · AMPLITUD MÁX. 6 PX · PAUSA OBLIGATORIA</span></div>
+
+<!-- R4: transición puerta → Explorer -->
+<div class="transicion"><span class="conteo tnum">1.297</span><span class="rot">AVISOS PARA MEDIR<br>PUERTA → EXPLORER · EJEMPLO</span></div>
+
+<!-- EXPLORER DENSO -->
+<section class="explorer">
+  <div class="exp-head"><h2>Explorer — el trabajo, en filas</h2><span class="mono">EJEMPLO · DATOS DE MUESTRA ROTULADOS</span></div>
+  <div class="urlbar tnum">jobfit.lat/explorer ?q=&nbsp;categoria=tecnologia&amp;modalidad=remoto&amp;moneda=clp&amp;base=bruto&amp;veredicto=go&amp;orden=score&amp;vista=lista&amp;sel=—</div>
+
+  <div class="filtros">
+    <button class="filtro act">Todos <span class="n tnum">1.297</span></button>
+    <button class="filtro">Remoto <span class="n tnum">486</span></button>
+    <button class="filtro">CLP bruto <span class="n tnum">212</span></button>
+    <button class="filtro">Calce ≥ 70 <span class="n tnum">34</span></button>
+    <button class="filtro">Con audit <span class="n tnum">128</span></button>
+  </div>
+
+  <div class="fila">
+    <div class="score"><div class="v tnum">86</div><div class="verd go">GO</div></div>
+    <div class="mid"><div class="cargo-t">Analista de datos para licitaciones</div><div class="meta">Municipalidad · Híbrido, Santiago · hace 2 días</div></div>
+    <div class="tagwrap"><span class="tag-sueldo tnum">$1.800.000–2.200.000 CLP/mes · bruto · Empleos Públicos</span></div>
+    <div class="acciones"><span class="audit">Audit · Ember 1.1</span><button class="ver-aviso">Ver aviso ↗</button><span class="chev">⌄</span></div>
+  </div>
+
+
+  <!-- detalle expandido: score SIEMPRE con explicación -->
+  <div class="detalle">
+    <div><h4>Por qué 86 — fortalezas</h4><ul><li>SQL y datos públicos: brecha cerrada en el aviso.</li><li>Postulación pública y rendición: experiencia directa.</li></ul>
+      <div class="barra"><i style="width:86%"></i></div><p style="font-size:13px;color:var(--mute)" class="tnum">Probabilidad de entrevista 0,71 · benchmark CLP bruto tecnología: n=212, mediana $1.900.000 (p25–p75 $1.600.000–2.400.000)</p></div>
+    <div><h4>Brechas</h4><ul><li>Falta certificación en compras públicas (no excluyente).</li><li>Inglés técnico intermedio: apenas bajo el umbral. Se mejora, no se inventa.</li></ul>
+      <p style="font-size:13px;color:var(--mute);margin-top:10px" class="tnum">Fuente sueldo: Empleos Públicos · consultado 14-dic-2026</p></div>
+  </div>
+
+  <div class="fila">
+    <div class="score"><div class="v tnum">~64</div><div class="verd aj">GO con ajustes</div><div class="inc">incierto</div></div>
+    <div class="mid"><div class="cargo-t">Apoyo en compras y Mercado Público</div><div class="meta">Servicio público · Remoto · hace 5 días</div></div>
+    <div class="tagwrap"><span class="tag-sueldo tnum">US$4.000–6.000/mes · base desconocida · Ashby</span></div>
+    <div class="acciones"><span class="audit">Audit · Ember 1.1</span><button class="ver-aviso">Ver aviso ↗</button><span class="chev">⌄</span></div>
+  </div>
+
+
+  <div class="fila">
+    <div class="score"><div class="v tnum">41</div><div class="verd no">NO-GO</div></div>
+    <div class="mid"><div class="cargo-t">Ejecutiva de ventas B2B, terreno</div><div class="meta">Privado · Presencial, Concepción · hace 1 día</div></div>
+    <div class="tagwrap"><span class="sin-dato tnum">Sin sueldo publicado · consultado 14-dic-2026</span></div>
+    <div class="acciones"><button class="ver-aviso">Ver aviso ↗</button><span class="chev">⌄</span></div>
+  </div>
+
+  <div class="tbl-wrap"><table class="densa" aria-label="Vista tabla densa de ejemplo">
+    <tr><th>Cargo</th><th>Score</th><th>Veredicto</th><th>Monto · moneda · base · fuente</th><th>Fecha</th></tr>
+    <tr><td>Analista de datos para licitaciones</td><td class="sc tnum">86</td><td>GO</td><td class="tnum">$1,8–2,2 MM · CLP · bruto · Emp. Públicos</td><td class="tnum">12-dic</td></tr>
+    <tr><td>Apoyo en compras y Mercado Público</td><td class="sc tnum">~64</td><td>GO con ajustes</td><td class="tnum">US$4–6 mil · base desc. · Ashby</td><td class="tnum">09-dic</td></tr>
+    <tr><td>Ejecutiva de ventas B2B, terreno</td><td class="sc tnum">41</td><td>NO-GO</td><td>Sin sueldo publicado</td><td class="tnum">13-dic</td></tr>
+  </table></div>
+
+  <div class="estados">
+    <div class="estado"><h3>Vacío con siguiente acción</h3><p>Ningún aviso calza con esos filtros. La faceta que más recupera es <b>modalidad</b>.</p><a class="acc" href="#">Limpiar filtros · ver 1.297 avisos</a></div>
+    <div class="estado"><h3>Carga sin salto</h3><p>Skeleton con el alto exacto de la fila (72 px): al cargar, nada se mueve.</p><div class="sk"></div><p class="mono">ALTURA = FILA · CLS 0</p></div>
+    <div class="estado"><h3>Error con causa y reintento</h3><p>No se pudo auditar este aviso (el modelo no respondió). Tu lista no se perdió.</p><a class="acc" href="#">Reintentar audit de esta fila</a><p class="mono tnum">ERROR 14-DIC-2026 · 23:41</p></div>
+  </div>
+</section>
+
+<div class="footbar settle"><span>JOB FIT / LICITACIÓN FIT — SPECIMEN V2 · EJEMPLO</span><span>LA TRAMA SE PAUSA · EL TEXTO NO SE MUEVE</span></div>
+
+</body></html>

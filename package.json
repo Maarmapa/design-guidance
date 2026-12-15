@@ -1,0 +1,21 @@
+{
+  "name": "@maarmapa/design-guidance",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sistema de diseño de Map cargable: tokens v1, guía, reglas para agentes y skill ui-review con prueba en Job Fit.",
+  "type": "module",
+  "scripts": {
+    "shots": "node skills/ui-review/scripts/shots.mjs",
+    "check": "node skills/ui-review/scripts/check.mjs",
+    "score": "node skills/ui-review/scripts/score.mjs",
+    "compare": "node skills/ui-review/scripts/compare.mjs",
+    "review": "node skills/ui-review/scripts/shots.mjs --url http://localhost:3000 --routes / /full-circle --out ui-review/before && node skills/ui-review/scripts/check.mjs --url http://localhost:3000 --routes / /full-circle --out ui-review/",
+    "verify": "./scripts/verify-install.sh"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "axe-core": "^4.10.0",
+    "playwright": "^1.49.0"
+  },
+  "license": "MIT"
+}

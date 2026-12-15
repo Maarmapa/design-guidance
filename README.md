@@ -1,0 +1,55 @@
+# design-guidance — sistema de diseño de Map, cargable en cualquier proyecto
+
+Repo **privada** de Maarmapa. Tokens, principios cortos, reglas para agentes y una skill (`ui-review`) que mide una pantalla, la mejora y vuelve a medir. Sin relleno: lo más chico que funciona bien.
+
+**Estado:** v1 estable en `tokens/` · v2 propuesta pendiente de aprobación de Map en `proposals/v2/` (fila por fila) · prueba real en `examples/jobfit/`.
+
+## Cómo se usa (una línea)
+Pídele a tu agente: **"corre la skill ui-review en /ruta1 y /ruta2"** — levanta la app local, captura 1440x900 y 390x844, corre el checker, puntúa con rúbrica, corrige lo de mayor retorno y entrega antes/después con puntaje.
+
+## Instalación (3 pasos por herramienta)
+
+### Claude Code
+1. Copia `skills/ui-review/` a `.claude/skills/ui-review/` en tu proyecto.
+2. Pega `CLAUDE.md.snippet.md` en el `CLAUDE.md` del proyecto (o fusiónalo).
+3. Opcional: copia `tokens/` e importa `base.css` + el lenguaje que uses.
+
+### Cursor
+1. Copia `rules/cursor/*.mdc` a `.cursor/rules/` en tu proyecto.
+2. (Opcional) Copia `tokens/` si el proyecto va a usar los valores.
+3. Pídele al agente: "corre la skill ui-review en /ruta".
+
+### Grok / Codex
+1. Copia `AGENTS.md` de esta repo a la raíz de tu proyecto (o fusiónalo con el suyo).
+2. (Opcional) Copia `tokens/` y la carpeta `guidance/`.
+3. Pídele al agente: "corre la skill ui-review en /ruta1 y /ruta2".
+
+### CSS plano (sin agente)
+1. Clona esta repo (privada, requiere acceso) o usa un archivo suelto de `tokens/`.
+2. Con npm (repo privada): `npm i github:Maarmapa/design-guidance`
+3. Importa `tokens/base.css` + `tokens/producto.css` (producto es el default para apps/web).
+
+## Qué hay adentro
+| Carpeta | Qué es |
+|---|---|
+| `tokens/` | v1 estable: `base.css`, `boykot.css`, `map-spa.css`, `producto.css`, `tokens.json`, fuentes OFL |
+| `proposals/v2/` | Propuesta v2 marcada pendiente + `PROMOTE.md` para subirla cuando se apruebe |
+| `guidance/` | 11 principios cortos (Haz / No hagas + fuente) y `SOURCES.md` |
+| `rules/` | Reglas para Cursor (`.mdc`), Claude (snippet) y agentes (AGENTS reusable) |
+| `skills/ui-review/` | El corazón: `SKILL.md`, `rubric.md` (0–3 × 11 ítems) y scripts de captura/checker/score |
+| `examples/jobfit/` | Prueba real: capturas antes/después, puntajes, `REPORT.md`, `changes.patch`, `HOW-RAN.md` |
+| `scripts/` | `verify-install.sh` (chequea la instalación) y `promote-v2.sh` |
+
+## Dependencias para correr la skill (en tu proyecto)
+```sh
+npm i -D playwright axe-core
+npx playwright install chromium   # primera vez; descarga el navegador (~150 MB)
+```
+En esta repo ya están como devDependencies: `npm install && npx playwright install chromium`.
+
+## Qué falta
+- **Aprobación de v2** (Map, fila por fila en `proposals/v2/CAMBIOS-v1-a-v2.md`). Nada de v2 rige hoy.
+- Lighthouse como dependencia opcional: el checker usa PerformanceObserver si Lighthouse no está instalado (INP queda aproximado).
+- Publicar el paquete npm: hoy `private:true`, se instala solo vía GitHub con acceso a la repo.
+
+Licencia MIT (ver `LICENSE`); las fuentes woff2 van con su licencia OFL anotada en `tokens/FUENTES-LICENCIA.md`.

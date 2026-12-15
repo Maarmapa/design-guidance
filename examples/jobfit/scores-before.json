@@ -1,0 +1,86 @@
+[
+  {
+    "ruta": "/",
+    "viewport": "1440x900",
+    "items": {
+      "jerarquia": 2,
+      "tipografia": 1,
+      "espaciado": 2,
+      "color": 2,
+      "movimiento": 2,
+      "formularios": 2,
+      "estados": 1,
+      "mobile": 2,
+      "accesibilidad": 1,
+      "rendimiento": 2,
+      "antipatrones_ia": 1
+    },
+    "total": 18,
+    "max": 33,
+    "lenguaje": "C Producto",
+    "notas": "Titular claro y un CTA, pero el CTA es un enlace subrayado sin peso y no hay dato clave. 109 textos de 11px, cuerpo mediano 12px. axe: 2 contrastes serios y 17 targets <24px (140 en total). Fondo con manchas difusas decorativas. Formularios, estados e INP no son visibles o no se midieron (puntuados con lo visible). LCP 264ms, CLS 0."
+  },
+  {
+    "ruta": "/",
+    "viewport": "390x844",
+    "items": {
+      "jerarquia": 2,
+      "tipografia": 1,
+      "espaciado": 2,
+      "color": 2,
+      "movimiento": 2,
+      "formularios": 2,
+      "estados": 1,
+      "mobile": 1,
+      "accesibilidad": 1,
+      "rendimiento": 2,
+      "antipatrones_ia": 1
+    },
+    "total": 17,
+    "max": 33,
+    "lenguaje": "C Producto",
+    "notas": "Una columna, sin overflow, titular legible. Cuerpo mediano 13px y 109 textos de 11px. 115 targets <24px (chips de fuente y títulos de 21-23px de alto). axe: 2 contrastes serios. Fondo difuso decorativo. LCP 272ms, CLS 0, INP sin medir."
+  },
+  {
+    "ruta": "/full-circle",
+    "viewport": "1440x900",
+    "items": {
+      "jerarquia": 2,
+      "tipografia": 2,
+      "espaciado": 2,
+      "color": 2,
+      "movimiento": 2,
+      "formularios": 2,
+      "estados": 1,
+      "mobile": 2,
+      "accesibilidad": 2,
+      "rendimiento": 2,
+      "antipatrones_ia": 3
+    },
+    "total": 22,
+    "max": 33,
+    "lenguaje": "C Producto",
+    "notas": "Titular-conclusión y CTA único oscuro. Formulario con etiquetas visibles y ayuda; no se ven errores ni autocomplete. Cuerpo mediano 13px (textos de ayuda), nada <13. axe limpio, 1 target <24px (Job Fit, 16px alto). Estados vacío/error/carga no visibles. LCP 48ms, CLS 0, INP sin medir. Sin tells de plantilla."
+  },
+  {
+    "ruta": "/full-circle",
+    "viewport": "390x844",
+    "items": {
+      "jerarquia": 2,
+      "tipografia": 2,
+      "espaciado": 2,
+      "color": 2,
+      "movimiento": 2,
+      "formularios": 2,
+      "estados": 1,
+      "mobile": 2,
+      "accesibilidad": 2,
+      "rendimiento": 2,
+      "antipatrones_ia": 3
+    },
+    "total": 22,
+    "max": 33,
+    "lenguaje": "C Producto",
+    "notas": "Una columna, sin overflow, campos a todo el ancho y botón de subida grande. Cuerpo mediano 13px. axe limpio, 1 target <24px. Estados no visibles en el viewport. LCP 36ms, CLS 0, INP sin medir."
+  }
+]

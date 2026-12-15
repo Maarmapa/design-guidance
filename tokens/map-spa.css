@@ -1,0 +1,44 @@
+/* MAP SpA / Aigentic OS — tokens provisionales validados contra portfolio/home.html
+   Fuentes: Google Fonts (Bricolage Grotesque, IBM Plex Sans, IBM Plex Mono, Newsreader itálica).
+   Los woff2 locales listados en in/portfolio/fonts-list.txt no venían en in/; ver HUECOS.md. */
+:root{
+  --papel:#F1F2F2;
+  --papel-calido:#F7F6F2;   /* v2 Papel, solo web editorial/portafolio */
+  --papel-blanco:#FFFFFF;
+  --noche:#0C0D0F;
+  --tinta:#0C0D0F;
+  --tinta-2:#2A2C33;
+  --mute:#5B5F66;           /* ≥4.5:1 sobre --papel solo para texto ≥18px o negrita; ver LENGUAJE */
+  --mute-2:#43464C;
+  --linea:#D3D7DC;
+  --linea-fuerte:#0C0D0F;
+  --acento:#2347D9;         /* cobalto: acción, números, foco. Un solo uso por bloque */
+  --acento-ink:#7D9DFF;     /* cobalto claro solo sobre --noche */
+  --spray:#FF5A1F;          /* gesto único por pieza, nunca relleno */
+  --ok:#137A48;
+  --ok-ink:#38D389;
+  --f-display:"Bricolage Grotesque","Bricolage",system-ui,sans-serif;
+  --f-texto:"IBM Plex Sans","PlexSans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono","PlexMono",ui-monospace,monospace;
+  --f-serifa:"Newsreader",Georgia,serif; /* itálica puntual, una frase por pieza */
+  /* Escala 16:9 (láminas) */
+  --t-display:120px; --t-h1:84px; --t-h2:56px; --t-h3:36px; --t-lede:30px; --t-cuerpo:22px;
+  --t-eyebrow:13px; --t-small:16px; --t-micro:12px;
+  --lh-display:0.98; --lh-cuerpo:1.45;
+  --esp:8px; --margen:72px; --margen-16x9:64px;
+  --radio:0px; --radio-pill:999px;
+  --maxw:1240px;
+}
+
+/* ---- Ajuste del 14-dic 22:50 (Grok Bot, tras revisar el specimen 16:9) ----
+   Cuerpo a 22px es chico para compartir pantalla por Teams (Map ya se quejó de "letra chica").
+   En láminas 1920x1080 usa SIEMPRE estos valores (ganan sobre --t-cuerpo/--t-lede de arriba). */
+:root{
+  --t-deck-hero:120px; --t-deck-h1:84px; --t-deck-h2:56px; --t-deck-h3:40px;
+  --t-deck-lede:36px; --t-deck-body:30px; --t-deck-label:22px; --t-deck-min:24px; /* nada de texto de lámina bajo 24px; solo etiquetas mono 22px en MAYÚSCULAS */
+  --deck-margin:96px; --deck-gutter:32px; --deck-w:1920px; --deck-h:1080px;
+  --papel-calido-deck:#F3EFE6; /* solo si el deck lleva serif de lectura (deck actual de Anida) */
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px;
+  --radius-card:16px; --radius-chip:6px;
+}
+

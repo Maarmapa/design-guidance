@@ -1,0 +1,579 @@
+diff --git a/src/app/globals.css b/src/app/globals.css
+index cfe61e6..abc2b77 100644
+--- a/src/app/globals.css
++++ b/src/app/globals.css
+@@ -76,7 +76,7 @@ html {
+ body {
+   background-color: var(--color-field);
+   color: var(--color-ink);
+-  font-size: 15px;
++  font-size: 16px;
+   line-height: 1.5;
+   font-feature-settings: "kern", "liga";
+   padding-left: env(safe-area-inset-left);
+diff --git a/src/components/CommandPalette.tsx b/src/components/CommandPalette.tsx
+index 689d732..69b26d7 100644
+--- a/src/components/CommandPalette.tsx
++++ b/src/components/CommandPalette.tsx
+@@ -203,7 +203,7 @@ export default function CommandPalette({
+           return (
+             <li key={command.id} role="presentation">
+               {showGroup && (
+-                <p className="px-4 pt-3 pb-1 text-[11px] font-medium tracking-[0.16em] text-ink-faint uppercase">
++                <p className="px-4 pt-3 pb-1 text-[12px] font-medium tracking-[0.16em] text-ink-faint uppercase">
+                   {command.group}
+                 </p>
+               )}
+@@ -225,7 +225,7 @@ export default function CommandPalette({
+           );
+         })}
+       </ul>
+-      <p className="shrink-0 border-t border-border bg-paper px-4 py-2 font-mono text-[11px] text-ink-faint">
++      <p className="shrink-0 border-t border-border bg-paper px-4 py-2 font-mono text-[12px] text-ink-faint">
+         ↑↓ mover · Enter abrir · Esc cerrar
+       </p>
+     </dialog>
+diff --git a/src/components/DetailPanel.tsx b/src/components/DetailPanel.tsx
+index 26ae899..fe6a5fe 100644
+--- a/src/components/DetailPanel.tsx
++++ b/src/components/DetailPanel.tsx
+@@ -223,7 +223,7 @@ export default function DetailPanel({ job, entry, auditMeta, salaryEntries, user
+                 {exercises.map((e, i) => (
+                   <li key={e.id} className="border-t border-border pt-3 first:border-t-0 first:pt-0">
+                     <p className="text-sm font-medium text-ink">
+-                      {i + 1}. {e.title} <span className="ml-1 rounded-full bg-paper px-2 py-0.5 text-[11px] font-medium text-ink-soft">{exerciseAreaLabel(e.area)} · {e.timeLabel}</span>
++                      {i + 1}. {e.title} <span className="ml-1 rounded-full bg-paper px-2 py-0.5 text-[12px] font-medium text-ink-soft">{exerciseAreaLabel(e.area)} · {e.timeLabel}</span>
+                     </p>
+                     <p className="mt-1 text-[13px] leading-relaxed text-ink-soft"><span className="font-medium text-ink">Entregable:</span> {e.deliverable}</p>
+                     <p className="mt-0.5 text-[13px] leading-relaxed text-ink-soft"><span className="font-medium text-ink">Cómo mostrarlo:</span> {e.howToShow}</p>
+@@ -231,7 +231,7 @@ export default function DetailPanel({ job, entry, auditMeta, salaryEntries, user
+                   </li>
+                 ))}
+               </ol>
+-              {cur && <p className="mt-3 border-t border-border pt-2 text-[11px] text-ink-faint">Moneda local de referencia del país: {cur} (el aviso manda; nunca se convierte).</p>}
++              {cur && <p className="mt-3 border-t border-border pt-2 text-[12px] text-ink-faint">Moneda local de referencia del país: {cur} (el aviso manda; nunca se convierte).</p>}
+             </div>
+           );
+         })()}
+diff --git a/src/components/EditorialHero.tsx b/src/components/EditorialHero.tsx
+index 741444b..1c8593b 100644
+--- a/src/components/EditorialHero.tsx
++++ b/src/components/EditorialHero.tsx
+@@ -247,26 +247,28 @@ export default function EditorialHero({ jobCount, profileText, onProfileTextChan
+     <div className="relative w-full text-ink-deep">
+       {/* ---------- Hero ---------- */}
+       <section aria-label="Job Fit: mide tu calce" className="relative">
++        {/* Velo papel tras el centro: silencia las manchas del fondo detrás del texto (contraste). */}
++        <div aria-hidden className="pointer-events-none absolute inset-0" style={{background:"radial-gradient(ellipse 62% 58% at 50% 42%, rgba(243,234,220,0.92) 0%, rgba(243,234,220,0.55) 55%, rgba(243,234,220,0) 78%)"}} />
+         <div className="relative z-10 mx-auto flex min-h-[calc(100svh-3.5rem)] w-full max-w-[40rem] flex-col items-center justify-center px-5 py-16 text-center">
+-          <svg className="fit-mark mb-8 text-ink" width="84" height="48" viewBox="0 0 84 48" aria-hidden>
++          <svg className="fit-mark mb-6 text-ink" width="56" height="32" viewBox="0 0 84 48" aria-hidden>
+             <circle cx="30" cy="24" r="16" fill="none" stroke="currentColor" strokeWidth="1.5" />
+             <circle cx="54" cy="24" r="16" fill="none" stroke="currentColor" strokeWidth="1.5" />
+           </svg>
+           <h1 className="font-serif text-[clamp(42px,6.4vw,72px)] leading-[1.08] text-balance text-ink">
+             Mide cuánto calzas con el cargo.
+           </h1>
+-          <p className="mt-5 max-w-[36rem] text-[17px] leading-[1.45] text-ink-soft">
++          <p className="mt-5 max-w-[36rem] text-[19px] leading-[1.5] text-ink">
+             Sube tu CV en PDF y rankea los {totalLabel} empleos abiertos de abajo. ¿Ya viste una oferta afuera?
+             Pega su link o su texto y mide tu calce contra ese aviso, si quieres.
+           </p>
+           <a
+             href="#medir"
+-            className="mt-8 inline-flex min-h-11 items-center text-[17px] font-medium text-ink underline decoration-accent decoration-2 underline-offset-[6px] transition-colors duration-150 hover:decoration-ink"
++            className="mt-8 inline-flex min-h-11 items-center rounded-full bg-brand-600 px-7 text-[17px] font-medium text-white transition-colors duration-150 hover:bg-brand-700"
+           >
+             Medir mi calce
+           </a>
+-          <p className="mt-4 max-w-[16rem] text-sm leading-snug text-ink-faint">
+-            Sin cuenta. No guardamos tu CV; para puntuarlo, su texto pasa por TypeSafe. <a href="/privacidad" className="underline underline-offset-2">Privacidad</a>
++          <p className="mt-4 max-w-[20rem] text-[15px] leading-snug text-ink-soft">
++            Sin cuenta. No guardamos tu CV; para puntuarlo, su texto pasa por TypeSafe. <a href="/privacidad" className="inline-flex min-h-6 items-center px-1 underline underline-offset-2">Privacidad</a>
+           </p>
+         </div>
+       </section>
+@@ -334,12 +336,12 @@ export default function EditorialHero({ jobCount, profileText, onProfileTextChan
+                       <p className="text-sm text-ink-deep/70">
+                         {cvText.trim().length} caracteres listos para rankear los avisos de abajo.
+                       </p>
+-                      <p className="text-xs text-ink-deep/50">Haz clic para reemplazarlo por otro PDF.</p>
++                      <p className="text-xs text-ink-deep/80">Haz clic para reemplazarlo por otro PDF.</p>
+                     </>
+                   ) : (
+                     <>
+                       <p className="text-[15px] font-medium text-ink-deep">Arrastra tu PDF aquí o haz clic</p>
+-                      <p className="text-xs text-ink-deep/60">Máximo 4 MB. Exportado desde LinkedIn o cualquier CV en PDF.</p>
++                      <p className="text-xs text-ink-deep/80">Máximo 4 MB. Exportado desde LinkedIn o cualquier CV en PDF.</p>
+                     </>
+                   )}
+                 </div>
+@@ -393,7 +395,7 @@ export default function EditorialHero({ jobCount, profileText, onProfileTextChan
+               )}
+               </AnimatePresence>
+ 
+-              <p className="mt-3 text-xs text-ink-deep/60">
++              <p className="mt-3 text-xs text-ink-deep/80">
+                 {cvReady
+                   ? `${cvText.trim().length} caracteres de CV, listos para rankear los ${totalLabel} empleos de abajo.`
+                   : `Te faltan ${Math.max(0, MIN_CV_CHARS - cvText.trim().length)} caracteres de CV (mínimo ${MIN_CV_CHARS}).`}
+@@ -440,7 +442,7 @@ export default function EditorialHero({ jobCount, profileText, onProfileTextChan
+                     {fetching ? "Trayendo el aviso…" : "Traer aviso"}
+                   </button>
+                 )}
+-                <p id="jobfit-job-hint" className="text-xs text-ink-deep/60">
++                <p id="jobfit-job-hint" className="text-xs text-ink-deep/80">
+                   {jobText.trim().length} caracteres
+                   {jobReady ? " · listo para medir." : ` · necesitas al menos ${MIN_JOB_CHARS}.`}
+                 </p>
+@@ -497,7 +499,7 @@ export default function EditorialHero({ jobCount, profileText, onProfileTextChan
+               </p>
+             )}
+             {profileChars > 0 && !cvLoaded && !cvReady && (
+-              <p className="text-xs text-ink-deep/50">
++              <p className="text-xs text-ink-deep/80">
+                 Abajo, el explorador parte con un perfil de ejemplo. Tu CV propio se carga en el paso 1.
+               </p>
+             )}
+diff --git a/src/components/FilterBar.tsx b/src/components/FilterBar.tsx
+index 2c1de44..975cc9d 100644
+--- a/src/components/FilterBar.tsx
++++ b/src/components/FilterBar.tsx
+@@ -187,7 +187,7 @@ function ExtraControls({
+                 }`}
+               >
+                 {region.label}
+-                <span className="font-mono text-[11px] text-ink-faint">{region.count.toLocaleString("es-CL")}</span>
++                <span className="font-mono text-[12px] text-ink-faint">{region.count.toLocaleString("es-CL")}</span>
+               </button>
+             ))}
+           </div>
+@@ -215,7 +215,7 @@ function ExtraControls({
+               }`}
+             >
+               {label}
+-              {count !== null && <span className="font-mono text-[11px] text-ink-faint">{count}</span>}
++              {count !== null && <span className="font-mono text-[12px] text-ink-faint">{count}</span>}
+             </button>
+           ))}
+         </div>
+@@ -316,7 +316,7 @@ function ScopeRow(props: FilterBarProps) {
+         className={scopeClass(americas)}
+       >
+         Américas
+-        <span className="font-mono text-[11px] text-ink-faint">{props.totalCount.toLocaleString("es-CL")}</span>
++        <span className="font-mono text-[12px] text-ink-faint">{props.totalCount.toLocaleString("es-CL")}</span>
+       </button>
+       <button
+         type="button"
+@@ -328,7 +328,7 @@ function ScopeRow(props: FilterBarProps) {
+         className={scopeClass(latamOn)}
+       >
+         LatAm
+-        {latam && <span className="font-mono text-[11px] text-ink-faint">{latam.count.toLocaleString("es-CL")}</span>}
++        {latam && <span className="font-mono text-[12px] text-ink-faint">{latam.count.toLocaleString("es-CL")}</span>}
+       </button>
+       <button
+         type="button"
+@@ -339,7 +339,7 @@ function ScopeRow(props: FilterBarProps) {
+       >
+         <span className="sm:hidden">Chef</span>
+         <span className="hidden sm:inline">Chef y gastronomía</span>
+-        <span className="font-mono text-[11px] text-ink-faint">{props.chefCount.toLocaleString("es-CL")}</span>
++        <span className="font-mono text-[12px] text-ink-faint">{props.chefCount.toLocaleString("es-CL")}</span>
+       </button>
+       <button
+         type="button"
+@@ -349,7 +349,7 @@ function ScopeRow(props: FilterBarProps) {
+         className={scopeClass(props.liderazgoActive)}
+       >
+         Liderazgo IA
+-        <span className="font-mono text-[11px] text-ink-faint">{props.liderazgoCount.toLocaleString("es-CL")}</span>
++        <span className="font-mono text-[12px] text-ink-faint">{props.liderazgoCount.toLocaleString("es-CL")}</span>
+       </button>
+       <button
+         type="button"
+@@ -361,7 +361,7 @@ function ScopeRow(props: FilterBarProps) {
+         className={scopeClass(props.selectedCountry === "US")}
+       >
+         USA
+-        {usa && <span className="font-mono text-[11px] text-ink-faint">{usa.count.toLocaleString("es-CL")}</span>}
++        {usa && <span className="font-mono text-[12px] text-ink-faint">{usa.count.toLocaleString("es-CL")}</span>}
+       </button>
+       <button
+         type="button"
+@@ -373,7 +373,7 @@ function ScopeRow(props: FilterBarProps) {
+         className={scopeClass(props.selectedCountry === "CA")}
+       >
+         Canadá
+-        {canada && <span className="font-mono text-[11px] text-ink-faint">{canada.count.toLocaleString("es-CL")}</span>}
++        {canada && <span className="font-mono text-[12px] text-ink-faint">{canada.count.toLocaleString("es-CL")}</span>}
+       </button>
+     </div>
+   );
+@@ -387,7 +387,7 @@ function VerticalRow(props: FilterBarProps) {
+       aria-label="Filtrar por vertical"
+       className="flex flex-wrap gap-1.5 px-4 pt-2 sm:px-6"
+     >
+-      <span className="flex min-h-9 shrink-0 items-center font-mono text-[11px] uppercase tracking-wide text-ink-faint">
++      <span className="flex min-h-9 shrink-0 items-center font-mono text-[12px] uppercase tracking-wide text-ink-faint">
+         Vertical
+       </span>
+       {props.verticals.map((v) => (
+@@ -403,11 +403,11 @@ function VerticalRow(props: FilterBarProps) {
+         >
+           {v.label}
+           {props.selectedVertical === v.key && <span aria-hidden>×</span>}
+-          <span className="font-mono text-[11px] text-ink-faint">{v.count.toLocaleString("es-CL")}</span>
++          <span className="font-mono text-[12px] text-ink-faint">{v.count.toLocaleString("es-CL")}</span>
+         </button>
+       ))}
+       {props.selectedVertical === "ia-aplicada" && (
+-        <p className="w-full px-0.5 pt-1 text-[11px] leading-snug text-ink-faint">
++        <p className="w-full px-0.5 pt-1 text-[12px] leading-snug text-ink-faint">
+           Incluye avisos que piden plataformas cloud de IA: AWS Bedrock/SageMaker, Azure OpenAI, Vertex AI/Gemini,
+           Databricks, Snowflake Cortex, además de RAG, LLM y MLOps.
+         </p>
+@@ -491,7 +491,7 @@ export default function FilterBar(props: FilterBarProps) {
+               props.selectedCountry === "all" ? "bg-brand-50 text-ink shadow-hair" : "text-ink-soft hover:bg-paper-hover"
+             }`}
+           >
+-            Todos los países <span className="font-mono text-[11px] text-ink-faint">{props.totalCount.toLocaleString("es-CL")}</span>
++            Todos los países <span className="font-mono text-[12px] text-ink-faint">{props.totalCount.toLocaleString("es-CL")}</span>
+           </button>
+           {props.countries.map((c) => (
+             <button
+@@ -504,7 +504,7 @@ export default function FilterBar(props: FilterBarProps) {
+               }`}
+             >
+               <CountryFlag code={c.code} className="h-[11px] w-4" /> {c.label}{" "}
+-              <span className="font-mono text-[11px] text-ink-faint">{c.count.toLocaleString("es-CL")}</span>
++              <span className="font-mono text-[12px] text-ink-faint">{c.count.toLocaleString("es-CL")}</span>
+             </button>
+           ))}
+         </div>
+diff --git a/src/components/FullCirclePanel.tsx b/src/components/FullCirclePanel.tsx
+index f0ccf6d..997cea2 100644
+--- a/src/components/FullCirclePanel.tsx
++++ b/src/components/FullCirclePanel.tsx
+@@ -187,8 +187,8 @@ export default function FullCirclePanel({
+ 
+   return (
+     <div className="mx-auto w-full max-w-[1120px] px-4 pb-16 pt-8 sm:px-6">
+-      <p className="text-[13px] text-ink-faint">
+-        <a className="underline decoration-brand-500 underline-offset-4" href="/">Job Fit</a>
++      <p className="text-[14px] text-ink-faint">
++        <a className="inline-flex min-h-6 items-center underline decoration-brand-500 underline-offset-4" href="/">Job Fit</a>
+         <span aria-hidden="true"> · </span>
+         Full Circle
+       </p>
+@@ -198,7 +198,7 @@ export default function FullCirclePanel({
+       <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-ink-soft">
+         Para todos los cargos del listado: tecnología, ventas, salud, educación, gastronomía, logística, finanzas, diseño y más. El calce sale de lo que tu CV dice de verdad, las mejoras reescriben tus propias frases y los ejercicios se practican con datos ficticios, sin inventar experiencia.
+       </p>
+-      <p className="mt-2 text-[13px] text-ink-faint">Sin cuenta. Tu CV se lee en memoria y no se guarda. Gratis.</p>
++      <p className="mt-2 text-[14px] text-ink-faint">Sin cuenta. Tu CV se lee en memoria y no se guarda. Gratis.</p>
+ 
+       <form
+         method="post"
+@@ -209,7 +209,7 @@ export default function FullCirclePanel({
+       >
+         <div className="grid gap-4">
+           <div className="grid gap-1">
+-            <label className="text-[13px] font-medium text-ink" htmlFor="fc-job">Aviso del listado</label>
++            <label className="text-[14px] font-medium text-ink" htmlFor="fc-job">Aviso del listado</label>
+             <select
+               id="fc-job"
+               name="jobId"
+@@ -232,13 +232,13 @@ export default function FullCirclePanel({
+                 </optgroup>
+               ))}
+             </select>
+-            <p id="fc-job-help" className="text-[13px] leading-relaxed text-ink-faint">
++            <p id="fc-job-help" className="text-[14px] leading-relaxed text-ink-faint">
+               Una parte del listado. Desde el detalle de un aviso también se abre el suyo.
+               {selected ? ` Elegido: ${selected.title}, ${selected.company}. ${selected.categoryLabel}.` : ""}
+             </p>
+           </div>
+           <div className="grid gap-2">
+-            <span id="fc-cv-pdf-label" className="text-[13px] font-medium text-ink">
++            <span id="fc-cv-pdf-label" className="text-[14px] font-medium text-ink">
+               Tu CV en PDF
+             </span>
+             <input
+@@ -261,23 +261,23 @@ export default function FullCirclePanel({
+                 type="button"
+                 disabled={pdfBusy}
+                 onClick={() => pdfInputRef.current?.click()}
+-                className="rounded-full border border-ink px-5 py-2 text-[14px] font-medium text-ink hover:bg-paper-raised disabled:opacity-50"
++                className="min-h-11 rounded-full border border-ink px-5 py-2 text-[14px] font-medium text-ink hover:bg-paper-raised disabled:opacity-50"
+               >
+                 {pdfBusy ? "Procesando PDF…" : "Subir CV en PDF"}
+               </button>
+             </div>
+-            <p id="fc-cv-pdf-help" className="text-[13px] text-ink-faint">
++            <p id="fc-cv-pdf-help" className="text-[14px] text-ink-faint">
+               Máximo 4 MB. El PDF se lee en memoria, no se guarda, y el texto pasa al campo de abajo para que lo revises.
+             </p>
+             {pdfNotice ? (
+-              <p role="status" className="text-[13px] leading-relaxed text-ink-soft">{pdfNotice}</p>
++              <p role="status" className="text-[14px] leading-relaxed text-ink-soft">{pdfNotice}</p>
+             ) : null}
+-            <p id="fc-pdf-error" role="alert" className="text-[13px] text-no">
++            <p id="fc-pdf-error" role="alert" className="text-[14px] text-no">
+               {pdfError ?? ""}
+             </p>
+           </div>
+           <div className="grid gap-1">
+-            <label className="text-[13px] font-medium text-ink" htmlFor="fc-profile">
++            <label className="text-[14px] font-medium text-ink" htmlFor="fc-profile">
+               Tu CV, en texto <span aria-hidden="true">*</span>
+             </label>
+             <textarea
+@@ -293,23 +293,24 @@ export default function FullCirclePanel({
+               aria-describedby="fc-profile-help fc-error"
+               placeholder="Pega el texto de tu CV. No se guarda."
+             />
+-            <p id="fc-profile-help" className="text-[13px] text-ink-faint">Mínimo 200 caracteres. Se procesa en memoria y no se guarda.</p>
++            <p id="fc-profile-help" className="text-[14px] text-ink-faint">Mínimo 200 caracteres. Se procesa en memoria y no se guarda.</p>
+           </div>
+         </div>
+         <p id="fc-error" role="alert" aria-live="polite" className="mt-4 text-[14px] text-no">
+           {error ?? ""}
+         </p>
++        <p className="mt-4 text-[14px] text-ink-soft">Basta una vía: sube el PDF o pega el texto; el PDF llena el campo de arriba para que lo revises.</p>
+         <button
+           type="submit"
+           disabled={busy}
+-          className="mt-4 rounded-full bg-ink-deep px-6 py-3 text-[15px] font-medium text-white hover:opacity-90 disabled:opacity-50"
++          className="mt-4 min-h-11 rounded-full bg-brand-600 px-6 py-3 text-[15px] font-medium text-white hover:bg-brand-700 disabled:opacity-50"
+         >
+           {busy ? "Midiendo el calce…" : "Medir calce por requisito"}
+         </button>
+       </form>
+ 
+       {result?.notice ? (
+-        <p className="mt-6 rounded-[14px] bg-paper-raised px-4 py-3 text-[13px] leading-relaxed text-ink-soft">{result.notice}</p>
++        <p className="mt-6 rounded-[14px] bg-paper-raised px-4 py-3 text-[14px] leading-relaxed text-ink-soft">{result.notice}</p>
+       ) : null}
+ 
+       {fit ? (
+@@ -320,20 +321,20 @@ export default function FullCirclePanel({
+                 <p className="font-sans text-5xl font-medium leading-none tabular-nums text-ink">
+                   {fit.worthPct}<span className="text-lg text-ink-faint">%</span>
+                 </p>
+-                <p className="mt-2 text-[13px] text-ink-faint">
++                <p className="mt-2 text-[14px] text-ink-faint">
+                   {fit.mode === "mock" ? "Cobertura de demostración" : "Probabilidad del modelo"}
+                 </p>
+               </div>
+               <div>
+                 <p className="font-serif text-[28px] leading-tight text-ink">{fit.verdictLabel}</p>
+-                <p className="text-[13px] text-ink-faint">
++                <p className="text-[14px] text-ink-faint">
+                   Calce {fit.fitTierLabel} · Brecha principal: {fit.primaryGapLabel}
+                   {typeof result?.coveragePct === "number" ? ` · Cobertura de requisitos ${result.coveragePct}%` : ""}
+                 </p>
+               </div>
+             </div>
+             <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-ink-soft">{fit.tip}</p>
+-            <p className="mt-2 text-[13px] text-ink-faint">{result?.jobTitle} · {result?.jobCompany}</p>
++            <p className="mt-2 text-[14px] text-ink-faint">{result?.jobTitle} · {result?.jobCompany}</p>
+           </section>
+ 
+           <section aria-labelledby="fc-reqs" className="mt-10">
+@@ -343,9 +344,9 @@ export default function FullCirclePanel({
+                 <li key={req.requirementId} className="py-3">
+                   <p className="text-[15px] leading-snug text-ink">
+                     {req.text}
+-                    {req.hard ? <span className="ml-2 text-[11px] font-medium uppercase tracking-[0.14em] text-brand-700">Excluyente</span> : null}
++                    {req.hard ? <span className="ml-2 text-[12px] font-medium uppercase tracking-[0.14em] text-brand-700">Excluyente</span> : null}
+                   </p>
+-                  <p className="mt-1 text-[13px] tabular-nums text-ink-faint">
++                  <p className="mt-1 text-[14px] tabular-nums text-ink-faint">
+                     {STATUS_LABEL[req.status]} · {Math.round(req.probabilities[req.status] * 100)}%
+                   </p>
+                 </li>
+@@ -361,7 +362,7 @@ export default function FullCirclePanel({
+             <ul className="mt-4 grid gap-4">
+               {(result?.improvements ?? []).map((item) => (
+                 <li key={item.requirementId} className="rounded-[14px] border border-border bg-paper p-4">
+-                  <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-ink-faint">{ACTION_LABEL[item.action]}</p>
++                  <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-ink-faint">{ACTION_LABEL[item.action]}</p>
+                   <p className="mt-1 text-[15px] leading-snug text-ink">{item.requirementText}</p>
+                   <p className="mt-2 text-[14px] leading-relaxed text-ink-soft">{item.note}</p>
+                   {item.suggestedBullet ? (
+@@ -370,7 +371,7 @@ export default function FullCirclePanel({
+                     </p>
+                   ) : null}
+                   {item.evidenceToHighlight.length > 1 ? (
+-                    <ul className="mt-2 list-disc pl-5 text-[13px] leading-relaxed text-ink-faint">
++                    <ul className="mt-2 list-disc pl-5 text-[14px] leading-relaxed text-ink-faint">
+                       {item.evidenceToHighlight.slice(1).map((quote) => <li key={quote}>{quote}</li>)}
+                     </ul>
+                   ) : null}
+@@ -396,25 +397,25 @@ export default function FullCirclePanel({
+                     <h3 id={`fc-gap-${group.key}`} className="font-serif text-xl leading-snug text-ink [overflow-wrap:anywhere]">
+                       {gap.requirementText}
+                     </h3>
+-                    <p className="mt-1 text-[13px] text-ink-faint">
++                    <p className="mt-1 text-[14px] text-ink-faint">
+                       {STATUS_LABEL[gap.status]}
+                       {lift.points > 0 ? ` · hasta +${lift.points} pts, y no se suman entre estos` : " · un ejercicio no sube este requisito"}
+                     </p>
+-                    <p className="mt-2 max-w-2xl text-[13px] leading-relaxed text-ink-faint">{lift.note}</p>
++                    <p className="mt-2 max-w-2xl text-[14px] leading-relaxed text-ink-faint">{lift.note}</p>
+                     <div className="mt-3 grid gap-4 lg:grid-cols-2">
+                       {group.items.map((exercise) => (
+                         <article key={exercise.id} className="rounded-[14px] border border-border bg-paper p-4">
+-                          <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-ink-faint">
++                          <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-ink-faint">
+                             {exercise.timeBox.label}
+                             {exercise.fitLift.points > 0 ? ` · +${exercise.fitLift.points} pts si lo completas` : " · no sube este requisito"}
+                           </p>
+                           <h4 className="mt-1 font-serif text-xl leading-snug text-ink">{exercise.title}</h4>
+                           <p className="mt-2 text-[14px] leading-relaxed text-ink-soft [overflow-wrap:anywhere]">{exercise.deliverable}</p>
+-                          <p className="mt-3 text-[13px] font-medium text-ink">Criterio de éxito</p>
+-                          <ul className="mt-1 list-disc pl-5 text-[13px] leading-relaxed text-ink-soft">
++                          <p className="mt-3 text-[14px] font-medium text-ink">Criterio de éxito</p>
++                          <ul className="mt-1 list-disc pl-5 text-[14px] leading-relaxed text-ink-soft">
+                             {exercise.successCriteria.map((criterion) => <li key={criterion}>{criterion}</li>)}
+                           </ul>
+-                          <p className="mt-3 text-[13px] leading-relaxed text-ink-soft">
++                          <p className="mt-3 text-[14px] leading-relaxed text-ink-soft">
+                             <span className="font-medium text-ink">Cómo mostrarlo. </span>
+                             {exercise.howToShow}
+                           </p>
+@@ -439,7 +440,7 @@ export default function FullCirclePanel({
+         </p>
+         <form method="get" aria-labelledby="fc-audit" onSubmit={loadAudit} className="mt-4 flex max-w-xl flex-wrap items-end gap-2">
+           <div className="grid min-w-0 flex-1 gap-1">
+-            <label className="text-[13px] font-medium text-ink" htmlFor="fc-domain">Dominio de la empresa</label>
++            <label className="text-[14px] font-medium text-ink" htmlFor="fc-domain">Dominio de la empresa</label>
+             <input
+               id="fc-domain"
+               name="domain"
+@@ -454,7 +455,7 @@ export default function FullCirclePanel({
+               required
+             />
+           </div>
+-          <button type="submit" disabled={auditBusy} className="rounded-full border border-ink px-5 py-2 text-[14px] font-medium text-ink hover:bg-paper-raised disabled:opacity-50">
++          <button type="submit" disabled={auditBusy} className="min-h-11 rounded-full border border-ink px-5 py-2 text-[14px] font-medium text-ink hover:bg-paper-raised disabled:opacity-50">
+             {auditBusy ? "Buscando…" : "Ver auditoría"}
+           </button>
+         </form>
+@@ -462,11 +463,11 @@ export default function FullCirclePanel({
+           <div className="mt-4 max-w-3xl text-[15px] leading-relaxed text-ink-soft">
+             {audit.ok && audit.audit ? (
+               <>
+-                <p className="text-[13px] text-ink-faint">{audit.audit.status}{audit.generatedAt ? ` · ${audit.generatedAt}` : ""}</p>
++                <p className="text-[14px] text-ink-faint">{audit.audit.status}{audit.generatedAt ? ` · ${audit.generatedAt}` : ""}</p>
+                 <p className="mt-2">{audit.audit.companySummary}</p>
+                 <p className="mt-2">{audit.audit.roleSummary}</p>
+                 {audit.audit.sources.length > 0 ? (
+-                  <p className="mt-3 text-[13px] text-ink-faint">
++                  <p className="mt-3 text-[14px] text-ink-faint">
+                     Fuentes: {audit.audit.sources.map((source) => (
+                       <a key={source} className="ml-2 underline underline-offset-2" href={source}>{source.replace(/^https?:\/\//, "").slice(0, 48)}</a>
+                     ))}
+@@ -480,7 +481,7 @@ export default function FullCirclePanel({
+         ) : null}
+       </section>
+ 
+-      <p className="mt-12 border-t border-border pt-5 text-center text-[13px] text-ink-faint">
++      <p className="mt-12 border-t border-border pt-5 text-center text-[14px] text-ink-faint">
+         Si Job Fit te ayudó a conseguir pega, apóyanos
+       </p>
+     </div>
+diff --git a/src/components/HomeExploreLinks.tsx b/src/components/HomeExploreLinks.tsx
+index d7fa664..67dde09 100644
+--- a/src/components/HomeExploreLinks.tsx
++++ b/src/components/HomeExploreLinks.tsx
+@@ -45,13 +45,13 @@ export default function HomeExploreLinks({ pages }: HomeExploreLinksProps) {
+       <div className="mt-4 grid gap-4 sm:grid-cols-2">
+         {countries.length > 0 && (
+           <nav aria-label="Empleos por país">
+-            <h3 className="text-[11px] font-medium tracking-[0.18em] text-ink-faint uppercase">Por país</h3>
++            <h3 className="text-[12px] font-medium tracking-[0.18em] text-ink-faint uppercase">Por país</h3>
+             <LinkList pages={countries} />
+           </nav>
+         )}
+         {categories.length > 0 && (
+           <nav aria-label="Empleos por área">
+-            <h3 className="text-[11px] font-medium tracking-[0.18em] text-ink-faint uppercase">Por área</h3>
++            <h3 className="text-[12px] font-medium tracking-[0.18em] text-ink-faint uppercase">Por área</h3>
+             <LinkList pages={categories} />
+           </nav>
+         )}
+diff --git a/src/components/JobRow.tsx b/src/components/JobRow.tsx
+index 7c75cb4..915c5e2 100644
+--- a/src/components/JobRow.tsx
++++ b/src/components/JobRow.tsx
+@@ -108,12 +108,12 @@ export default function JobRow({ index, job, entry, auditMeta, selected, userSta
+         </span>
+         {hasAudit && <AuditBadge meta={auditMeta} />}
+         {userState === "applied" && (
+-          <span className="inline-flex items-center gap-1 rounded-full bg-go/15 px-2 py-0.5 text-[11px] font-semibold text-ink">
++          <span className="inline-flex items-center gap-1 rounded-full bg-go/15 px-2 py-0.5 text-[12px] font-semibold text-ink">
+             <span aria-hidden>✓</span> Postulado
+           </span>
+         )}
+         {userState === "saved" && (
+-          <span className="inline-flex items-center rounded-full bg-warm-100 px-2 py-0.5 text-[11px] font-semibold text-ink-soft">Guardado</span>
++          <span className="inline-flex items-center rounded-full bg-warm-100 px-2 py-0.5 text-[12px] font-semibold text-ink-soft">Guardado</span>
+         )}
+         <span className="ml-auto flex items-center gap-2">
+           {scored && level ? (
+diff --git a/src/components/PrimaryNav.tsx b/src/components/PrimaryNav.tsx
+index ce809be..e934717 100644
+--- a/src/components/PrimaryNav.tsx
++++ b/src/components/PrimaryNav.tsx
+@@ -27,7 +27,7 @@ export default function PrimaryNav({
+ }: PrimaryNavProps) {
+   return (
+     <div className="flex items-center gap-2 px-4 py-2.5 sm:gap-4 sm:px-6">
+-      <a href="#top" className="flex shrink-0 items-center gap-2 text-ink">
++      <a href="#top" className="flex min-h-11 shrink-0 items-center gap-2 px-1 text-ink">
+         <svg className="fit-mark text-ink" width="28" height="16" viewBox="0 0 84 48" aria-hidden>
+           <circle cx="30" cy="24" r="16" fill="none" stroke="currentColor" strokeWidth="3" />
+           <circle cx="54" cy="24" r="16" fill="none" stroke="currentColor" strokeWidth="3" />
+@@ -49,7 +49,7 @@ export default function PrimaryNav({
+                 aria-controls="avisos"
+                 onClick={() => onPlace(item.id)}
+                 className={`min-h-9 min-w-0 px-0.5 text-[14px] transition-colors duration-150 sm:flex-none sm:px-3 ${
+-                  selected ? "text-ink shadow-[inset_0_-1.5px_0_var(--color-ink)]" : "text-ink-faint hover:text-ink"
++                  selected ? "text-ink shadow-[inset_0_-1.5px_0_var(--color-ink)]" : "text-ink-soft hover:text-ink"
+                 }`}
+               >
+                 <span className="sm:hidden">{item.short}</span>
+@@ -64,7 +64,7 @@ export default function PrimaryNav({
+         <button
+           type="button"
+           onClick={onToggleField}
+-          className="hidden min-h-9 shrink-0 items-center px-2 text-[13px] text-ink-faint hover:text-ink md:flex"
++          className="hidden min-h-11 shrink-0 items-center px-2 text-[14px] text-ink-soft hover:text-ink md:flex"
+         >
+           {fieldPaused ? "Reanudar fondo" : "Pausar fondo"}
+         </button>
+@@ -84,7 +84,7 @@ export default function PrimaryNav({
+         <span className="hidden sm:inline" aria-hidden>
+           Buscar
+         </span>
+-        <kbd aria-hidden className="nav-kbd text-[11px] text-ink-faint">
++        <kbd aria-hidden className="nav-kbd text-[12px] text-ink-soft">
+           <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor">
+             <path d="M6 2.5A1.5 1.5 0 1 0 4.5 4H6V2.5zM4.5 6A1.5 1.5 0 1 0 6 7.5V6H4.5zM11.5 4A1.5 1.5 0 1 0 10 2.5V4h1.5zM10 6h1.5A1.5 1.5 0 1 0 10 7.5V6zM7 5h2v2H7V5zm0 4h2v2H7V9zM6 10H4.5A1.5 1.5 0 1 0 6 11.5V10zm0 3.5A1.5 1.5 0 1 0 4.5 12H6v1.5zM10 10v1.5A1.5 1.5 0 1 0 11.5 10H10zm1.5 2A1.5 1.5 0 1 0 10 13.5V12h1.5z" />
+           </svg>
+diff --git a/src/components/SourceBadge.tsx b/src/components/SourceBadge.tsx
+index 0d0fb83..d793175 100644
+--- a/src/components/SourceBadge.tsx
++++ b/src/components/SourceBadge.tsx
+@@ -25,7 +25,7 @@ interface SourceBadgeProps {
+  * nombre de la fuente (BNE, Empleos Públicos, Greenhouse…) es el link directo. */
+ export default function SourceBadge({ job, className = "" }: SourceBadgeProps) {
+   const label = sourceLabel(job);
+-  const classNames = `inline-flex max-w-full items-center truncate rounded-full border border-border bg-paper px-2 py-0.5 text-[11px] font-medium tracking-wide text-ink-faint underline-offset-2 hover:text-ink hover:underline ${className}`;
++  const classNames = `inline-flex max-w-full items-center truncate rounded-full border border-border bg-paper px-2 py-0.5 text-[12px] font-medium tracking-wide text-ink-faint underline-offset-2 hover:text-ink hover:underline ${className}`;
+   if (!isHttpsUrl(job.url)) {
+     return (
+       <span title={`Fuente: ${label}`} className={classNames}>

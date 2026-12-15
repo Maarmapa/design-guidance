@@ -1,0 +1,30 @@
+/* BOYKOT (retail) — tokens extraídos de in/newsletter/mc-v6.html (82 KB).
+   Reglas de marca en in/brand/marca-boykot-SKILL.md. No son opcionales.
+   Mail: los clientes no cargan webfonts de forma fiable; ver --f-display-mail. */
+:root{
+  --papel:#FFFFFF;
+  --papel-hueso:#E6E8E0;
+  --noche:#101820;          /* fondo maestro */
+  --tinta:#101820;
+  --tinta-sobre-noche:#FFFFFF;
+  --mute-sobre-noche:#C9CED3;
+  --mute:#5B6168;
+  --linea:#C9CED3;
+  --acento:#D4F000;         /* lima: en mail, UNA sola cosa (el CTA). Nunca magenta */
+  --acento-ink:#101820;     /* texto sobre lima */
+  /* Titular real: Agrandir exacta (web/post) o logo. En mail: fallback condensado pesado. */
+  --f-display:"Agrandir","Arial Narrow","Helvetica Neue Condensed",Helvetica,Arial,sans-serif;
+  --f-display-mail:"Arial Narrow",Helvetica,Arial,sans-serif;
+  --f-texto:Helvetica,Arial,sans-serif;
+  --f-etiqueta:"Courier New",Courier,monospace;
+  --t-display:64px; --t-h1:44px; --t-h2:28px; --t-lede:20px; --t-cuerpo:15px;
+  --t-eyebrow:13px; --t-small:13px; --t-micro:10px;
+  --lh-display:0.95; --lh-cuerpo:1.45;
+  --esp:8px; --margen:24px; --mail-w:640px;
+  --radio:0px; --radio-pill:999px;
+}
+/* Motivo cruces "+" y semitono: utilidades de fondo, sin imágenes externas */
+.fondo-cruces{background-image:
+  repeating-linear-gradient(0deg,transparent 0 31px,rgba(255,255,255,.045) 31px 32px),
+  repeating-linear-gradient(90deg,transparent 0 31px,rgba(255,255,255,.045) 31px 32px)}
+.semitono{height:22px;background-image:radial-gradient(#101820 1.6px,transparent 1.7px);background-size:9px 9px;background-position:0 0}

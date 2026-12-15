@@ -1,0 +1,86 @@
+[
+  {
+    "ruta": "/",
+    "viewport": "1440x900",
+    "items": {
+      "jerarquia": 3,
+      "tipografia": 2,
+      "espaciado": 2,
+      "color": 2,
+      "movimiento": 2,
+      "formularios": 2,
+      "estados": 1,
+      "mobile": 2,
+      "accesibilidad": 2,
+      "rendimiento": 2,
+      "antipatrones_ia": 2
+    },
+    "total": 22,
+    "max": 33,
+    "lenguaje": "C Producto",
+    "notas": "CTA sólido arcilla (única acción), subtítulo 19px tinta, velo papel tras el centro, base 16px y etiquetas >=12px (checker: 0 textos <12px). axe: contraste resuelto; queda target-size serio en la barra de categorías (segmentos de 6px, fuera del viewport). Estados e INP no visibles/medidos."
+  },
+  {
+    "ruta": "/",
+    "viewport": "390x844",
+    "items": {
+      "jerarquia": 3,
+      "tipografia": 2,
+      "espaciado": 2,
+      "color": 2,
+      "movimiento": 2,
+      "formularios": 2,
+      "estados": 1,
+      "mobile": 2,
+      "accesibilidad": 2,
+      "rendimiento": 2,
+      "antipatrones_ia": 2
+    },
+    "total": 22,
+    "max": 33,
+    "lenguaje": "C Producto",
+    "notas": "Una columna sin overflow, CTA >=44px, nav y marca con min-h-11/24px. axe móvil: 0 violaciones. El header sigue cargado (logo+3 pestañas+buscador en una fila) y el fondo animado compite con el botón; por eso mobile y color quedan en 2."
+  },
+  {
+    "ruta": "/full-circle",
+    "viewport": "1440x900",
+    "items": {
+      "jerarquia": 2,
+      "tipografia": 2,
+      "espaciado": 2,
+      "color": 3,
+      "movimiento": 2,
+      "formularios": 3,
+      "estados": 1,
+      "mobile": 2,
+      "accesibilidad": 3,
+      "rendimiento": 2,
+      "antipatrones_ia": 3
+    },
+    "total": 25,
+    "max": 33,
+    "lenguaje": "C Producto",
+    "notas": "Ayudas y etiquetas 13->14px, CTA primario arcilla único (secundario outline), nota 'Basta una vía' PDF/texto, targets >=24px (checker: 0). axe limpio. Tipografía queda en 2: ayudas 14px e inputs 15px, aún bajo el cuerpo recomendado 16/18. Estados no visibles."
+  },
+  {
+    "ruta": "/full-circle",
+    "viewport": "390x844",
+    "items": {
+      "jerarquia": 2,
+      "tipografia": 2,
+      "espaciado": 2,
+      "color": 3,
+      "movimiento": 2,
+      "formularios": 2,
+      "estados": 1,
+      "mobile": 2,
+      "accesibilidad": 3,
+      "rendimiento": 2,
+      "antipatrones_ia": 3
+    },
+    "total": 24,
+    "max": 33,
+    "lenguaje": "C Producto",
+    "notas": "Misma mejora de color/accesibilidad que desktop (axe 0, targets 0). Formularios queda en 2 en móvil: el campo de texto principal y el CTA quedan bajo el fold y el select se trunca a 390px."
+  }
+]
