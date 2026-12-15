@@ -39,7 +39,9 @@ Para ver el sistema en acción sin marca real: abre `examples/agnostic/index.htm
 | `rules/` | Reglas para Cursor (`.mdc`), Claude (snippet) y agentes (AGENTS reusable) |
 | `skills/ui-review/` | El corazón: `SKILL.md`, `rubric.md` (0–3 × 11 ítems) y scripts de captura/checker/score |
 | `examples/jobfit/` | Prueba real (corrida bajo v1, ver nota en su `HOW-RAN.md`): capturas antes/después, puntajes, `REPORT.md`, `changes.patch`, `HOW-RAN.md` |
-| `examples/agnostic/` | Galería de ejemplos sin marca real (v2): 18 piezas ficticias en lenguajes A/B/C con capturas en `screens/`, checker propio y `REVIEW.md` |
+| `examples/agnostic/` | Galería de ejemplos sin marca real (v2): 6 piezas ficticias en lenguajes A/B/C rehechas con referentes medibles, capturas en `screens/`, checker propio y `REVIEW.md` — detalle en [examples/agnostic/README.md](examples/agnostic/README.md) |
+| `guidance/references/` | Corpus medible de referentes (2015–2025): `mediciones/*.json` (tipografía, escalas, medida, color, motion de Linear, Stripe, Vercel, Arc, Teenage Engineering, Apple, Locomotive, Lando Norris, textures.dev, ganadores) + `HALLAZGOS.md` con 10 hallazgos y reglas propuestas para v2.1 |
+| `tokens/fonts-propuesta.css` | **Propuesta v2.1 (pendiente de GO de Map)**: Archivo variable (wdth 62–125), Syne, Fraunces y Geist Sans OFL, sin tocar los tokens aprobados de v2; ver `tokens/FUENTES-PROPUESTA-v2.1.md` |
 | `scripts/` | `verify-install.sh` (chequea la instalación; verifica `tokens/archivo-v1/` y `docs/`, y que ya no exista `proposals/v2/`) |
 
 > **Nota Job Fit:** la demo de `examples/jobfit/` se corrió cuando regía la v1 (tokens v1) y **no se re-ejecutó** al activar la v2. La rúbrica conservó su estructura (11 ítems, 33 pts, 70/30); solo cambiaron a más precisos los descriptores de movimiento/estados/tipografía. Detalle honesto en `examples/jobfit/HOW-RAN.md` § Nota v2.

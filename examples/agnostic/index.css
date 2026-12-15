@@ -1,0 +1,23 @@
+@import url("../../tokens/base.css");@import url("../../tokens/map-spa.css");@import url("../../tokens/fonts.css");@import url("../../tokens/fonts-propuesta.css");
+*{box-sizing:border-box}body{margin:0;background:var(--papel-calido);color:var(--tinta);font-family:var(--fp-b-texto);font-size:16px;line-height:1.5}
+a{color:inherit}:focus-visible{outline:2px solid var(--foco);outline-offset:2px}
+.wrap{max-width:1392px;margin:0 auto;padding:0 72px}
+header{padding:64px 0 48px;border-bottom:2px solid var(--tinta)}
+.mono{font-family:var(--fp-b-etiqueta);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:64px;letter-spacing:-.03em;line-height:.98;margin:16px 0 16px;font-weight:600;text-wrap:balance;max-width:16ch}
+header p{color:var(--mute-2);max-width:62ch;text-wrap:pretty;margin:0}
+.lang{padding:56px 0 8px}
+.lang-head{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--linea);padding-top:24px}
+.lang-head h2{font-size:32px;letter-spacing:-.025em;margin:0;font-weight:600}
+.lang-head span{color:var(--acento);font-family:var(--fp-b-etiqueta);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.lang>p{color:var(--mute-2);max-width:68ch}
+.piezas{display:grid;grid-template-columns:1fr 1fr;gap:48px 32px;margin-top:32px}
+.pieza{text-decoration:none;display:block}
+.pieza img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid var(--linea);display:block;background:var(--papel);transition:border-color var(--m-fast) var(--ease-hover)}
+.pieza:hover img{border-color:var(--tinta)}
+.pieza h3{font-size:22px;margin:16px 0 4px;letter-spacing:-.02em;font-weight:600}
+.pieza p{margin:0;color:var(--mute-2);font-size:15px;max-width:52ch}
+.pieza .cuando{font-family:var(--fp-b-etiqueta);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--acento);margin-top:12px;display:block}
+.portrait img{aspect-ratio:4/5;object-position:center}
+footer{border-top:1px solid var(--linea);margin-top:72px;padding:32px 0 48px;color:var(--mute-2);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+@media(max-width:900px){.wrap{padding:0 24px}h1{font-size:40px}.piezas{display:block}.pieza{margin-bottom:48px}}

@@ -1,113 +1,50 @@
-# REVIEW — galería agnóstica
+# REVIEW — Galería agnóstica fase 2 (6 piezas)
 
-## Método y una advertencia honesta
+Bucle de crítica con Claude Opus vía CLI (`claude -p --model opus --allowedTools Read`), 3 rondas por pieza, con comparación lado a lado contra el referente (capturas en `~/dg-v2/work/`, no versionadas). Salida literal del crítico en `review/<pieza>/ronda-<N>.md`. Ninguna pieza llegó a ≥8 en los seis ejes, así que se corrieron las 3 rondas. Tras la ronda 3 no se itera más: lo débil restante está declarado abajo, sin maquillaje.
 
-`skills/ui-review/` **no existe en este repo público**: el `.gitignore` incluye la línea
-`ui-review/` y la skill nunca se publicó (package.json y el README principal la mencionan,
-pero los archivos no están). Por eso esta revisión usa herramientas propias:
+## Puntajes del crítico por eje (0–10) y global «se siente de diseñador humano»
 
-1. **`examples/agnostic/check.mjs`** (Playwright + axe-core ya instalados): por pieza y por
-   vista (1440 / 390) mide desborde horizontal (`scrollWidth`), 404 y errores de consola,
-   violaciones axe WCAG 2/2.1/2.2 AA, objetivos táctiles menores de 24 px y foco visible
-   al tabular. Resultado final: **0 hallazgos en las 38 capturas** (`check-results.json`).
-2. **Revisión visual de cada PNG** como director de arte, en 3 rondas (hojas de contacto
-   por lenguaje + piezas individuales conflictivas). Abajo: qué se corrigió.
-3. **Rúbrica propia 0–3 sobre los 11 principios de `guidance/`** (01 jerarquía,
-   02 tipografía, 03 espaciado, 04 color, 05 movimiento, 06 formularios, 07 estados,
-   08 mobile-first, 09 accesibilidad, 10 rendimiento, 11 antipatrones). 3 = cumple sin
-   observaciones; 2 = cumple con detalle menor; 1 = cumple a medias; 0 = no cumple.
-   Lo no aplicable se marca «–» y el total se expresa sobre el máximo aplicable.
-   No es la rúbrica de la skill ui-review (no publicada): es una adaptación declarada.
+| Pieza | Ronda | Jerarquía | Tipografía | Espacio | Color | Copy | Accesibilidad | Global |
+|---|---|---|---|---|---|---|---|---|
+| a-hero | 1 | 6 | 7 | 6 | 8 | 8 | 5 | 6,5 |
+| a-hero | 2 | 6 | 7 | 5 | 8 | 7 | 5 | 6,5 |
+| a-hero | 3 | 6,5 | 7 | 6 | 8 | 7,5 | 6 | **7** |
+| a-post | 1 | 7 | 7 | 6 | 8 | 8 | 6 | 7 |
+| a-post | 2 | 5 | 6 | 5 | 8 | 5 | 4 | 6 |
+| a-post | 3 | 5 | 6 | 6 | 8 | 5 | 4 | **6** |
+| b-servicios | 1 | 6 | 6 | 5 | 6 | 8 | 4 | 6 |
+| b-servicios | 2 | 6 | 6 | 5 | 6 | 7 | 5 | 6 |
+| b-servicios | 3 | 7 | 7 | 6 | 8 | 8 | 6 | **6** |
+| b-slide | 1 | 7 | 6 | 6 | 6 | 5 | 3 | 6 |
+| b-slide | 2 | 6 | 6 | 5 | 7 | 5 | 3 | 5 |
+| b-slide | 3 | 6 | 6 | 6 | 7 | 5 | 4 | **6** |
+| c-landing | 1 | 6 | 6 | 5 | 7 | 8 | 5 | 6 |
+| c-landing | 2 | 6 | 7 | 6 | 8 | 7 | 6 | 6,5 |
+| c-landing | 3 | 6 | 6 | 5 | 7 | 7 | 5 | **6** |
+| c-dashboard | 1 | 6 | 6 | 7 | 6 | 6 | 6 | 6 |
+| c-dashboard | 2 | 6 | 6 | 5 | 7 | 5 | 6 | 6 |
+| c-dashboard | 3 | 6 | 7 | 6 | 7 | 5 | 5 | **6** |
 
-## Puntajes por pieza
+Lectura honesta: el crítico sube ejes puntuales (color, copy) pero el global se estanca en 6–7. Su diagnóstico repetido en las 6 piezas: el contenido y el color se sienten humanos; el esqueleto (hero + filas numeradas + stats + CTA) sigue siendo el de una plantilla bien ejecutada. Romper ese esqueleto exigiría otra dirección de arte, no más rondas de ajuste.
 
-| Pieza | Jer | Tip | Esp | Color | Mov | Form | Estados | Mobile | Acces | Rend | Anti | Total |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| A hero-landing | 3 | 2 | 2 | 3 | 2 | – | – | 3 | 3 | 3 | 2 | 23/27 |
-| A oferta | 3 | 2 | 2 | 3 | 2 | – | – | 3 | 3 | 3 | 2 | 23/27 |
-| A grilla | 2 | 2 | 3 | 3 | 2 | – | – | 3 | 3 | 3 | 1 | 22/27 |
-| A formulario | 3 | 3 | 2 | 3 | 2 | 3 | 2 | 3 | 3 | 3 | 2 | 29/33 |
-| A newsletter-email | 3 | 2 | 3 | 3 | 3 | – | – | 2 | 3 | 3 | 2 | 24/27 |
-| A post-instagram | 3 | 2 | 2 | 3 | 3 | – | – | 1 | 3 | 3 | 2 | 22/27 |
-| B hero-landing | 3 | 3 | 2 | 3 | 2 | – | – | 3 | 3 | 3 | 2 | 24/27 |
-| B oferta | 3 | 3 | 3 | 3 | 2 | – | – | 3 | 3 | 3 | 2 | 25/27 |
-| B grilla | 3 | 3 | 3 | 3 | 2 | – | – | 3 | 3 | 3 | 2 | 25/27 |
-| B formulario | 3 | 3 | 2 | 3 | 2 | 3 | 2 | 3 | 3 | 3 | 2 | 29/33 |
-| B deck-01 | 3 | 3 | 2 | 3 | 2 | – | – | 1 | 3 | 3 | 2 | 22/27 |
-| B deck-02 | 3 | 3 | 3 | 3 | 2 | – | – | 1 | 3 | 3 | 2 | 23/27 |
-| B deck-03 | 2 | 3 | 2 | 3 | 2 | – | – | 1 | 3 | 3 | 2 | 21/27 |
-| C hero-landing | 3 | 3 | 2 | 3 | 2 | – | – | 3 | 3 | 3 | 2 | 24/27 |
-| C precios | 3 | 3 | 3 | 3 | 2 | – | – | 3 | 3 | 3 | 2 | 25/27 |
-| C grilla | 3 | 3 | 3 | 3 | 2 | – | 2 | 3 | 3 | 3 | 2 | 27/30 |
-| C formulario | 3 | 3 | 2 | 3 | 2 | 3 | 2 | 3 | 3 | 3 | 2 | 29/33 |
-| C dashboard | 3 | 3 | 3 | 2 | 2 | – | 3 | 3 | 3 | 3 | 2 | 27/30 |
-| Index galería | 3 | 2 | 2 | 3 | 2 | – | – | 2 | 3 | 3 | 2 | 22/27 |
+## ui-review (skills/ui-review)
 
-Lectura honesta: ninguna pieza llega a «tercio perfecto» (Anti = 2 en casi todo) porque
-son plantillas *de demostración* sin fotografía de producto: la estructura se reconoce
-como molde aunque el contenido sea ficticio y la composición esté trabajada. El Mobile = 1
-de decks/post no es un rediseño responsive: es el formato fijo escalado a 390, como pide
-la tarea; a ese tamaño la microtipografía de lámina queda bajo el mínimo legible.
+- **Checker propio** (`examples/agnostic/check.mjs`, mismo criterio que la skill: overflow, consola/404, axe WCAG 2.2 AA, targets <24px, foco visible): **0 hallazgos en 14/14 combinaciones** (6 piezas + índice, desktop 1440 y móvil 390). Detalle en `check-results.json`.
+- **Scripts de la skill** (`skills/ui-review/scripts/check.mjs`): se intentó contra las 6 piezas vía servidor local; falló por entorno — el Chromium de Playwright (~/.cache/ms-playwright) había desaparecido del disco (otro proceso lo purgó durante la sesión) y el Chrome de sistema enlazado como sustituto dejó la promesa sin resolver (`Detected unsettled top-level await`). Error registrado tal cual; la parte objetiva quedó cubierta por el checker propio. No se instalaron navegadores (disco crítico al inicio: ~450–600 MB libres).
+- **Rúbrica /33** (puntaje manual mío desde las capturas finales, 11 ítems 0–3; sin la mezcla 70/30 porque el checker de la skill no corrió): a-hero 22/33 · a-post 19/33 (formato sin controles: formularios/estados no aplican y restan) · b-servicios 23/33 · b-slide 20/33 · c-landing 22/33 · c-dashboard 24/33. Son puntajes propios, no del crítico externo.
 
-## Qué se corrigió (3 rondas visuales + checker)
+## Lo corregido por ronda (resumen; detalle en cada ronda-N.md)
 
-Ronda 1 (desktop):
-- A hero: el tercio derecho era vacío negro → se agregó un póster de oferta como segundo
-  foco; el titular decía «Tres cosas» habiendo dos bloques → «Dos promesas…».
-- A grilla: los titulares de bloque se recortaban arriba (line-height + flex-end) → bloque
-  centrado con padding; el copy prometía «foto de color» → «bloque de color»; se agregó
-  acción «Pedir esta pieza» a cada tarjeta.
-- A formulario: la opción del select se truncaba → texto más corto.
-- B deck-02: las barras colapsaban a una franja (altura % sin padre con alto y flex-shrink)
-  → wrapper flex con altura real; mayo (57) ahora supera a abril (48) y enero (20) queda
-  bajo; se agregó la anotación del dato destacado.
-- B deck-01/03: contenido pegado arriba-izquierda → distribución `space-evenly`, número
-  gigante a la derecha y bajada/frase ancladas a la derecha.
-- A post 1080×1350: centro vacío → tres bloques de especificación que ocupan el centro
-  (`flex:1`); se corrigió un dato confuso (480 g ≈ 17 oz, no 14 oz) → tercer bloque «CRUDO».
-- C hero: derecha vacía → panel de vista previa de la lista, estirado al alto del hero
-  con una cuarta fila.
+- **R1 (auto-revisión visual + auditoría previa al crítico):** a-hero titular unificado en Archivo expandida (salió la línea condensada mezclada), caption fuera de la regla, sin texto vertical apretado, imagen de detalle 4:3; a-post texto cortado a la derecha (Syne 148→116 px, grilla explícita 748/602 px); b-servicios grilla de filas apretada y métrica −38 % sin jam; b-slide pie cortado (titular a 2 líneas, `overflow:hidden`, barras grises «antes»); c-landing mockup alineado arriba y stats en 3 columnas; c-dashboard datos inconsistentes (conductor fantasma en OC-4825, gráfico que sumaba 13, caption contradictorio), input de búsqueda a ≥40 px, radios de talla cubriendo su label (48 px), favicon `data:,`.
+- **Tras crítica r1:** a-hero h1 104→72 px, cifras asimétricas 5/4/3, hueso eliminado de la paleta (4 grupos), detalle anclado; a-post bajada a la derecha del 02, tick lima estructural (fuera el punto-puntuación), scrim superior; b-servicios CTA a cobalto, cobalto fuera de logo/eyebrows, h1 72 px, foto del caso `eager`; b-slide gráfico rehecho para probar el titular (altas 190→380), eje con tick exacto, menos mono, móvil reacomodado; c-landing arcilla solo en CTA, estados con jerarquía (solo Retrasado relleno), medidas 42/60ch, FAQ con indicador; c-dashboard óxido contado (solo Retrasado/Atraso/CTA alerta), sin «14» repetido, headers en Geist sentence case, números a la derecha, gráfico continuo, móvil con alerta antes de la tabla.
+- **Tras crítica r2:** a-hero fecha corregida (21-dic-2026 es lunes, verificado), precio en Schibsted tabular, segundo CTA outline junto al stock con barra 47/300, foto de detalle 7 columnas; a-post fecha en Syne 44 px (estaba invertido el escalonado), bajada en caja normal sin repetir datos, folio reescrito («Tanda única · 300 un.»), hairline con contraste; b-servicios precio/plazo en Schibsted 17 px tabular, mono reducido a 3 usos, foto del caso 4:5, cita sin comillas sin autor; b-slide una sola historia numérica (se define «alta», mismo período seis semanas/marzo 2026), cada número una vez, barras 96 px, un solo acento (spray; barras en tinta/gris); c-landing tabla móvil a 3 columnas sin corte, stats a fila completa con fuente, quiebre manual del h1, plan Equipo sin fondo teñido; c-dashboard coherencia de datos de una sola fuente (atraso = sobre salida programada, declarado; gráfico = aperturas de ventana desde la tabla 07:3/08:4/09:3/10:2/11:1/12:1; plazos unificados; marino eliminado), móvil como grilla de 2 líneas, KPIs como franja scrolleable.
 
-Ronda 2 (móvil):
-- A newsletter: en móvil las 3 columnas de precios se leían como una sola cadena → media
-  query que apila cada precio en su propia línea.
-- A oferta / C precios: la meta del precio quedaba huérfana («…/ persona al / mes») →
-  meta en bloque propio bajo el monto.
-- C grilla: conteos imposibles (Todas 12 con 31 terminadas) → Todas 42 = 5+4+2+31.
-- Formularios A y C: checkbox de consentimiento pre-marcado → desmarcado; C traía plan
-  pago preseleccionado con botón «Crear cuenta gratis» → parte en Starter $0.
-- Index: el titular de 72 px inline monopolizaba la primera pantalla móvil → token
-  `--t-h1` con ancho máximo; el grupo A ahora se asoma en el primer scroll.
+## Lo que sigue débil (declarado, no resuelto en 3 rondas)
 
-Ronda 3 (checker):
-- Checkboxes de 13 px de ancho → objetivo de 44×44 (token `--target-movil`).
-- Enlace «Date de baja» del correo con alto 15 px → 24+ px con padding inline.
-- Contraste axe en C: la píldora de aviso usaba `--aviso` como texto (4,42:1) → texto en
-  `--acento-texto-chico` (derivado ya declarado en tokens, ≈6,4:1), borde en `--aviso`.
-- Falso positivo del checker en piezas sin elementos enfocables (post y decks): ahora se
-  reporta como «sin elementos enfocables», no como falla de foco.
-
-## Verificaciones finales
-
-- `check.mjs`: 0 hallazgos en 38/38 (overflow, red/consola, axe AA, targets ≥24, foco).
-- Grep de marcas: 0 coincidencias de marcas reales en el contenido; la única aparición de
-  la palabra del lenguaje A es la ruta de import obligada `../../../tokens/<lenguaje-A>.css`
-  en `a-editorial/ejemplo.css` (nombre de archivo de tokens existente, no contenido).
-- Grep de voseo/usted: 0 coincidencias. Copy en español chileno con tú.
-- Variables: las 70 variables `var(--…)` usadas existen en los CSS de tokens del repo;
-  0 hex fuera del correo (donde los hex son los valores de token inline, necesarios en email).
-- Rutas: sin 404 en consola de Playwright al capturar (fuentes y tokens resuelven).
-
-## Pendiente / límites declarados
-
-- `skills/ui-review/` sigue sin publicarse en el repo por el `.gitignore` (`ui-review/`):
-  Map debe decidir si se levanta esa línea y se publica la skill, o si esta carpeta queda
-  como su reemplazo público. No se tocó ni `skills/` ni `.gitignore` en esta tarea.
-- Sin fotografía de producto (por diseño de la tarea): las piezas A se resuelven con
-  bloques de color y tipo; en producción real esos bloques serían foto real recortada.
-- Los decks y el post no tienen rediseño móvil: su captura a 390 es el formato fijo
-  escalado (la microtipografía de lámina queda chica, como se declara arriba).
-- El estado de validación de los formularios es estático (error de correo ya renderizado
-  junto al campo, con `aria-invalid`/`aria-describedby`); no hay JS de validación.
-- El botón «Pausar fondo» de C hero es el control visible de la ficha settle; en este
-  ejemplo estático la textura ya nace quieta (sin WebGL), el botón declara el contrato.
+- **Global 6–7 en las seis:** el esqueleto sigue reconociéndose como plantilla SaaS/editorial bien hecha (filas 01/02/03, stats, proceso en 4 verbos). El crítico lo dice en casi todas: para subir de 7 hay que romper el esqueleto, no ajustar tokens.
+- **a-post:** el bloque inferior sigue «de kit» según el crítico (fórmula de esquinas, datos chicos para formato feed). La foto sí se lee como decisión.
+- **b-slide:** desktop ~7 según el crítico; lo bajan el copy (tres historias numéricas conviviendo) y el móvil real de la lámina (la captura del repo escala el formato fijo a 390 px por diseño del script; el CSS sí se reacomoda, verificado con captura sin escalar en el work dir).
+- **c-dashboard:** copy 5/5/5 en las tres rondas: aunque los datos cuadran internamente desde r3, al crítico le siguen sonando inventados; la densidad móvil (14 filas) y el rail de tarjetas siguen siendo «kit de dashboard».
+- **c-landing:** el mockup HTML es una tabla de 4 filas; Funciones sigue en filas 01/02/03 (el crítico sugiere mostrar tres estados reales de la misma tabla: candidato a una eventual ronda 4, fuera de este encargo).
+- **Referente lando-norris.com:** la captura lado a lado salió con el hero WebGL vacío; la crítica se hizo contra las medidas JSON, no contra la imagen. Declarado en ronda-1.md de a-hero.
+- **Candidates v2.1 anotados** (no inventados en tokens): gesto de motion único de ~600 ms en A (el referente usa 0,75–0,9 s; v2 lo admite solo como excepción escrita), hairline de póster con contraste ≥3:1 sobre noche en A (hoy se usó `--linea` existente), y token de acento sobre oscuro ya existe en B (`--acento-ink`), no hizo falta crearlo.

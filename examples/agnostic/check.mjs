@@ -1,4 +1,4 @@
-// Checker propio de la galería agnóstica (skills/ui-review no está publicada en este repo).
+// Checker propio de la galería agnóstica fase 2 (6 piezas; complementa skills/ui-review).
 // Uso: node examples/agnostic/check.mjs   -> imprime resumen y deja check-results.json
 // Mide por pieza (1440 y 390): desborde horizontal, 404/errores de consola, axe-core (AA),
 // objetivos táctiles <24px y foco visible al tabular. No corrige: solo reporta.
@@ -6,20 +6,15 @@ import http from 'node:http'; import fs from 'node:fs'; import path from 'node:p
 import { fileURLToPath } from 'node:url'; import { chromium } from 'playwright';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '../..');
-const MIME={'.html':'text/html; charset=utf-8','.css':'text/css','.png':'image/png','.woff2':'font/woff2','.json':'application/json','.md':'text/markdown'};
+const MIME={'.html':'text/html; charset=utf-8','.css':'text/css','.png':'image/png','.woff2':'font/woff2','.json':'application/json','.md':'text/markdown','.webp':'image/webp'};
 const server=http.createServer((req,res)=>{const u=decodeURIComponent(new URL(req.url,'http://x').pathname);const f=path.join(root,u);if(!f.startsWith(root)||!fs.existsSync(f)||fs.statSync(f).isDirectory()){res.writeHead(404);return res.end('nf')}res.writeHead(200,{'Content-Type':MIME[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(res)});
 await new Promise(r=>server.listen(0,'127.0.0.1',r)); const base=`http://127.0.0.1:${server.address().port}`;
 const pieces=[
- ['a-editorial/hero-landing.html','a-hero-landing',null],['a-editorial/oferta.html','a-oferta',null],
- ['a-editorial/grilla.html','a-grilla',null],['a-editorial/formulario.html','a-formulario',null],
- ['a-editorial/newsletter-email.html','a-newsletter-email',null],['a-editorial/post-instagram-1080x1350.html','a-post-instagram',[1080,1350]],
- ['b-estudio/hero-landing.html','b-hero-landing',null],['b-estudio/oferta.html','b-oferta',null],
- ['b-estudio/grilla.html','b-grilla',null],['b-estudio/formulario.html','b-formulario',null],
- ['b-estudio/deck-01.html','b-deck-01',[1920,1080]],['b-estudio/deck-02.html','b-deck-02',[1920,1080]],['b-estudio/deck-03.html','b-deck-03',[1920,1080]],
- ['c-producto/hero-landing.html','c-hero-landing',null],['c-producto/precios.html','c-precios',null],
- ['c-producto/grilla.html','c-grilla',null],['c-producto/formulario.html','c-formulario',null],['c-producto/dashboard.html','c-dashboard',null],
+ ['a-editorial/hero.html','a-hero',null],['a-editorial/post-instagram.html','a-post',[1080,1350]],
+ ['b-estudio/servicios.html','b-servicios',null],['b-estudio/slide.html','b-slide',[1920,1080]],
+ ['c-producto/landing.html','c-landing',null],['c-producto/dashboard.html','c-dashboard',null],
  ['index.html','index-galeria',null]];
-const browser=await chromium.launch(); const results=[];
+const browser=await chromium.launch(process.env.PW_CHROME?{executablePath:process.env.PW_CHROME}:{}); const results=[];
 for(const [route,name,fixed] of pieces){
  for(const mobile of [false,true]){
   const [w,h]=mobile?[390,844]:fixed?fixed:[1440,900];

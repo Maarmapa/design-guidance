@@ -11,7 +11,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const outDir = path.join(root, 'examples/agnostic/screens');
 fs.mkdirSync(outDir, { recursive: true });
 
-const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.png': 'image/png', '.woff2': 'font/woff2', '.json': 'application/json', '.md': 'text/markdown' };
+const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.png': 'image/png', '.woff2': 'font/woff2', '.json': 'application/json', '.md': 'text/markdown', '.webp': 'image/webp' };
 const server = http.createServer((req, res) => {
   const urlPath = decodeURIComponent(new URL(req.url, 'http://x').pathname);
   const file = path.join(root, urlPath === '/' ? '/examples/agnostic/index.html' : urlPath);
@@ -25,28 +25,16 @@ const base = `http://127.0.0.1:${port}`;
 
 // [ruta, nombre de captura, formato fijo|null]
 const pieces = [
-  ['examples/agnostic/a-editorial/hero-landing.html', 'a-hero-landing', null],
-  ['examples/agnostic/a-editorial/oferta.html', 'a-oferta', null],
-  ['examples/agnostic/a-editorial/grilla.html', 'a-grilla', null],
-  ['examples/agnostic/a-editorial/formulario.html', 'a-formulario', null],
-  ['examples/agnostic/a-editorial/newsletter-email.html', 'a-newsletter-email', null],
-  ['examples/agnostic/a-editorial/post-instagram-1080x1350.html', 'a-post-instagram', [1080, 1350]],
-  ['examples/agnostic/b-estudio/hero-landing.html', 'b-hero-landing', null],
-  ['examples/agnostic/b-estudio/oferta.html', 'b-oferta', null],
-  ['examples/agnostic/b-estudio/grilla.html', 'b-grilla', null],
-  ['examples/agnostic/b-estudio/formulario.html', 'b-formulario', null],
-  ['examples/agnostic/b-estudio/deck-01.html', 'b-deck-01', [1920, 1080]],
-  ['examples/agnostic/b-estudio/deck-02.html', 'b-deck-02', [1920, 1080]],
-  ['examples/agnostic/b-estudio/deck-03.html', 'b-deck-03', [1920, 1080]],
-  ['examples/agnostic/c-producto/hero-landing.html', 'c-hero-landing', null],
-  ['examples/agnostic/c-producto/precios.html', 'c-precios', null],
-  ['examples/agnostic/c-producto/grilla.html', 'c-grilla', null],
-  ['examples/agnostic/c-producto/formulario.html', 'c-formulario', null],
+  ['examples/agnostic/a-editorial/hero.html', 'a-hero', null],
+  ['examples/agnostic/a-editorial/post-instagram.html', 'a-post', [1080, 1350]],
+  ['examples/agnostic/b-estudio/servicios.html', 'b-servicios', null],
+  ['examples/agnostic/b-estudio/slide.html', 'b-slide', [1920, 1080]],
+  ['examples/agnostic/c-producto/landing.html', 'c-landing', null],
   ['examples/agnostic/c-producto/dashboard.html', 'c-dashboard', null],
-  ['examples/agnostic/index.html', 'index-galeria', null], // última: sus miniaturas ya existen tras la primera corrida
+  ['examples/agnostic/index.html', 'index-galeria', null],
 ];
 
-const browser = await chromium.launch();
+const browser = await chromium.launch(process.env.PW_CHROME?{executablePath:process.env.PW_CHROME}:{});
 const problems = [];
 async function shoot(route, name, fixed, mobile) {
   const [w, h] = mobile ? [390, 844] : fixed ? fixed : [1440, 900];
