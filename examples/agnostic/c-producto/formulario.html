@@ -1,0 +1,16 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Northwind — Crea tu cuenta</title><link rel="stylesheet" href="../c-producto/ejemplo.css"></head><body><header class="top textura-settle"><a class="wordmark" href="hero-landing.html">North<b>wind</b></a><nav class="nav" aria-label="Principal"><a href="grilla.html">Funciones</a><a href="precios.html">Precios</a><a href="dashboard.html">Panel</a><a class="btn" href="formulario.html">Crea tu cuenta</a></nav></header>
+<main><section class="section">
+<p class="eyebrow">Alta · Ejemplo ficticio</p><h2 class="sec">Crea tu cuenta en un minuto</h2>
+<p class="sec-lede">Solo pedimos lo necesario para partir. Te confirmamos por correo antes de cobrarte nada.</p>
+<form class="form-shell" action="#" method="get" novalidate>
+<div class="two">
+<div class="field"><label for="nom">Tu nombre <span class="req">*</span></label><input id="nom" name="nombre" autocomplete="name" required placeholder="Ej.: Camila Torres"></div>
+<div class="field"><label for="cor">Tu correo laboral <span class="req">*</span></label><input id="cor" name="correo" type="email" autocomplete="email" required aria-invalid="true" aria-describedby="cor-err cor-help" value="camila@empresa"><p class="help" id="cor-help">Formato: nombre@empresa.cl. Aquí te llega el enlace de acceso.</p><p class="err" id="cor-err">Falta el dominio: escribe tu correo completo, por ejemplo camila@empresa.cl.</p></div></div>
+<div class="two">
+<div class="field"><label for="emp">Empresa <span class="req">*</span></label><input id="emp" name="empresa" autocomplete="organization" required placeholder="Ej.: Estudio Ejemplo"></div>
+<div class="field"><label for="pla">Plan para partir</label><select id="pla" name="plan"><option>Starter — $0 CLP</option><option>Team — $6.000 CLP/persona</option><option>Company — $12.000 CLP/persona</option></select><p class="help">Puedes cambiar de plan cuando quieras; no cobramos permanencia.</p></div></div>
+<div class="field"><label for="cla">Crea tu contraseña <span class="req">*</span></label><input id="cla" name="clave" type="password" autocomplete="new-password" required aria-describedby="cla-help" placeholder="Mínimo 10 caracteres"><p class="help" id="cla-help">Usa una frase que recuerdes, no una fecha. Te avisamos si es débil antes de enviar.</p></div>
+<label class="check"><input type="checkbox" required><span>Acepto los términos ficticios de este ejemplo y que me escriban para confirmar la cuenta. Nada más.</span></label>
+<button class="btn" type="submit">Crear cuenta gratis</button>
+<p class="fine" style="margin-top:var(--s2)">Formulario de ejemplo: no se guarda ni se envía ningún dato real. El error de correo se muestra junto al campo, con causa y arreglo.</p>
+</form></section></main><footer class="foot"><span>Northwind — producto SaaS ficticio, ejemplo de sistema</span><span>Datos de ejemplo · Sin clientes reales</span></footer></body></html>
