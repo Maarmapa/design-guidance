@@ -7,6 +7,7 @@
 @font-face{font-family:"Archivo";src:url("./fonts/archivo-latin-wdth-normal.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-style:normal;font-display:swap}
 @font-face{font-family:"Syne";src:url("./fonts/syne-latin-wght-normal.woff2") format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
 @font-face{font-family:"Fraunces";src:url("./fonts/fraunces-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Anton";src:url("./fonts/anton-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap} /* F3 lujo austero: wordmark/titular condensado, solo mayúsculas cortas */
 @font-face{font-family:"Geist Sans";src:url("./fonts/geist-sans-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Geist Sans";src:url("./fonts/geist-sans-latin-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
 @font-face{font-family:"Geist Sans";src:url("./fonts/geist-sans-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
@@ -15,6 +16,9 @@
   /* Lenguaje A — editorial/street/ropa/cultura */
   --fp-a-display:"Archivo","Bricolage Grotesque",system-ui,sans-serif;
   --fp-a-display-poster:"Syne","Archivo",system-ui,sans-serif;
+  --fp-a-wordmark:"Anton","Archivo",system-ui,sans-serif; /* F3: wordmark condensado (ver Archivo wdth 72/800 como respaldo) */
+  --fp-b-wordmark:"Anton","Archivo",system-ui,sans-serif; /* F3 */
+  --fp-wordmayus:"Archivo",system-ui,sans-serif; /* F3: usar con font-stretch:72%; font-weight:800 */
   --fp-a-texto:"Schibsted Grotesk","IBM Plex Sans",system-ui,sans-serif;
   --fp-a-etiqueta:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   /* Lenguaje B — consultora/estudio, decks */

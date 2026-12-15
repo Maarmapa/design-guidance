@@ -156,3 +156,7 @@ ni subir la tabla de motion de v2 (<300ms rutina), que lo medido confirma.
 
 ## Complemento (2026-12-15): referente guardado por Map
 El reel de @esnupy333 refuerza los hallazgos 2, 5 y 6 (restricción tipográfica, presupuesto de color, jerarquía sin tarjetas) y aporta 5 gestos de portafolio (collage con anotaciones, transición espacial de estado, acento solo en el foco, layout literal al tema, textura especular en un solo elemento). Detalle y límites en [`esnupy-frontends-sin-ia.md`](esnupy-frontends-sin-ia.md); es observación, no medición.
+
+## Complemento Fase 3 (2026-12-15): dirección lujo austero (Affinity + Balenciaga)
+
+Medido en `lujo-austero-affinity-balenciaga.md` + JSON `mediciones/affinity-*.json` y `balenciaga-*.json`: Balenciaga trabaja con **2 grupos de color** (negro y blanco puros) y header estable de 45 px; Affinity lidera con un titular serif de 148 px (50 % del viewport, 79 % en móvil) sobre hero negro con 84 %/63 % de espacio negativo aprox. Refuerza los hallazgos 2 (dos voces), 5 (presupuesto de color: la meta de dirección es 2–3 grupos, bajo el techo v2 de 6), 6 (rutina 0,1–0,2 s) y 9 (nav de alto estable). Reglas transferibles numeradas en el archivo nuevo; ninguna entra a v2 sin GO de Map.

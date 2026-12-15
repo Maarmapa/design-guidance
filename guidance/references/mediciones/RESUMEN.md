@@ -40,4 +40,15 @@ Los JSON en esta carpeta son la fuente de cada cifra. Si una fila dice ERROR, el
 | bruno-simon | 1440x900 | — | — | — | — | — | 1440 | 0 | — | 7042 | — |
 | bruno-simon | 390x844 | — | — | — | — | — | 390 | 0 | — | 7122 | — |
 
+| affinity (F3) | 1440x900 | 148 | 14.8 | Canva Sans | 1.4 | 48 | 1440 | 9 | 1036 | 4843 | 80 |
+| affinity (F3) | 390x844 | 64 | 6.4 | Canva Sans | 1.4 | 21 | 390 | 9 | 896 | 3483 | 80 |
+| balenciaga (F3) | 1440x900 | 28 | 2 | BB-Regular | 1.3 | 46 | 1440 | 2 | 2900 | 933 | 45 |
+| balenciaga (F3) | 390x844 | 28 | 2 | BB-CondBold | 1.3 | 5 | 390 | 2 | 1944 | 935 | 45 |
+
+## Fase 3 (2026-12-15): Affinity y Balenciaga
+
+- `affinity` = https://www.affinity.studio/ (oficial hoy; `affinity.serif.com` redirige 301 ahí, verificado por curl 2026-12-15).
+- `balenciaga` = https://www.balenciaga.com/es-cl (Chromium de Playwright: Access Denied; segundo intento único con Chrome de sistema cargó y redirigió a /en-en, 200. URL final en cada JSON).
+- Campos extra F3 (`f3_*`): detalle de h1/wordmark (peso, tracking, transform, % viewport), SVG en header y % aprox. de espacio negativo del primer viewport (texto+imágenes visibles del hero sobre su área recortada al viewport).
+
 Detalle por sitio (escala, espaciado, motion, radios, top colores): ver cada JSON `<slug>-<viewport>.json`.

@@ -17,3 +17,7 @@ Las 5 de v2 siguen (Bricolage Grotesque, IBM Plex Sans/Mono, Newsreader, Schibst
 1. GO de Map.
 2. Decidir si Geist Sans entra estático en 3 pesos o se evalúa Instrument Sans variable como plan B documentado (no descargada).
 3. Recién entonces, fusionar estas variables a los CSS de cada lenguaje en una fase aparte.
+
+## Dirección lujo austero (Fase 3, 2026-12-15)
+
+Suma **Anton** (1 peso, OFL, 18.612 bytes en `tokens/fonts/anton-latin-400-normal.woff2`, licencia en `tokens/licenses/OFL-anton.txt`), declarada en `fonts-propuesta.css` como `--fp-a-wordmark`/`--fp-b-wordmark` con Archivo wdth 72 %/800 de respaldo. Evidencia: hoja de prueba propia `guidance/references/hoja-prueba-f3.png` (Archivo wdth 62 se cierra como bloque; Anton conserva palabra y contadores) + popularidad F1B (npm 2.672.657/mes, Analytics #51). No aparece en los referentes F3 medidos (Affinity y Balenciaga usan familias propias): se declara así, sin inventar evidencia. Ningún grotesco nuevo: el texto neutro lo siguen cubriendo Schibsted (v2) y Geist Sans (F1B). Sigue siendo propuesta: no reemplaza v2 sin GO de Map.

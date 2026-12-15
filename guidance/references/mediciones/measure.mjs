@@ -159,6 +159,26 @@ const EXTRACT = () => {
   const resources = performance.getEntriesByType('resource');
   let transfer = 0; for (const r of resources) transfer += (r.transferSize || 0);
   const lcp = window.__lcp ?? null;
+  // F3: detalle h1/wordmark y espacio negativo del primer viewport (no rompe campos previos)
+  const styleOf = (el) => { if(!el) return null; const s=getComputedStyle(el); const r=el.getBoundingClientRect(); return {texto:(el.textContent||'').trim().slice(0,80), familia:s.fontFamily.split(',')[0].replace(/["']/g,'').trim(), px:parseFloat(s.fontSize), peso:s.fontWeight, letterSpacing:s.letterSpacing, textTransform:s.textTransform, lineHeight:s.lineHeight, anchoPx:Math.round(r.width), altoPx:Math.round(r.height), anchoPctViewport: Math.round(r.width/window.innerWidth*100)}; };
+  const svgInHeader = nav ? [...nav.querySelectorAll('svg')].map(svg=>{const r=svg.getBoundingClientRect(); return {anchoPx:Math.round(r.width),altoPx:Math.round(r.height),pctViewport:Math.round(r.width/window.innerWidth*100)};}) : [];
+  const wordmarkCandidates = [...document.querySelectorAll('header a, header [class*="logo" i], a[class*="logo" i]')].slice(0,3).map(styleOf);
+  const heroSection = document.querySelector('main section, main > *:first-child, section');
+  const heroRect = heroSection ? heroSection.getBoundingClientRect() : null;
+  let espacioNegativoHeroPct = null;
+  if (heroRect && heroRect.height>0) {
+    const vw=window.innerWidth, vh=window.innerHeight;
+    const heroClipped = {x1:Math.max(0,heroRect.left), y1:Math.max(0,heroRect.top), x2:Math.min(vw,heroRect.right), y2:Math.min(vh,heroRect.bottom)};
+    const heroArea = Math.max(0,(heroClipped.x2-heroClipped.x1)*(heroClipped.y2-heroClipped.y1));
+    let occupied = 0;
+    for (const {r} of textEls) {
+      const ix1=Math.max(heroClipped.x1,r.left), iy1=Math.max(heroClipped.y1,r.top), ix2=Math.min(heroClipped.x2,r.right), iy2=Math.min(heroClipped.y2,r.bottom);
+      if (ix2>ix1 && iy2>iy1) occupied += (ix2-ix1)*(iy2-iy1);
+    }
+    // imagenes visibles en hero cuentan como ocupadas
+    for (const img of document.querySelectorAll('img')) { const v=visible(img); if(!v) continue; const r=v.r; const ix1=Math.max(heroClipped.x1,r.left), iy1=Math.max(heroClipped.y1,r.top), ix2=Math.min(heroClipped.x2,r.right), iy2=Math.min(heroClipped.y2,r.bottom); if(ix2>ix1&&iy2>iy1) occupied+=(ix2-ix1)*(iy2-iy1); }
+    espacioNegativoHeroPct = heroArea ? Math.round(Math.max(0,1-occupied/heroArea)*100) : null;
+  }
   return {
     familias,
     fontSizesPx: fontSizes,
@@ -185,6 +205,11 @@ const EXTRACT = () => {
     },
     elementosDeTextoMedidos: textEls.length,
     tituloPagina: document.title.slice(0, 120),
+    f3_h1Detalle: styleOf(h1el),
+    f3_wordmarkCandidatos: wordmarkCandidates,
+    f3_svgEnHeader: svgInHeader,
+    f3_espacioNegativoHeroPctAprox: espacioNegativoHeroPct,
+    f3_fondoBody: getComputedStyle(document.body).backgroundColor,
   };
 };
 
@@ -215,7 +240,7 @@ async function measure(browser, slug, url, vp) {
 
 async function main() {
   const targets = parseArgs();
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({ headless: true, ...(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {}) });
   const resumen = [];
   for (const [slug, url] of Object.entries(targets)) {
     for (const vp of VIEWPORTS) {

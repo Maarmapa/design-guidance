@@ -19,6 +19,7 @@ no con gustos. Fecha de consulta de todo: **2026-12-15**.
 | `mobile.md` | Patrones móviles desde Apple HIG, Material 3, WCAG, NN/g y Baymard | CITADO |
 | `guias-oficiales.md` | Tabla regla → valor → fuente (web.dev, WCAG 2.2, HIG, M3) | CITADO |
 | `guardadas-por-map.md` | textures.dev y Frontier Design medidos + 30 bookmarks de X de Map filtrados por diseño | MEDIDO + CITADO |
+| `lujo-austero-affinity-balenciaga.md` | Affinity by Canva (affinity.studio) y Balenciaga medidos F3: 2 grupos B/N, wordmark/titular líder, ≥60 % de espacio negativo, reglas transferibles | MEDIDO (F3) |
 | `esnupy-frontends-sin-ia.md` | Reel guardado por Map «Frontends que no parecen hechos con IA» (@esnupy333): 8 técnicas transferibles → reglas propuestas v2.1 | OBSERVADO (no medido) |
 | `HALLAZGOS.md` | Los 10 hallazgos con evidencia, regla propuesta (A/B/C) y pieza de galería; cierre con candidatas a v2.1 para GO de Map | síntesis |
 
@@ -43,7 +44,7 @@ con rect >0 y sin `display:none`/`visibility:hidden`/`opacity:0`):
 - alto del primer `header/nav`, radios más usados;
 - peso: suma de `transferSize` de recursos + LCP aproximado con PerformanceObserver.
 
-Sitios medidos (home pública): linear.app, stripe.com, vercel.com, arc.net,
+Sitios medidos (home pública): affinity.studio y balenciaga.com (F3, 2026-12-15; Balenciaga solo cargó con Chrome de sistema y redirigió a /en-en), linear.app, stripe.com, vercel.com, arc.net,
 teenage.engineering, apple.com/cl, apple.com/cl/iphone, textures.dev,
 contralabs.com/frontierdesign, y ganadores/estudios: lusion.co, igloo.inc,
 landonorris.com, locomotive.ca/en, noomo.agency, active-theory.com,

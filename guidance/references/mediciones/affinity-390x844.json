@@ -1,0 +1,224 @@
+{
+  "slug": "affinity",
+  "urlPedida": "https://www.affinity.studio",
+  "urlFinal": "https://www.affinity.studio/",
+  "viewport": "390x844",
+  "fechaConsulta": "2026-12-15",
+  "medidoCon": "mediciones/measure.mjs (Playwright, estilos computados, DOM visible)",
+  "familias": [
+    {
+      "familia": "Canva Sans",
+      "caracteres": 3327
+    },
+    {
+      "familia": "Affinity Serif Variable",
+      "caracteres": 738
+    }
+  ],
+  "fontSizesPx": [
+    14,
+    16,
+    18,
+    21,
+    24,
+    32,
+    36,
+    64
+  ],
+  "h1Px": 64,
+  "bodyPxRaiz": 10,
+  "relacionH1Body": 6.4,
+  "medianaRelacionEscala": 1.143,
+  "lineHeightCuerpo": 1.4,
+  "lineHeightH1": 1.04,
+  "medida": {
+    "maxWidthComputado": "none",
+    "anchoPx": 342,
+    "chAprox": 21,
+    "muestra": "Affinity is free for individuals (seriously). Just choose your preferred platfor"
+  },
+  "contenedorPrincipalPx": 390,
+  "grids": [
+    {
+      "anchoPx": 342,
+      "columnas": 12
+    }
+  ],
+  "espaciadoFrecuente": [
+    {
+      "px": 16,
+      "veces": 32
+    },
+    {
+      "px": 1,
+      "veces": 16
+    },
+    {
+      "px": 9,
+      "veces": 2
+    }
+  ],
+  "multiplosDe8EnTop12": 1,
+  "multiplosDe4EnTop12": 1,
+  "coloresDistintosAgrupados": 9,
+  "coloresTop6": [
+    {
+      "ejemplo": "rgb(255, 255, 255)",
+      "veces": 66,
+      "areaAprox": 1091154
+    },
+    {
+      "ejemplo": "rgb(0, 0, 0)",
+      "veces": 44,
+      "areaAprox": 465930
+    },
+    {
+      "ejemplo": "rgb(196, 196, 196)",
+      "veces": 26,
+      "areaAprox": 351548
+    },
+    {
+      "ejemplo": "rgb(167, 241, 117)",
+      "veces": 4,
+      "areaAprox": 35771
+    },
+    {
+      "ejemplo": "rgba(17, 23, 29, 0.6)",
+      "veces": 6,
+      "areaAprox": 33330
+    },
+    {
+      "ejemplo": "rgb(14, 19, 24)",
+      "veces": 12,
+      "areaAprox": 32334
+    }
+  ],
+  "motionCss": [
+    {
+      "valor": "0.15s | ease-in-out | anim:0s/ease",
+      "veces": 90
+    },
+    {
+      "valor": "0s | ease | anim:1.4s/ease",
+      "veces": 67
+    },
+    {
+      "valor": "0.1s, 0.1s, 0.1s | linear, linear, linear | anim:0s/ease",
+      "veces": 24
+    },
+    {
+      "valor": "0.15s | ease | anim:0s/ease",
+      "veces": 8
+    },
+    {
+      "valor": "0.2s | ease-in-out | anim:0s/ease",
+      "veces": 6
+    },
+    {
+      "valor": "0.1s, 0.1s, 0.1s, 0.07s | linear, linear, linear, ease | anim:0s/ease",
+      "veces": 4
+    },
+    {
+      "valor": "0.2s | ease | anim:0s/ease",
+      "veces": 4
+    },
+    {
+      "valor": "0.4s, 0.2s | ease, ease | anim:0s/ease",
+      "veces": 2
+    }
+  ],
+  "nav": {
+    "altoPx": 80,
+    "anchoPx": 390,
+    "fijado": "sticky"
+  },
+  "radios": [
+    {
+      "px": 0,
+      "veces": 90
+    }
+  ],
+  "peso": {
+    "transferSizeTotalAprox": 3566621,
+    "transferDocumento": 37205,
+    "domContentLoadedMs": 921,
+    "lcpAproxMs": 896,
+    "nRecursos": 103
+  },
+  "elementosDeTextoMedidos": 90,
+  "tituloPagina": "Professional Creative Software | Craft In Affinity, Scale In Canva",
+  "f3_h1Detalle": {
+    "texto": "Create freely",
+    "familia": "Affinity Serif Variable",
+    "px": 64,
+    "peso": "700",
+    "letterSpacing": "normal",
+    "textTransform": "none",
+    "lineHeight": "66.56px",
+    "anchoPx": 309,
+    "altoPx": 67,
+    "anchoPctViewport": 79
+  },
+  "f3_wordmarkCandidatos": [
+    {
+      "texto": "",
+      "familia": "Times",
+      "px": 10,
+      "peso": "400",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "lineHeight": "normal",
+      "anchoPx": 0,
+      "altoPx": 0,
+      "anchoPctViewport": 0
+    },
+    {
+      "texto": "Help",
+      "familia": "Times",
+      "px": 10,
+      "peso": "400",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "lineHeight": "normal",
+      "anchoPx": 0,
+      "altoPx": 0,
+      "anchoPctViewport": 0
+    },
+    {
+      "texto": "Get Affinity",
+      "familia": "Canva Sans",
+      "px": 14,
+      "peso": "500",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "lineHeight": "22px",
+      "anchoPx": 0,
+      "altoPx": 0,
+      "anchoPctViewport": 0
+    }
+  ],
+  "f3_svgEnHeader": [
+    {
+      "anchoPx": 0,
+      "altoPx": 0,
+      "pctViewport": 0
+    },
+    {
+      "anchoPx": 0,
+      "altoPx": 0,
+      "pctViewport": 0
+    },
+    {
+      "anchoPx": 0,
+      "altoPx": 0,
+      "pctViewport": 0
+    },
+    {
+      "anchoPx": 24,
+      "altoPx": 24,
+      "pctViewport": 6
+    }
+  ],
+  "f3_espacioNegativoHeroPctAprox": 63,
+  "f3_fondoBody": "rgba(0, 0, 0, 0)"
+}

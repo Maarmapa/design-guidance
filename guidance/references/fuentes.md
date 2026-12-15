@@ -183,3 +183,26 @@ Nuevos, sin tocar los existentes de v2:
 Prueba de carga (2026-12-15): página HTML en `/tmp` que enlaza `tokens/fonts-propuesta.css` y `tokens/fonts.css`, corrida con Playwright. Las 6 woff2 nuevas respondieron HTTP 200, sin fallas de red. Con `document.fonts.load(...)` previo por familia/peso, `document.fonts.check` dio `true` para Archivo 100/400/900, Syne 400/800, Fraunces 100/900 y Geist Sans 400/500/600. Nota honesta: un primer `check` sin cargar dio `false` en las familias no usadas en el documento todavía; ese es el comportamiento normal de FontFaceSet, no un 404.
 
 Sin GO de Map no se fusiona nada a los CSS de lenguaje. Queda pendiente si Map quiere: (a) activar Geist Sans estática o cambiar a Instrument Sans variable (plan B), (b) sumar los ejes SOFT/WONK/opsz de Fraunces en archivos separados (no descargados en esta fase), (c) calcular `size-adjust` para los fallbacks.
+
+## Dirección lujo austero (Fase 3, 2026-12-15)
+
+Disparador: Map pidió reflejar lo medido en Affinity/Balenciaga (`lujo-austero-affinity-balenciaga.md`): wordmark/titular líder, mayúsculas condensadas o muy bold, blanco/negro casi puros. Se probó en una hoja propia (`hoja-prueba-f3.png`, 148 KB, mirada antes de decidir; archivos de prueba solo en `~/dg-v2/work/fonts-test/`, no versionados):
+
+- **Archivo wdth 62 / wght 900 / tracking −0,02em**: bloque negro sólido, pero la palabra se cierra («CALLENORTE») y los contadores se aprietan. A wdth 72 / wght 800 con tracking positivo chico sí funciona como mayúsculas de sistema.
+- **Anton 400**: el más usable como wordmark real en la hoja — condensado, negro por dibujo (no por peso), espacio de palabra conservado. Popularidad medida igual que en F1B (2026-12-15): npm `@fontsource/anton` 2.672.657/mes; Analytics Google Fonts #51 (en la tabla F1B de arriba). En referentes medidos F3: ninguno usa Anton (Affinity usa serif propia; Balenciaga, familias propias BB): su caso es hoja de prueba + popularidad, no evidencia de referente.
+- **Big Shoulders Display 900** (npm variable 429.143/mes): rival más negro que Anton, pero contadores más cerrados en la hoja y uso medido mucho menor. **Bebas Neue** (1.949.927/mes): elegante pero liviana de trazo para un wordmark negro. **Oswald 700** (variable 945.625/mes; estático 3.247.423/mes): sólida, más industrial que lujo. **Barlow Condensed 600** (3.728.230/mes): la más blanda/redondeada. **League Gothic**: no se pudo descargar el woff2 latin variable desde Fontsource en esta pasada (respuesta no válida), así que no entra por evidencia incompleta, no por descarte tipográfico.
+- **Grotescos de texto probados** (misma hoja, 20 px, con ñ/¡/tildes): Inter Tight, Hanken Grotesk, Instrument Sans y Host Grotesk pasan todos la cobertura; la diferencia fue de densidad, no de glifos. No se suma ninguno: el rol de texto neutro ya lo cubren Schibsted Grotesk (v2) y Geist Sans (propuesta F1B), y sumar un cuarto grotesco sería default disfrazado de elección.
+
+**Familia nueva agregada (solo si la hoja la justificaba: sí, 1):**
+
+| Familia | Archivo | Bytes | Licencia |
+|---|---|---:|---|
+| Anton | `tokens/fonts/anton-latin-400-normal.woff2` | 18.612 | `tokens/licenses/OFL-anton.txt` (SIL OFL 1.1, texto real de Fontsource, verificado) |
+
+Total F3: 18.612 bytes ≤ 300 KB. Declarada en `tokens/fonts-propuesta.css` como `--fp-a-wordmark` / `--fp-b-wordmark` (Anton primero, Archivo con `font-stretch:72%` y peso 800 como respaldo del mismo gesto). Anton es de un solo peso (400): se acota a wordmark y titulares cortos en mayúsculas; no es familia de texto. Carga verificada con la hoja de prueba (`document.fonts.check` true para Anton en la hoja F3).
+
+**Par recomendado por lenguaje bajo esta dirección:**
+
+- **A (Calle Norte):** wordmark/titular **Anton** en mayúsculas (o Archivo wdth 72 % · wght 800 si el titular lleva minúsculas) + texto **Schibsted Grotesk** + mono IBM Plex para anotaciones sobre foto.
+- **B (Acme Studio):** titular-conclusión y dominante en **Archivo wdth 72 % · wght 800** en mayúsculas (Fraunces solo si una frase serif suma, nunca en la misma pantalla que el wordmark condensado) + texto Schibsted.
+- **C (Northwind):** esta dirección entra **leve**: base monocroma y micro-acento solo en el foco; texto/UI sigue en **Geist Sans** (propuesta F1B) o Schibsted v2. El producto denso no se disfraza de lujo: manda la tabla.
