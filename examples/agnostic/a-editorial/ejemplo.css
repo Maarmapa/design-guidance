@@ -1,0 +1,96 @@
+@import url("../../../tokens/fonts.css");
+@import url("../../../tokens/base.css");
+@import url("../../../tokens/boykot.css");
+/* Ejemplo agnóstico A — Calle Norte. Solo variables de tokens + layout.
+   Display: se usa --f-display del lenguaje A tal cual (fallback condensada del sistema);
+   en esta máquina sin la fuente de titular de la marca real, el fallback es el que se ve. */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--f-texto);font-size:var(--t-cuerpo);line-height:var(--lh-cuerpo);color:var(--tinta);background:var(--papel-hueso)}
+h1,h2,h3{font-family:var(--f-display);text-transform:uppercase;line-height:var(--lh-display);margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+.wrap{padding-left:var(--margen);padding-right:var(--margen)}
+.eyebrow{font-family:var(--f-etiqueta);font-size:var(--t-eyebrow);letter-spacing:.14em;text-transform:uppercase}
+.top{display:flex;justify-content:space-between;align-items:center;gap:var(--s3);background:var(--noche);color:var(--tinta-sobre-noche);padding:var(--s2) var(--margen);min-height:var(--target-movil)}
+.wordmark{font-family:var(--f-display);font-weight:800;font-size:var(--t-h2);text-transform:uppercase;letter-spacing:.02em;line-height:1;text-decoration:none}
+.wordmark span{color:var(--acento)}
+.nav{display:flex;gap:var(--s3);font-family:var(--f-etiqueta);font-size:var(--t-small);text-transform:uppercase;letter-spacing:.12em}
+.nav a{text-decoration:none;min-height:var(--target-min);display:inline-flex;align-items:center}
+.hero{background:var(--noche);color:var(--tinta-sobre-noche);padding:var(--s6) var(--margen) var(--s5)}
+.hero h1{font-size:var(--t-display);font-weight:800;max-width:10ch;margin-top:var(--s3)}
+.hero h1 .out{display:block;color:var(--acento)}
+.lede{font-size:var(--t-lede);max-width:34ch;margin-top:var(--s3);color:var(--mute-sobre-noche)}
+.cta-row{display:flex;flex-wrap:wrap;gap:var(--s2);align-items:center;margin-top:var(--s4)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--target-movil);padding:var(--s2) var(--s4);background:var(--acento);color:var(--acento-ink);font-weight:700;text-decoration:none;text-transform:uppercase;letter-spacing:.06em;border-radius:var(--radio);transition:background-color var(--m-fast) var(--ease-hover)}
+.btn:hover{background:var(--papel-hueso)}
+.btn-ghost{display:inline-flex;align-items:center;min-height:var(--target-movil);padding:var(--s2) var(--s3);color:var(--tinta-sobre-noche);border:var(--trama-linea) solid var(--linea);text-decoration:none;text-transform:uppercase;font-size:var(--t-small);letter-spacing:.08em}
+.meta{font-family:var(--f-etiqueta);font-size:var(--t-small);color:var(--mute-sobre-noche)}
+.semitono-band{margin:0}
+.rule{border:0;border-top:var(--trama-linea) solid var(--linea);margin:0}
+.section{padding:var(--s6) var(--margen)}
+.section-hueso{background:var(--papel-hueso)}
+.section-papel{background:var(--papel)}
+.section-noche{background:var(--noche);color:var(--tinta-sobre-noche)}
+h2.sec{font-size:var(--t-h1);font-weight:800;margin-top:var(--s2)}
+.sec-lede{font-size:var(--t-lede);max-width:44ch;margin-top:var(--s2);color:var(--mute)}
+.section-noche .sec-lede{color:var(--mute-sobre-noche)}
+/* oferta */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3);margin-top:var(--s5);align-items:stretch}
+.plan{background:var(--papel);border:var(--trama-linea) solid var(--linea);padding:var(--s4);display:flex;flex-direction:column;gap:var(--s2)}
+.plan.dest{background:var(--noche);color:var(--tinta-sobre-noche);border-color:var(--noche)}
+.plan h3{font-size:var(--t-h2)}
+.price{font-family:var(--f-display);font-size:var(--t-h1);font-weight:800;line-height:1}
+.price small{display:block;margin-top:var(--s1);font-size:var(--t-small);font-family:var(--f-etiqueta);text-transform:uppercase;letter-spacing:.1em}
+.plan ul{margin:0;padding-left:var(--s3)}
+.plan li{margin-top:var(--s1)}
+.plan .btn{margin-top:auto}
+.plan.dest .btn{background:var(--acento)}
+.fine{font-size:var(--t-small);color:var(--mute)}
+/* grilla */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3);margin-top:var(--s5)}
+.item{background:var(--papel);border:var(--trama-linea) solid var(--linea)}
+.item-noche{background:var(--noche);color:var(--tinta-sobre-noche);border-color:var(--noche)}
+.art{height:var(--s7);display:flex;align-items:center;padding:var(--s3) var(--s2)}
+.art-big{padding-top:var(--s1)}
+.art-norte{background:var(--noche);color:var(--acento)}
+.art-hueso{background:var(--papel-hueso);color:var(--tinta)}
+.art-lima{background:var(--acento);color:var(--acento-ink)}
+.art-big{font-family:var(--f-display);font-size:var(--t-h1);font-weight:800;line-height:var(--lh-display);text-transform:uppercase}
+.item-body{padding:var(--s3)}
+.item-body h3{font-size:var(--t-h2);margin-top:var(--s1)}
+.tag{font-family:var(--f-etiqueta);font-size:var(--t-eyebrow);text-transform:uppercase;letter-spacing:.14em}
+.rowline{display:flex;justify-content:space-between;gap:var(--s2);border-top:var(--trama-linea) solid var(--linea);padding-top:var(--s2);margin-top:var(--s3)}
+/* formularios */
+.form-shell{background:var(--papel);border:var(--trama-linea) solid var(--linea);padding:var(--s5);max-width:var(--mail-w);margin-top:var(--s5)}
+.field{margin-bottom:var(--s3)}
+label{display:block;font-weight:700;margin-bottom:var(--s1)}
+.help{font-size:var(--t-small);color:var(--mute);margin-top:var(--s1)}
+.err{font-size:var(--t-small);color:var(--tinta);margin-top:var(--s1);font-weight:700}
+input,select,textarea{width:100%;min-height:var(--target-movil);font:inherit;font-size:var(--t-cuerpo);padding:var(--s2);border:var(--trama-linea) solid var(--tinta);border-radius:var(--radio);background:var(--papel);color:var(--tinta)}
+input[aria-invalid="true"]{border-width:var(--focus-w)}
+textarea{min-height:var(--s7)}
+.check{display:flex;gap:var(--s2);align-items:flex-start}
+.check input{width:var(--target-movil);height:var(--target-movil);flex:none;margin-top:var(--s1)}
+.foot{background:var(--noche);color:var(--mute-sobre-noche);padding:var(--s4) var(--margen);display:flex;flex-wrap:wrap;gap:var(--s3);justify-content:space-between;font-family:var(--f-etiqueta);font-size:var(--t-small);text-transform:uppercase;letter-spacing:.12em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:var(--s5);margin-top:var(--s5)}
+.big-num{font-family:var(--f-display);font-size:var(--t-display);font-weight:800;line-height:1.02;padding-bottom:var(--s1)}
+.hero-grid{display:grid;grid-template-columns:7fr 5fr;gap:var(--s5);align-items:end}
+.poster{background:var(--papel-hueso);color:var(--noche);padding:var(--s4);border-top:var(--s1) solid var(--acento)}
+.poster .p-eyebrow{font-family:var(--f-etiqueta);font-size:var(--t-eyebrow);letter-spacing:.14em;text-transform:uppercase}
+.poster .p-big{font-family:var(--f-display);font-size:var(--t-h1);font-weight:800;line-height:1.02;text-transform:uppercase;margin-top:var(--s2)}
+.poster .p-num{font-family:var(--f-display);font-size:var(--t-display);font-weight:800;line-height:1.02;margin-top:var(--s2)}
+.poster .p-row{display:flex;justify-content:space-between;border-top:var(--trama-linea) solid var(--noche);padding-top:var(--s2);margin-top:var(--s3);font-family:var(--f-etiqueta);font-size:var(--t-small);text-transform:uppercase;letter-spacing:.1em}
+.oferta-head{display:flex;justify-content:space-between;align-items:end;gap:var(--s5);flex-wrap:wrap}
+.oferta-data{font-family:var(--f-etiqueta);font-size:var(--t-small);text-transform:uppercase;letter-spacing:.12em;border-top:var(--trama-linea) solid var(--tinta);padding-top:var(--s2)}
+.item-cta{display:inline-flex;align-items:center;min-height:var(--target-movil);margin-top:var(--s2);font-weight:700;text-transform:uppercase;font-size:var(--t-small);letter-spacing:.08em}
+@media (max-width:760px){
+  .hero h1{font-size:var(--t-h1)}
+  .plans,.grid,.two,.hero-grid{grid-template-columns:1fr}
+  .nav{display:none}
+  .section,.hero{padding:var(--s4) var(--s2)}
+  .top{padding-left:var(--s2);padding-right:var(--s2)}
+  .form-shell{padding:var(--s3)}
+  .wordmark{font-size:var(--t-h2)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
