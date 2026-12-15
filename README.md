@@ -1,6 +1,6 @@
 # design-guidance — sistema de diseño de Map, cargable en cualquier proyecto
 
-Repo **privada** de Maarmapa. Tokens, principios cortos, reglas para agentes y una skill (`ui-review`) que mide una pantalla, la mejora y vuelve a medir. Sin relleno: lo más chico que funciona bien.
+Repo **pública** de Maarmapa (MIT; fuentes bajo OFL). Tokens, principios cortos, reglas para agentes y una skill (`ui-review`) que mide una pantalla, la mejora y vuelve a medir. Sin relleno: lo más chico que funciona bien.
 
 **Estado:** **v2 aprobada el 2026-12-14 (C-241) — es el sistema activo** en `tokens/` (37 filas aprobadas; las 13 ideas R-A a R-M no se adoptaron — ver `docs/DECISIONES-v2.md`). La v1 completa quedó archivada en `tokens/archivo-v1/` solo como referencia. Prueba real (corrida bajo v1) en `examples/jobfit/`.
 
@@ -25,8 +25,8 @@ Pídele a tu agente: **"corre la skill ui-review en /ruta1 y /ruta2"** — levan
 3. Pídele al agente: "corre la skill ui-review en /ruta1 y /ruta2".
 
 ### CSS plano (sin agente)
-1. Clona esta repo (privada, requiere acceso) o usa un archivo suelto de `tokens/`.
-2. Con npm (repo privada): `npm i github:Maarmapa/design-guidance`
+1. Clona esta repo (`git clone https://github.com/Maarmapa/design-guidance.git`) o usa un archivo suelto de `tokens/`.
+2. Con npm: `npm i github:Maarmapa/design-guidance`
 3. Importa `tokens/base.css` + `tokens/producto.css` (producto es el default para apps/web).
 
 ## Qué hay adentro
