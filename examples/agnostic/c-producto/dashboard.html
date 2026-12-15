@@ -2,12 +2,10 @@
 <body>
 <header class="top"><a class="word" href="#" aria-label="Northwind"><i aria-hidden="true"></i><span class="wm">Northwind</span></a><nav aria-label="Principal"><a href="#" aria-current="page">Despachos</a><a href="#">Turnos</a><a href="#">Bodegas</a><a href="#">Reportes</a></nav><span class="avatar" aria-label="Cuenta de Vicente Rojas">VR</span></header>
 <main class="shell">
-<div class="head"><div><p class="mono" style="color:var(--mute)">Bodega Providencia · Viernes 18 de diciembre</p><h1>Despachos de hoy</h1><p class="sub">Actualizado hace 4 min · Turno de mañana</p></div><a class="btn" href="#">+ Nueva orden</a></div>
+<div class="head"><div><p class="mono" style="color:var(--mute)">Providencia · Vie 18 dic</p><h1>Despachos de hoy</h1><p class="sub">Actualizado hace 4 min · Turno de mañana</p></div><a class="btn btn-ghost" href="#">+ Nueva orden</a></div>
 <section class="kpis" aria-label="Resumen del día" tabindex="0" role="region">
-<div class="kpi"><p class="v">14</p><p class="l">Órdenes de hoy</p><p class="d">9 antes de las 12:00</p></div>
-<div class="kpi"><p class="v">5</p><p class="l">En ruta ahora</p><p class="d">2 en comuna de destino</p></div>
-<div class="kpi"><p class="v">2</p><p class="l">Retrasadas</p><p class="d">18 y 24 min sobre la ventana</p></div>
-<div class="kpi"><p class="v">3</p><p class="l">Por asignar</p><p class="d">La primera ventana abre a las 09:00</p></div>
+<div class="kpi kpi-giant"><p class="v tnum">2</p><p class="l">Retrasadas</p><p class="d">18 y 24 min sobre la salida programada</p></div>
+<div class="kpi-rest"><p><b class="tnum">14</b> órdenes de hoy (9 antes de las 12:00) · <b class="tnum">5</b> en ruta ahora · <b class="tnum">3</b> por asignar — la primera sin conductor abre a las 09:00</p></div>
 </section>
 <div class="grid">
 <section class="panel" aria-label="Tabla de despachos">
@@ -39,8 +37,8 @@
 <p class="empty" id="vacio">Ninguna orden calza con este filtro.<br><button type="button" id="limpiar">Limpiar búsqueda y filtros</button></p>
 </section>
 <aside class="side">
-<div class="alert"><p style="font-weight:600;font-size:13px;margin:0 0 8px">Atención</p><h2>Tres órdenes sin conductor; la primera sale a las 09:00</h2><p>OC-4824 (Ñuñoa) y OC-4825 (Independencia) abren a las 09:00: asígnalos antes de las 08:30. OC-4830 (Lo Barnechea) abre a las 11:00.</p><a class="btn" href="#">Asignar conductores</a></div>
-<section class="panel barra" aria-label="Salidas por hora"><h2>Salidas por hora</h2><p>Por hora de apertura de ventana. La mayoría sale entre 07:00 y 09:00.</p>
+<div class="alert"><p style="font-weight:600;font-size:13px;margin:0 0 8px">Sin conductor</p><h2>Tres órdenes sin conductor; la primera sale a las 09:00</h2><p>OC-4824 (Ñuñoa) y OC-4825 (Independencia) abren a las 09:00: asígnalos antes de las 08:30. OC-4830 (Lo Barnechea) abre a las 11:00.</p><a class="btn" href="#">Asignar conductores</a></div>
+<section class="panel barra" aria-label="Salidas por hora"><h2>Salidas por hora</h2><p>Por hora de apertura de ventana. La mitad abre antes de las 09:00.</p>
 <svg viewBox="0 0 250 150" width="100%" role="img" aria-label="Gráfico de barras continuas por hora de apertura de ventana, de 07 a 12: 3, 4, 3, 2, 1 y 1 salidas; total 14"><line x1="0" y1="125" x2="250" y2="125" stroke="#D8CBBB"/><rect x="8" y="42" width="26" height="83" fill="#1C1714"/><text x="8" y="34" font-family="Geist Sans,sans-serif" font-size="13" font-weight="600" fill="#1C1714">3</text><text x="8" y="145" font-family="Geist Sans,sans-serif" font-size="12" fill="#6B5E52">07</text><rect x="48" y="15" width="26" height="110" fill="#1C1714"/><text x="48" y="7" font-family="Geist Sans,sans-serif" font-size="13" font-weight="600" fill="#1C1714">4</text><text x="48" y="145" font-family="Geist Sans,sans-serif" font-size="12" fill="#6B5E52">08</text><rect x="88" y="42" width="26" height="83" fill="#1C1714"/><text x="88" y="34" font-family="Geist Sans,sans-serif" font-size="13" font-weight="600" fill="#1C1714">3</text><text x="88" y="145" font-family="Geist Sans,sans-serif" font-size="12" fill="#6B5E52">09</text><rect x="128" y="70" width="26" height="55" fill="#1C1714"/><text x="128" y="62" font-family="Geist Sans,sans-serif" font-size="13" font-weight="600" fill="#1C1714">2</text><text x="128" y="145" font-family="Geist Sans,sans-serif" font-size="12" fill="#6B5E52">10</text><rect x="168" y="97" width="26" height="28" fill="#1C1714"/><text x="168" y="89" font-family="Geist Sans,sans-serif" font-size="13" font-weight="600" fill="#1C1714">1</text><text x="168" y="145" font-family="Geist Sans,sans-serif" font-size="12" fill="#6B5E52">11</text><rect x="208" y="97" width="26" height="28" fill="#1C1714"/><text x="208" y="89" font-family="Geist Sans,sans-serif" font-size="13" font-weight="600" fill="#1C1714">1</text><text x="208" y="145" font-family="Geist Sans,sans-serif" font-size="12" fill="#6B5E52">12</text></svg></section>
 <section class="panel barra keys" aria-label="Atajos de teclado"><h2>Atajos</h2><ul>
 <li><kbd>/</kbd> Buscar orden o comuna</li>
@@ -48,7 +46,7 @@
 <li><kbd>Enter</kbd> Abrir la orden enfocada</li></ul></section>
 </aside></div>
 </main>
-<footer>Northwind — Marca ficticia · ejemplo de design-guidance · Datos de ejemplo, actualizados hoy a las 09:41</footer>
+<footer>Northwind — Marca ficticia · ejemplo de design-guidance · Datos de ejemplo, actualizados hoy a las 08:12</footer>
 <script>
 const filas=[...document.querySelectorAll('#cuerpo tr')];const q=document.getElementById('q');const vacio=document.getElementById('vacio');let filtro='todos';
 function aplicar(){let n=0;filas.forEach(f=>{const ok=(filtro==='todos'||f.dataset.estado===filtro)&&f.textContent.toLowerCase().includes(q.value.trim().toLowerCase());f.style.display=ok?'':'none';if(ok)n++});vacio.classList.toggle('show',n===0);}
